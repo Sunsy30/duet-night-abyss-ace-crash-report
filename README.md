@@ -158,7 +158,7 @@ ACE-BASE.sys+0x3D9E0
 1. 请确认 `ACE-BASE 1.0.2603.17210` + `ACE-CORE 29.6.2608.440` 是否为当前正确的组件组合；如果不是，请提供正确的修复/更新包。
 2. 请确认 ACE-BASE 在启动器/游戏退出后**是否应该卸载**。目前观察到 ACE-CORE 已卸载但 ACE-BASE 仍驻留，随后触发 0xA；如果这是异常状态，请修复其生命周期。
 3. 如果这是已知问题，请告知修复版本或临时规避方案；如果暂时无法修复，请给出“退出游戏后如何安全卸载 ACE-BASE”的官方建议。
-4. 需要的话，我可以提供 minidump、系统事件日志、启动器/游戏日志，配合做进一步定位；也可以按官方要求运行诊断版本或开启 ACE 日志。
+4. 需要的话，我可以配合做进一步定位；也可以按官方要求运行诊断版本或开启 ACE 日志。
 
 ## 七、可提供的材料
 
@@ -193,7 +193,7 @@ ACE-BASE.sys+0x3D9E0
 
 本仓库包含：
 
-- 原始 minidump：`dump/120326-19796-01.dmp`（本仓库为私有，仅 collaborator 可下载；可能含崩溃时的内存片段，请勿公开转发）；
+- 原始 minidump：`dump/120326-19796-01.dmp`（请勿公开转发）；
 - 完整原始日志：`logs/EMLauncher/Saved/Logs/`、`logs/DNA Game/EM/Saved/Logs/`、`logs/DNA Game/EM/Saved/Crashes/`；
 - Windows 事件日志：`logs/Windows/System32/winevt/Logs/System.evtx`、`Application.evtx`；
 - LiveKernelReports：`dump/LiveKernelReports/` 下小于 100MB 的 dump；
@@ -204,7 +204,6 @@ ACE-BASE.sys+0x3D9E0
 不包含：
 
 - `%SystemRoot%\LiveKernelReports\UcmUcsiCx.sys-20261202-1952.dmp`（1001.7MB，超过 GitHub 单文件 100MB 限制）；
-- 任何本地脚本或自动化工具。
 
 原始 dump 的 SHA256 和 ACE-BASE 文件哈希见 [`analysis/hashes.txt`](analysis/hashes.txt)。
 
