@@ -1,0 +1,64 @@
+Environment and component versions
+===================================
+
+Operating system
+----------------
+Windows 11 Home China 10.0.26300 (64-bit)
+
+Hardware
+--------
+Model        : LENOVO 82JW (Legion 5 15ACH6H)
+CPU          : AMD Ryzen 5 5600H (6 cores / 12 threads)
+RAM          : 64 GB (59.9 GB usable)
+iGPU         : AMD Radeon Graphics
+               driver 31.0.21927.4000 (2026-11-24)
+dGPU         : NVIDIA GeForce RTX 3050 Laptop GPU
+               driver 32.0.15.8129 (2025-09-05)
+BIOS         : HHCN37WW (2024-01-17)
+Motherboard  : LENOVO LNVNB161216
+
+Game / launcher
+---------------
+EMLauncher.exe           file date 2026-11-16
+EMLauncher-Win64-Shipping.exe
+                         file date 2026-11-16
+EM-Win64-Shipping.exe    file date 2026-12-01
+
+ACE components at crash time
+----------------------------
+ACE-BASE.sys (loaded)    1.0.2603.17210
+                         PE timestamp 2026-03-20 06:47:24 UTC
+                         base 0xFFFFF80341400000, size 0x680000
+<GameRoot>\...\ACE-CORE.sys 29.6.2608.440
+<GameRoot>\...\ACE-Service64.exe
+                         29.6.2608.244
+Unloaded at 12:30:03/04  ACE-CORE106010076, ACE-CORE206010076
+                         (driver version dated 2026-08-24)
+
+Installed ACE folder (after crash / reinstall)
+----------------------------------------------
+%ProgramFiles%\AntiCheatExpert\ACE-BASE.sys
+                         1.0.2603.17210 (file time 2026-12-03 14:35)
+%ProgramFiles%\AntiCheatExpert\ACE-CORE106010031.sys
+                         27.6.2606.411
+%ProgramFiles%\AntiCheatExpert\ACE-CORE206010031.sys
+                         27.6.2606.411
+%ProgramFiles%\AntiCheatExpert\ACE-Service64.exe
+                         29.6.2608.244
+
+Note: the 0031 CORE files in the Program Files folder are listed for
+completeness; the event log at crash time shows the 0076 filter drivers
+being unloaded. The loaded driver list in the dump contains ACE-BASE.sys
+and does not contain ACE-CORE.
+
+Other drivers relevant to prior troubleshooting
+-----------------------------------------------
+MuMuVMMDrv.sys           2024-09-13
+NeumDrv.sys              2019-10-21
+Netease_UU_TAP_0921.sys  2017-01-10
+amdkmdag.sys             2026-11-09
+nvlddmkm.sys             2025-09-05
+
+These were in their normal state at crash time and do not appear in the
+crash stack.
+

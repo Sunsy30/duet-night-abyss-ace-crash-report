@@ -1,0 +1,8 @@
+# Keep unrelated raw crash data and logs out of the repository.
+*.dmp
+!dump/120326-19796-01.dmp
+*.evtx
+*.log
+*.zip
+*.7z
+*.rar

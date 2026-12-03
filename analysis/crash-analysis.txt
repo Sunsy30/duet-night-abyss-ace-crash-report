@@ -1,0 +1,114 @@
+ACE-BASE.sys / Windows 0x0000000A crash analysis
+=================================================
+
+Report date: 2026-12-03
+Machine: LENOVO 82JW (Legion 5 15ACH6H), AMD Ryzen 5 5600H, 64 GB RAM
+OS: Windows 11 Home China 10.0.26300 (64-bit)
+
+Dump file
+---------
+Path      : %SystemRoot%\Minidump\120326-19796-01.dmp
+Size      : 5,670,222 bytes
+SHA256    : 9C52770146F9D476E8D678CD9B2BEAD06C819583DB71496EB3BE75430EA4393C
+Format    : PAGEDU64, triage dump (DumpType = 4)
+BugCheck  : 0x0000000A (0x8, 0x2, 0x1, 0xFFFFF803B20FC6A8)
+Timestamp : previous unexpected shutdown at 2026-12-03 13:16:54 local (UTC+8)
+
+BugCheck parameters
+-------------------
+Param1 = 0x0000000000000008  memory referenced
+Param2 = 0x0000000000000002  IRQL at time of reference (DISPATCH_LEVEL)
+Param3 = 0x0000000000000001  1 = write operation
+Param4 = 0xFFFFF803B20FC6A8  address of the instruction that referenced memory
+
+Instruction pointer mapping
+---------------------------
+ntoskrnl base       : 0xFFFFF803B1E00000
+ntoskrnl image size : 0x1450000
+faulting RVA        : 0x2FC6A8
+nearest export      : KeStackAttachProcess (RVA 0x2FC4C0)
+function offset     : KeStackAttachProcess + 0x1E8
+
+The crash occurred inside KeStackAttachProcess while writing to address 0x8
+at DISPATCH_LEVEL. This is consistent with an invalid/NULL process object
+(offset 0x8) or with calling process attach at an IRQL that is too high.
+
+Loaded ACE-BASE module at crash time
+------------------------------------
+Name      : ACE-BASE.sys
+Base      : 0xFFFFF80341400000
+Size      : 0x680000
+Version   : 1.0.2603.17210
+PE stamp  : 0x69BCED7C (2026-03-20 06:47:24 UTC)
+Signature : Valid, Microsoft Windows Hardware Compatibility Publisher
+
+Stack (selected module-relative return addresses)
+-------------------------------------------------
+ntoskrnl!KeStackAttachProcess+0x1E8
+ACE-BASE.sys+0x76636
+ACE-BASE.sys+0x7678B
+ACE-BASE.sys+0x79D2A
+ACE-BASE.sys+0x7E5F1
+ACE-BASE.sys+0x255E3
+ACE-BASE.sys+0x40ED3F
+ACE-BASE.sys+0xF4764
+ACE-BASE.sys+0x407624
+ACE-BASE.sys+0x85000
+ACE-BASE.sys+0x3E242
+ACE-BASE.sys+0x42F5C9
+ACE-BASE.sys+0x3D9E0
+
+Additional stack entries (ntoskrnl, module-relative):
+  +0x2FC4C0 (KeStackAttachProcess entry)
+  +0x2FC4CE
+  +0x2FC6A8 (faulting instruction)
+
+Module list observations
+------------------------
+- ACE-BASE.sys is present in the dump's loaded-module list.
+- ACE-CORE (ACE-CORE106010076 / ACE-CORE206010076) is NOT present.
+- System event log shows those two ACE-CORE filter drivers were unloaded
+  successfully at 12:30:03 and 12:30:04 local time.
+- EMLauncher.log records the launcher exiting at 12:30:07.
+- The bugcheck happened at 13:16:54, about 46 minutes later.
+
+File integrity check
+--------------------
+Two ACE-BASE.sys copies were compared:
+  %SystemRoot%\System32\drivers\ACE-BASE.sys
+  <GameRoot>\...\AntiCheatExpert\ACE-BASE.sys
+
+- Same version (1.0.2603.17210), same size (4,125,432 bytes), same PE timestamp.
+- All PE sections (.text, .rdata, .data, .pdata, PAGE, INIT, .rsrc, .reloc,
+  .tvm0) are byte-identical.
+- Only 66 bytes differ, all in the PE header/signature area.
+- Authenticode signature is valid for both copies.
+
+The crash therefore does not look like a corrupted or replaced ACE-BASE file;
+it looks like a defect in this ACE-BASE build's process-attach call path.
+
+Hardware / GPU observations
+---------------------------
+- No GPU TDR, WHEA, or AMD/NVIDIA driver frames in this dump.
+- AMD iGPU driver: 31.0.21927.4000 (2026-11-24)
+- NVIDIA dGPU driver: 32.0.15.8129 (2025-09-05)
+- MuMu/UU/ExceedShare drivers were in their normal state at crash time and
+  do not appear in the stack.
+
+Prior related incident (not a BugCheck)
+---------------------------------------
+2026-12-02 around 19:47-19:49 local time: hard hang / no response, forced
+restart. Event 41 had BugcheckCode = 0 and no minidump was produced. ACE
+driver update/reload activity was observed around 19:49 during game launch.
+This is recorded only as a possible related pattern, not as proof of the same
+fault.
+
+What would help the vendor
+--------------------------
+1. Confirm whether ACE-BASE 1.0.2603.17210 + ACE-CORE 29.6.2608.440 is a
+   supported combination.
+2. Check the KeStackAttachProcess call path around ACE-BASE.sys+0x76636 to
+   +0x7E5F1 and validate IRQL / EPROCESS before the call.
+3. Ensure ACE-BASE and its background worker unload when the launcher exits.
+4. Provide a fixed ACE build or an official workaround if this is known.
+

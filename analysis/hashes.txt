@@ -1,0 +1,30 @@
+File hashes (SHA256)
+====================
+
+Kernel minidump (included in this private repository)
+-----------------------------------------------------
+Repo path    : dump/120326-19796-01.dmp
+Original path: %SystemRoot%\Minidump\120326-19796-01.dmp
+Size         : 5,670,222 bytes
+SHA256       : 9C52770146F9D476E8D678CD9B2BEAD06C819583DB71496EB3BE75430EA4393C
+
+The dump may contain fragments of crash-time memory. This repository is
+private; share the dump only with the game vendor/support staff who need it
+for diagnosis.
+
+ACE-BASE.sys copies
+-------------------
+%SystemRoot%\System32\drivers\ACE-BASE.sys
+  size   : 4,125,432 bytes
+  version: 1.0.2603.17210
+  SHA256 : 5A88DBE617BC8F1A8B87D9B9F1221CAFE24FBC26BCF87CB93DB1AFB3351040DA
+
+<GameRoot>\...\AntiCheatExpert\ACE-BASE.sys
+  size   : 4,125,432 bytes
+  version: 1.0.2603.17210
+  SHA256 : D67832E2391AC3ADC8E0B5DF65BE37AFECFF4670004D737DBF58318B79D3D49C
+
+The two files have identical PE section contents; the 66-byte difference is
+confined to the PE header/signature area. Both have valid Authenticode
+signatures.
+
