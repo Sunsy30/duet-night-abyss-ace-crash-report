@@ -164,9 +164,8 @@ ACE-BASE.sys+0x3D9E0
 
 - Minidump：`%SystemRoot%\Minidump\120326-19796-01.dmp`（5,670,222 字节）
 - 系统事件：1001（BugCheck）、41（Kernel-Power）、6008（意外关机）
-- 日志：启动器 `EMLauncher.log`、游戏 `EM.log`；启动器目录为
-  `<GameRoot>\EMLauncher\Saved\Logs\`，游戏目录为
-  `<GameRoot>\DNA Game\EM\Saved\Logs\`（可提供脱敏摘录）
+- 日志：完整原始日志已包含在 `logs/EMLauncher/Saved/Logs/`、
+  `logs/DNA Game/EM/Saved/Logs/` 和 `logs/DNA Game/EM/Saved/Crashes/`
 - ACE 文件版本清单、`dxdiag` / `msinfo32`（如需要）
 - 备注：原始 minidump 位于 `dump/120326-19796-01.dmp`；本仓库为私有，仅 collaborator 可下载，请勿公开转发。
 
@@ -195,16 +194,16 @@ ACE-BASE.sys+0x3D9E0
 本仓库包含：
 
 - 原始 minidump：`dump/120326-19796-01.dmp`（本仓库为私有，仅 collaborator 可下载；可能含崩溃时的内存片段，请勿公开转发）；
+- 完整原始日志：`logs/EMLauncher/Saved/Logs/`、`logs/DNA Game/EM/Saved/Logs/`、`logs/DNA Game/EM/Saved/Crashes/`；
+- Windows 事件日志：`logs/Windows/System32/winevt/Logs/System.evtx`、`Application.evtx`；
+- LiveKernelReports：`dump/LiveKernelReports/` 下小于 100MB 的 dump；
+- ACE 数据文件：`raw/ProgramData/AntiCheatExpert/ace-drc.dat`；
 - 脱敏分析、事件摘要、版本和哈希：`analysis/`；
-- 启动器退出前的 100 行日志摘录：
-  - 仓库路径：`logs/EMLauncher/Saved/Logs/EMLauncher-exit-20261203.txt`
-  - 原始逻辑路径：`<GameRoot>\EMLauncher\Saved\Logs\EMLauncher-backup-2026.12.03-04.30.07.log`
-  - 原始逻辑目录：`<GameRoot>\EMLauncher\Saved\Logs\`
+- 启动器退出摘录：`logs/EMLauncher/Saved/Logs/EMLauncher-exit-20261203.txt`。
 
 不包含：
 
-- 完整启动器/游戏日志；
-- 原始 `.evtx` 事件日志；
+- `%SystemRoot%\LiveKernelReports\UcmUcsiCx.sys-20261202-1952.dmp`（1001.7MB，超过 GitHub 单文件 100MB 限制）；
 - 任何本地脚本或自动化工具。
 
 原始 dump 的 SHA256 和 ACE-BASE 文件哈希见 [`analysis/hashes.txt`](analysis/hashes.txt)。

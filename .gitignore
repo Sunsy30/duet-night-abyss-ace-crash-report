@@ -1,8 +1,12 @@
 # Keep unrelated raw crash data and logs out of the repository.
 *.dmp
 !dump/120326-19796-01.dmp
+!dump/LiveKernelReports/**/*.dmp
+!logs/**/*.dmp
 *.evtx
+!logs/Windows/**/*.evtx
 *.log
+!logs/**/*.log
 *.zip
 *.7z
 *.rar

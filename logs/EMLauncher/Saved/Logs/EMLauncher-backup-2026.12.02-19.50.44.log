@@ -1,0 +1,2941 @@
+﻿Log file open, 12/03/26 03:19:48
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogPakFile: Display: Found Pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak.
+LogPakFile: PakFile PrimaryIndexSize=40576
+LogPakFile: PakFile PathHashIndexSize=64016
+LogPakFile: PakFile FullDirectoryIndexSize=74384
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000024
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 4 named threads and 34 total threads with 3 sets of task threads.
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin DesktopPlatformEX
+LogPluginManager: Mounting plugin HeroNewBDCPlugin
+LogPluginManager: Mounting plugin HotPatcher
+LogPluginManager: Mounting plugin SpinePlugin
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin UnLua
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogLuminAPIImpl: Warning: MLSDK not found.  This likely means the MLSDK environment variable is not set.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = true  - Libcurl will use HTTP proxy
+LogInit:  - HttpProxyAddress = '127.0.0.1:47831'
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 524288
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-0
+LogInit: Engine Version: 4.27.2-0+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-0+++UE4+Release-4.27
+LogInit: Net CL: 0
+LogInit: OS: Windows 10 (Release 2009) (), CPU: AMD Ryzen 5 5600H with Radeon Graphics         , GPU: AMD Radeon(TM) Graphics
+LogInit: Compiled (64-bit): Nov 16 2026 11:00:29
+LogInit: Compiled with Visual C++: 19.44.35216.00
+LogInit: Build Configuration: Shipping
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line:  -Windowed -Res=1344x642
+LogInit: Base Directory: E:/Game/Duet Night Abyss/EMLauncher/Binaries/Win64/
+LogInit: Allocator: binned2
+LogInit: Installed Engine Build: 0
+LogInit: Presizing for max 2097152 objects, including 1 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogStreaming: Display: Async Loading initialized: Event Driven Loader: true, Async Loading Thread: false, Async Post Load: true
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[r.setres:1280x720]]
+LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:778][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.12.02-19.19.48:778][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.12.02-19.19.48:779][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.02-19.19.48:791][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.02-19.19.48:792][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2026.12.02-19.19.48:792][  0]LogInit: Applying CVar settings loaded from the selected device profile: [WindowsNoEditor]
+[2026.12.02-19.19.48:792][  0]LogHAL: Display: Platform has ~ 60 GB [64269381632 / 68719476736 / 60], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.02-19.19.48:792][  0]LogInit: Going up to parent DeviceProfile [Windows]
+[2026.12.02-19.19.48:792][  0]LogInit: Going up to parent DeviceProfile []
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.02-19.19.48:792][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.02-19.19.48:793][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.02-19.19.48:793][  0]LogInit: Computer: LAPTOP-PDL
+[2026.12.02-19.19.48:793][  0]LogInit: User: user
+[2026.12.02-19.19.48:793][  0]LogInit: CPU Page size=4096, Cores=6
+[2026.12.02-19.19.48:793][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.12.02-19.19.48:793][  0]LogMemory: Memory total: Physical=59.9GB (60GB approx)
+[2026.12.02-19.19.48:793][  0]LogMemory: Platform Memory Stats for WindowsNoEditor
+[2026.12.02-19.19.48:793][  0]LogMemory: Process Physical Memory: 64.88 MB used, 64.88 MB peak
+[2026.12.02-19.19.48:793][  0]LogMemory: Process Virtual Memory: 69.69 MB used, 69.69 MB peak
+[2026.12.02-19.19.48:793][  0]LogMemory: Physical Memory: 25983.62 MB used,  35308.44 MB free, 61292.06 MB total
+[2026.12.02-19.19.48:793][  0]LogMemory: Virtual Memory: 134174960.00 MB used,  42765.95 MB free, 134217728.00 MB total
+[2026.12.02-19.19.48:797][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.12.02-19.19.48:877][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2026.12.02-19.19.48:879][  0]LogInit: Overriding language with game user settings language configuration option (zh).
+[2026.12.02-19.19.48:880][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.02-19.19.48:881][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/zh/Engine.locres' could not be opened for reading!
+[2026.12.02-19.19.48:881][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/zh/OnlineSubsystem.locres' could not be opened for reading!
+[2026.12.02-19.19.48:881][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/zh/OnlineSubsystemUtils.locres' could not be opened for reading!
+[2026.12.02-19.19.48:888][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2026.12.02-19.19.48:915][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.12.02-19.19.48:915][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.12.02-19.19.48:952][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2026.12.02-19.19.49:001][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-19.19.49:001][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.12.02-19.19.49:001][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.12.02-19.19.49:001][  0]LogD3D11RHI: D3D11 adapters:
+[2026.12.02-19.19.49:066][  0]LogD3D11RHI:    0. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.02-19.19.49:066][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:2, VendorId:0x1002
+[2026.12.02-19.19.49:397][  0]LogD3D11RHI:    1. 'NVIDIA GeForce RTX 3050 Laptop GPU' (Feature Level 11_0)
+[2026.12.02-19.19.49:397][  0]LogD3D11RHI:       3964/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x10de
+[2026.12.02-19.19.49:407][  0]LogD3D11RHI:    2. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.12.02-19.19.49:407][  0]LogD3D11RHI:       0/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.12.02-19.19.49:480][  0]LogD3D11RHI:    3. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.02-19.19.49:480][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1002
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:    4. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1002
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     Description : AMD Radeon(TM) Graphics
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     VendorId    : 1002
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     DeviceId    : 1638
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     SubSysId    : 3aaf17aa
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     Revision    : 00c6
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     DedicatedVideoMemory : 4277944320 bytes
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     SharedSystemMemory : 47089512448 bytes
+[2026.12.02-19.19.49:550][  0]LogD3D11RHI:     AdapterLuid : 0 104927751
+[2026.12.02-19.19.49:566][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.12.02-19.19.49:566][  0]LogD3D11RHI:     GPU DeviceId: 0x1638 (for the marketing name, search the web for "GPU Device Id")
+[2026.12.02-19.19.49:566][  0]LogWindows: EnumDisplayDevices:
+[2026.12.02-19.19.49:566][  0]LogWindows:    0. 'AMD Radeon(TM) Graphics' (P:0 D:1)
+[2026.12.02-19.19.49:567][  0]LogWindows:    1. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.12.02-19.19.49:567][  0]LogWindows:    2. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:1 D:1)
+[2026.12.02-19.19.49:568][  0]LogWindows:    3. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.02-19.19.49:568][  0]LogWindows:    4. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.02-19.19.49:568][  0]LogWindows:    5. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.02-19.19.49:569][  0]LogWindows:    6. 'Sharing Monitor' (P:0 D:0)
+[2026.12.02-19.19.49:569][  0]LogWindows:    7. 'Virtual MonitorX' (P:0 D:0)
+[2026.12.02-19.19.49:569][  0]LogWindows: DebugString: PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter FoundDriverCount:2 
+[2026.12.02-19.19.49:569][  0]LogD3D11RHI:     Adapter Name: AMD Radeon(TM) Graphics
+[2026.12.02-19.19.49:569][  0]LogD3D11RHI:   Driver Version: AMD Software: Adrenalin Edition 26.11.2 (internal:31.0.21927.4000, unified:31.0.21927.4000)
+[2026.12.02-19.19.49:569][  0]LogD3D11RHI:      Driver Date: 11-24-2026
+[2026.12.02-19.19.49:570][  0]LogRHI: Texture pool is 33753 MB (70% of 48219 MB)
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI: Creating D3DDevice with AMD AGS, using adapter:
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     Description : AMD Radeon(TM) Graphics
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     VendorId    : 1002
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     DeviceId    : 1638
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     SubSysId    : 3aaf17aa
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     Revision    : 00c6
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     DedicatedVideoMemory : 4277944320 bytes
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     SharedSystemMemory : 47089512448 bytes
+[2026.12.02-19.19.49:628][  0]LogD3D11RHI:     AdapterLuid : 0 104927751
+[2026.12.02-19.19.49:685][  0]LogD3D11RHI: Created device via AGS, feature level 11_0, supported extensions 1fffffbf.
+[2026.12.02-19.19.49:685][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.12.02-19.19.49:685][  0]LogD3D11RHI: Async texture creation enabled
+[2026.12.02-19.19.49:685][  0]LogD3D11RHI: Array index from any shader is supported
+[2026.12.02-19.19.49:699][  0]LogD3D11RHI: GPU Timing Frequency: 100.000000 (Debug: 2 1)
+[2026.12.02-19.19.49:700][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.12.02-19.19.49:702][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-Global-PCD3D_SM5.ushaderbytecode for material shader code. Total 1951 unique shaders.
+[2026.12.02-19.19.49:702][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Global
+[2026.12.02-19.19.49:702][  0]LogShaderLibrary: Display: Logical shader library 'Global' has been created, components 1
+[2026.12.02-19.19.49:703][  0]LogTemp: Warning: Clearing the OS Cache
+[2026.12.02-19.19.49:706][  0]LogPakFile: New pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak added to pak precacher.
+[2026.12.02-19.19.49:754][  0]LogSlate: Using FreeType 2.10.0
+[2026.12.02-19.19.49:755][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.12.02-19.19.49:755][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-19.19.50:066][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-EMLauncher-PCD3D_SM5.ushaderbytecode for material shader code. Total 1496 unique shaders.
+[2026.12.02-19.19.50:066][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library EMLauncher
+[2026.12.02-19.19.50:066][  0]LogShaderLibrary: Display: Logical shader library 'EMLauncher' has been created, components 1
+[2026.12.02-19.19.50:066][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.02-19.19.50:067][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-EMLauncher-PCD3D_SM5.ushaderbytecode for material shader code. Total 1496 unique shaders.
+[2026.12.02-19.19.50:067][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library EMLauncher
+[2026.12.02-19.19.50:067][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.02-19.19.50:067][  0]LogRHI: Display: Failed to open default shader pipeline cache for EMLauncher using shader platform 0.
+[2026.12.02-19.19.50:067][  0]LogRHI: Display: Failed to open default shader pipeline cache for EMLauncher using shader platform 0.
+[2026.12.02-19.19.50:067][  0]LogInit: Overriding language with game user settings language configuration option (zh).
+[2026.12.02-19.19.50:067][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.02-19.19.50:068][  0]LogTextLocalizationManager: Compacting localization data took   0.05ms
+[2026.12.02-19.19.50:068][  0]LogAssetRegistry: FAssetRegistry took 0.0007 seconds to start up
+[2026.12.02-19.19.50:148][  0]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-19.19.50:148][  0]LogPackageLocalizationCache: Processed 30 localized package path(s) for 1 prioritized culture(s) in 0.000064 seconds
+[2026.12.02-19.19.50:154][  0]LogSerialization: Display: AllowBulkDataInIoStore: 'true'
+[2026.12.02-19.19.50:154][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2026.12.02-19.19.50:155][  0]LogInit: Active device profile: [000002755EE38E00][000002754DDDDB70 49] WindowsNoEditor
+[2026.12.02-19.19.50:155][  0]LogInit: Profiles: [000002755EE38B00][000002754DDD9250 49] Windows, [000002755EE38E00][000002754DDDDB70 49] WindowsNoEditor, 
+[2026.12.02-19.19.50:174][  0]LogNetVersion: EMLauncher 1.0.0, NetCL: 0, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3394978946)
+[2026.12.02-19.19.50:230][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-19.19.50:230][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-19.19.50:231][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2026.12.02-19.19.50:387][  0]LogMoviePlayer: Initializing movie player
+[2026.12.02-19.19.50:401][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.12.02-19.19.50:402][  0]LogOcInput: OculusInput pre-init called
+[2026.12.02-19.19.50:406][  0]LogUObjectArray: 18131 objects as part of root set at end of initial load.
+[2026.12.02-19.19.50:406][  0]LogUObjectArray: 2 objects are not in the root set, but can never be destroyed because they are in the DisregardForGC set.
+[2026.12.02-19.19.50:406][  0]LogUObjectAllocator: 3940408 out of 0 bytes used by permanent object pool.
+[2026.12.02-19.19.50:406][  0]LogUObjectArray: CloseDisregardForGC: 18131/18131 objects in disregard for GC pool
+[2026.12.02-19.19.50:408][  0]LogEngine: Initializing Engine...
+[2026.12.02-19.19.50:408][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-19.19.50:408][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.12.02-19.19.50:453][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.12.02-19.19.50:453][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.12.02-19.19.50:453][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-19.19.50:454][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-19.19.50:454][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.12.02-19.19.50:464][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.12.02-19.19.50:486][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.12.02-19.19.50:486][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.12.02-19.19.50:991][  0]LogAudioMixer: Display: Using Audio Device 耳机 (Realtek(R) Audio)
+[2026.12.02-19.19.50:991][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-19.19.50:993][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-19.19.50:993][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-19.19.50:994][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.12.02-19.19.50:994][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.12.02-19.19.50:994][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.12.02-19.19.50:995][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.12.02-19.19.50:995][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.12.02-19.19.50:995][  0]LogInit: FAudioDevice initialized.
+[2026.12.02-19.19.50:995][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.12.02-19.19.50:995][  0]LogInit: Texture streaming: Enabled
+[2026.12.02-19.19.50:999][  0]LogTemp: [RestoreDownloadProgress] 扫描目录: E:/Game/Duet Night Abyss/DNA Game/TempPath/TempGameFiles
+[2026.12.02-19.19.50:999][  0]LogTemp: [RestoreDownloadProgress] 目录不存在，跳过
+[2026.12.02-19.19.50:999][  0]LogTemp: [RestorePreDownloadProgress] 扫描目录: E:/Game/Duet Night Abyss/DNA Game/PreDownload
+[2026.12.02-19.19.50:999][  0]LogTemp: [RestorePreDownloadProgress] 目录不存在，跳过
+[2026.12.02-19.19.50:999][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:000][  0]LogTemp: CheckIsExamineMode http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/LauncherExamineFile.json
+[2026.12.02-19.19.51:000][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:000][  0]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/LauncherExamineFile.json SavePath: 
+[2026.12.02-19.19.51:000][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:000][  0]LogTemp: RealCheckLauncherVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Launcher/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.19.51:000][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:000][  0]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Launcher/PC_OBT_CN_Pub/ Url: VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.19.51:000][  0]LogTemp: Start RequestAllUpdateContent Get UpdateLogs http://pan01-cdn-dna-ali.shyxhy.com/OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json
+[2026.12.02-19.19.51:000][  0]LogTemp: RequestUrl: Cdn: http://pan01-cdn-dna-ali.shyxhy.com Url: OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json
+[2026.12.02-19.19.51:035][  0]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 设置当前ClientVersion版本为：---------：1.8.240.1
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-channel_id：237
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-app_channel_id：P39164A
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-img_channel_id：259
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数endpoint---------：cn-beijing.log.aliyuncs.com
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数project---------：self-home-v2
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数logstore---------：100033_qnwr
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数access_id---------：LTAI5tMbzNYyS96D1BzZhZVL
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数access_key---------：rK1TXOnWSRnKgsTr0MZRCHoiV41AFV
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 实际使用logstore为：100033_qnwr
+[2026.12.02-19.19.51:035][  0]LogTemp: HeroBDC LogCallback 实际使用endpoint为：https://cn-beijing.log.aliyuncs.com
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集事件公共属性。
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集事件公共属性。
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback 设备信息事件---已触发过设备信息事件，本次不再触发:cc6b1ea25c24
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback App安装事件---已触发过App安装事件，本次不再触发:1761457294000
+[2026.12.02-19.19.51:045][  0]LogTemp: HeroBDC LogCallback App安装事件---最后活跃时间至今未超过30天
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC InitCallback success 22.0.0 
+[2026.12.02-19.19.51:046][  0]LogTemp: InitCallback时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC LogCallback 设置公共属性成功---设置公共属性名称：#device_key
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC InitCallback success
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC LogCallback 设置动态公共属性---当前没有需要设置的动态公共属性。
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.02-19.19.51:046][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.02-19.19.51:058][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.12.02-19.19.51:058][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-19.19.51:058][  0]LogInit: Display: Game Engine Initialized.
+[2026.12.02-19.19.51:058][  0]LogInit: Display: Starting Game.
+[2026.12.02-19.19.51:058][  0]LogNet: Browse: /Game/Maps/MainMap?Name=Player
+[2026.12.02-19.19.51:058][  0]LogLoad: LoadMap: /Game/Maps/MainMap?Name=Player
+[2026.12.02-19.19.51:058][  0]LogWorld: BeginTearingDown for /Temp/Untitled_0
+[2026.12.02-19.19.51:059][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.19.51:059][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.19.51:060][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.02-19.19.51:061][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.02-19.19.51:064][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMap'.
+[2026.12.02-19.19.51:064][  0]LogAIModule: Creating AISystem for world MainMap
+[2026.12.02-19.19.51:065][  0]LogLoad: Game class is 'EMLauncherGameModeBase'
+[2026.12.02-19.19.51:065][  0]LogWorld: Bringing World /Game/Maps/MainMap.MainMap up for play (max tick rate 0) at 2026.12.03-03.19.51
+[2026.12.02-19.19.51:066][  0]LogWorld: Bringing up level for play took: 0.000260
+[2026.12.02-19.19.51:066][  0]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.02-19.19.51:096][  0]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-hs.shyxhy.com/ B: http://pan01-cdn-dna-ali.shyxhy.com/ ValueA: 2345807.500000 valueB: 10538452.000000 
+[2026.12.02-19.19.51:096][  0]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-hs.shyxhy.com/ B: http://pan01-1-eo.shyxhy.com/ ValueA: 2345807.500000 valueB: 2970470.500000 
+[2026.12.02-19.19.51:096][  0]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-eo.shyxhy.com/ B: http://pan01-cdn-dna-ali.shyxhy.com/ ValueA: 2970470.500000 valueB: 10538452.000000 
+[2026.12.02-19.19.51:096][  0]LogTemp: HotUpdate: GameStart Event-切换CDN为: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:096][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.02-19.19.51:096][  0]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.02-19.19.51:096][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.02-19.19.51:102][  0]LogLoad: Took 0.044046 seconds to LoadMap(/Game/Maps/MainMap)
+[2026.12.02-19.19.51:140][  0]LogSlate: Took 0.037322 seconds to synchronously load lazily loaded font '../../../EMLauncher/Content/Blueprints/Common/Font/SourceHanSansCN-Medium.ufont' (7952K)
+[2026.12.02-19.19.51:174][  0]LogSlate: Took 0.033710 seconds to synchronously load lazily loaded font '../../../EMLauncher/Content/Blueprints/Common/Font/SourceHanSansCN-Regular.ufont' (7990K)
+[2026.12.02-19.19.51:230][  0]LogRHI: Display: ShaderPipelineCache: Paused Batching. 1
+[2026.12.02-19.19.51:230][  0]LogRHI: Display: ShaderPipelineCache: Resumed Batching. 0
+[2026.12.02-19.19.51:230][  0]LogRHI: Display: ShaderPipelineCache: Batching Resumed.
+[2026.12.02-19.19.51:230][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.02-19.19.51:230][  0]LogLoad: (Engine Initialization) Total time: 2.66 seconds
+[2026.12.02-19.19.51:248][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.12.02-19.19.51:407][  5]LogTemp: CheckIsExamineMode Success 0
+[2026.12.02-19.19.51:408][  5]LogTemp: CheckIsExamineMode ExaminVersion: -1 CurrentVersion: 22
+[2026.12.02-19.19.51:408][  5]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:408][  5]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.19.51:408][  5]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:408][  5]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.19.51:457][  6]LogTemp: CheckLauncherVersion Success {
+    "versionList": {
+        "2200000": {
+            "major": 22,
+            "minor": 0,
+            "revamp": 0,
+            "patchVersion": 2200000,
+            "bBaseVersion": true,
+            "launcherShowVersion": "21.0.0",
+            "LauncherMD5": "b00c12bdfca651a995a81dae220a6512",
+            "LauncherListenerMD5": "eeae53526de2a044fac28870705a0817"
+        }
+    }
+} 2200000
+[2026.12.02-19.19.51:457][  6]LogTemp: CheckLauncherVersion Success 2200000 2200000
+[2026.12.02-19.19.51:608][  9]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.19.51:608][  9]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:608][  9]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.19.51:608][  9]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:608][  9]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.19.51:608][  9]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.19.51:608][  9]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.19.51:610][  9]LogTemp: 加载公告图片成功:OperationLauncherHeadImage/OperationLauncherHeadImageProductionChinaonline.json
+[2026.12.02-19.19.51:610][  9]LogTemp: 加载公告内容成功:OperationLauncherNotice/OperationLauncherNoticeProductionChinaonline.json
+[2026.12.02-19.19.51:610][  9]LogTemp: 加载公告标题成功:启动器下载与安装常见问题说明
+[2026.12.02-19.19.51:610][  9]LogTemp: 加载公告标题成功:「汽笛为谁而鸣」版本更新说明
+[2026.12.02-19.19.51:658][ 10]LogTemp: RequestAllUpdateContent Get UpdateLogs Success
+[2026.12.02-19.19.51:758][ 12]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.19.51:758][ 12]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.19.51:758][ 12]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.19.51:758][ 12]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.19.51:758][ 12]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.19.51:758][ 12]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.19.51:758][ 12]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.19.51:759][ 12]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.19.51:759][ 12]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.19.51:759][ 12]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.19.51:759][ 12]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.19.51:759][ 12]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.19.51:759][ 12]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.19.51:775][ 12]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 0, bIsPreDownloading: 0
+[2026.12.02-19.19.51:775][ 12]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:775][ 12]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.19.51:775][ 12]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.51:775][ 12]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.19.51:775][ 12]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.19.51:775][ 12]LogTemp: bTestCompletion: false
+[2026.12.02-19.19.51:912][ 15]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/8ce10f8a07cc906da4d69ef91fa49e1c
+[2026.12.02-19.19.51:913][ 15]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.19.51:913][ 15]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.19.51:913][ 15]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.19.51:914][ 15]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.19.51:959][ 16]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.19.52:061][ 18]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/8b64b3956cc13b4efd842c15e0a8f99d
+[2026.12.02-19.19.52:065][ 18]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/01-weixin.png
+[2026.12.02-19.19.52:065][ 18]LogTemp: 开始加载公告图片信息
+[2026.12.02-19.19.53:792][ 96]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.53:792][ 96]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.19.53:792][ 96]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.53:792][ 96]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.19.53:941][105]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.19.53:942][105]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.53:942][105]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.19.53:942][105]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.53:942][105]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.19.53:942][105]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.19.54:091][114]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.19.54:091][114]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.19.54:091][114]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.19.54:091][114]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.19.54:091][114]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.19.54:091][114]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.19.54:091][114]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.19.54:092][114]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.19.54:092][114]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.19.54:092][114]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.19.54:092][114]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.19.54:092][114]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.19.54:092][114]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.19.54:104][114]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.19.54:104][114]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.19.54:104][114]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.19.54:105][114]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.19.54:105][114]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.19.54:116][114]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.54:116][114]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.19.54:116][114]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.19.54:116][114]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.19.54:218][121]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.19.54:418][123]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.19.54:418][123]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.19.54:418][123]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.19.54:418][123]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.19.54:418][123]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.19.54:518][124]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.19.54:518][124]LogTemp: bTestCompletion: false
+[2026.12.02-19.22.11:641][513]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.22.11:641][513]LogTemp: bTestCompletion: false
+[2026.12.02-19.22.14:126][662]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:126][662]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.22.14:126][662]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:126][662]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.22.14:292][672]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.22.14:292][672]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:292][672]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.22.14:293][672]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:293][672]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.22.14:293][672]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.22.14:426][680]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.22.14:426][680]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.22.14:426][680]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.22.14:426][680]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.22.14:426][680]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.22.14:426][680]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.22.14:426][680]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.22.14:427][680]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.22.14:427][680]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.22.14:427][680]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.22.14:427][680]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.22.14:427][680]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.22.14:427][680]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.22.14:441][680]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.22.14:441][680]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.22.14:441][680]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.22.14:442][680]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.22.14:442][680]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.22.14:450][680]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:450][680]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.22.14:450][680]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.22.14:450][680]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.22.14:552][687]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.22.14:752][689]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.22.14:752][689]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.22.14:752][689]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.22.14:753][689]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.22.14:753][689]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.22.15:052][692]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.22.15:052][692]LogTemp: bTestCompletion: false
+[2026.12.02-19.23.21:056][349]LogAudio: Display: Waited 70.111702 ms for audio thread.
+[2026.12.02-19.23.21:065][349]LogAudio: Display: Waited 80.253494 ms for audio thread.
+[2026.12.02-19.26.13:302][ 91]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.26.13:302][ 91]LogTemp: bTestCompletion: false
+[2026.12.02-19.28.12:941][569]LogAudio: Display: Waited 35.575199 ms for audio thread.
+[2026.12.02-19.28.12:947][569]LogAudio: Display: Waited 42.549698 ms for audio thread.
+[2026.12.02-19.28.15:741][625]LogAudio: Display: Waited 35.213100 ms for audio thread.
+[2026.12.02-19.28.15:747][625]LogAudio: Display: Waited 41.369099 ms for audio thread.
+[2026.12.02-19.28.15:790][626]LogAudio: Display: Waited 35.352497 ms for audio thread.
+[2026.12.02-19.28.15:800][626]LogAudio: Display: Waited 44.976303 ms for audio thread.
+[2026.12.02-19.28.15:851][627]LogAudio: Display: Waited 44.518398 ms for audio thread.
+[2026.12.02-19.28.31:653][943]LogTaskGraph: Warning: Task graph took  45.24ms for RT to recieve broadcast.
+[2026.12.02-19.28.31:654][943]LogTaskGraph: Warning: Task graph took  45.31ms for RT to recieve broadcast and do processing.
+[2026.12.02-19.28.31:654][943]LogTaskGraph: Warning: Task graph took  45.18ms to wait for named thread broadcast.
+[2026.12.02-19.28.31:654][943]LogTaskGraph: Warning: Task graph took  45.48ms to broadcast.
+[2026.12.02-19.28.54:190][394]LogAudio: Display: Waited 35.158199 ms for audio thread.
+[2026.12.02-19.28.54:225][394]LogAudio: Display: Waited 70.209801 ms for audio thread.
+[2026.12.02-19.28.54:261][394]LogAudio: Display: Waited 105.630798 ms for audio thread.
+[2026.12.02-19.28.54:280][394]LogAudio: Display: Waited 125.474007 ms for audio thread.
+[2026.12.02-19.28.54:318][395]LogAudio: Display: Waited 35.698997 ms for audio thread.
+[2026.12.02-19.28.54:326][395]LogAudio: Display: Waited 43.842899 ms for audio thread.
+[2026.12.02-19.29.12:053][750]LogAudio: Display: Waited 35.703598 ms for audio thread.
+[2026.12.02-19.29.12:069][750]LogAudio: Display: Waited 52.695801 ms for audio thread.
+[2026.12.02-19.29.17:367][846]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected.
+[2026.12.02-19.29.19:269][879]LogAudio: Display: Waited 35.000500 ms for audio thread.
+[2026.12.02-19.29.19:278][879]LogAudio: Display: Waited 44.619701 ms for audio thread.
+[2026.12.02-19.31.35:896][610]LogTaskGraph: Warning: Task graph took  48.65ms for RT to recieve broadcast.
+[2026.12.02-19.31.35:896][610]LogTaskGraph: Warning: Task graph took  48.70ms for RT to recieve broadcast and do processing.
+[2026.12.02-19.31.35:896][610]LogTaskGraph: Warning: Task graph took  48.69ms to wait for named thread broadcast.
+[2026.12.02-19.31.35:896][610]LogTaskGraph: Warning: Task graph took  48.85ms to broadcast.
+[2026.12.02-19.32.51:386][120]LogAudio: Display: Waited 35.483101 ms for audio thread.
+[2026.12.02-19.32.51:387][120]LogAudio: Display: Waited 36.998802 ms for audio thread.
+[2026.12.02-19.32.58:613][276]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.32.58:613][276]LogTemp: bTestCompletion: false
+[2026.12.02-19.32.59:213][312]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:213][312]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.32.59:213][312]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:213][312]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.32.59:346][320]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.32.59:347][320]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:347][320]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.32.59:347][320]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:347][320]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.32.59:347][320]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.32.59:464][327]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.32.59:464][327]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.32.59:464][327]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.32.59:464][327]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.32.59:464][327]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.32.59:464][327]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.32.59:464][327]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.32.59:465][327]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.32.59:465][327]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.32.59:465][327]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.32.59:465][327]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.32.59:465][327]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.32.59:465][327]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.32.59:488][327]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.32.59:488][327]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.32.59:488][327]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.32.59:490][327]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.32.59:490][327]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.32.59:502][327]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:502][327]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.32.59:502][327]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.32.59:502][327]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.32.59:603][334]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.32.59:804][336]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.32.59:804][336]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.32.59:804][336]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.32.59:804][336]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.32.59:805][336]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.32.59:805][336]LogTemp: bTestCompletion: false
+[2026.12.02-19.32.59:904][337]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.36.56:341][705]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.36.56:341][705]LogTemp: bTestCompletion: false
+[2026.12.02-19.37.01:277][814]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.37.01:277][814]LogTemp: bTestCompletion: false
+[2026.12.02-19.37.02:295][875]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:295][875]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.37.02:295][875]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:295][875]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.37.02:479][886]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.37.02:479][886]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:479][886]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.37.02:479][886]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:479][886]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.37.02:479][886]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.37.02:649][896]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.37.02:649][896]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.37.02:649][896]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.37.02:649][896]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.37.02:649][896]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.37.02:649][896]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.37.02:649][896]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.37.02:650][896]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.37.02:650][896]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.37.02:650][896]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.37.02:650][896]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.37.02:650][896]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.37.02:650][896]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.37.02:671][896]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.37.02:671][896]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.37.02:671][896]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.37.02:671][896]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.37.02:672][896]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.37.02:687][896]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:687][896]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.37.02:687][896]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.37.02:687][896]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.37.02:789][903]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.37.02:988][905]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.37.02:988][905]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.37.02:988][905]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.37.02:989][905]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.37.02:989][905]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.37.03:189][907]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.37.03:189][907]LogTemp: bTestCompletion: false
+[2026.12.02-19.38.01:274][487]LogAudio: Display: Waited 35.261002 ms for audio thread.
+[2026.12.02-19.38.01:309][487]LogAudio: Display: Waited 70.615204 ms for audio thread.
+[2026.12.02-19.38.01:344][487]LogAudio: Display: Waited 105.659698 ms for audio thread.
+[2026.12.02-19.38.01:379][487]LogAudio: Display: Waited 140.683609 ms for audio thread.
+[2026.12.02-19.38.01:414][487]LogAudio: Display: Waited 175.697800 ms for audio thread.
+[2026.12.02-19.38.01:450][487]LogAudio: Display: Waited 210.894196 ms for audio thread.
+[2026.12.02-19.38.01:485][487]LogAudio: Display: Waited 246.093094 ms for audio thread.
+[2026.12.02-19.38.01:520][487]LogAudio: Display: Waited 281.572998 ms for audio thread.
+[2026.12.02-19.38.01:556][487]LogAudio: Display: Waited 317.129700 ms for audio thread.
+[2026.12.02-19.38.01:586][487]LogAudio: Display: Waited 347.874115 ms for audio thread.
+[2026.12.02-19.39.16:657][255]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.39.16:657][255]LogTemp: bTestCompletion: false
+[2026.12.02-19.39.22:961][633]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.39.22:961][633]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.39.22:961][633]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.39.22:961][633]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/1.8/18001/Hash.json SavePath: 
+[2026.12.02-19.39.23:197][647]LogTemp: VertifyGameJson Success {
+    "/EM.exe": {
+        "md5": "47e9b49f7e573d94177e94bed9e779a3"
+    },
+    "/Manifest_DebugFiles_Win64.txt": {
+        "md5": "a5dcf6177bd53524f97077fbfb7e6969"
+    },
+    "/Manifest_NonUFSFiles_Win64.txt": {
+        "md5": "b63ba6965a2025c5404601fd4c234850"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-console-l1-1-0.dll": {
+        "md5": "2c146bc8d73b8944f35506241b9953a9"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-console-l1-2-0.dll": {
+        "md5": "7a55e51d07e1f15221eb11479adbc53f"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-datetime-l1-1-0.dll": {
+        "md5": "f0c9c56f56ffa3adc548173569dbd793"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-debug-l1-1-0.dll": {
+        "md5": "02d669afdabfe420598041b848b71158"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-errorhandling-l1-1-0.dll": {
+        "md5": "944a33d971704ff815a6c90733d0a72e"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-file-l1-1-0.dll": {
+        "md5": "fec01082bccddadad0814f30b43ab078"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-file-l1-2-0.dll": {
+        "md5": "b5060343583e6be3b3de33ccd40398e0"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-file-l2-1-0.dll": {
+        "md5": "2e8995e2320e313545c3ddb5c71dc232"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-handle-l1-1-0.dll": {
+        "md5": "31ffff2c6539b3d2f575500300b93d6b"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-heap-l1-1-0.dll": {
+        "md5": "c7120579bb8f56f8cd4e0d329ece3e9d"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-interlocked-l1-1-0.dll": {
+        "md5": "1144ced0d8198c39f62fc71c1ecf6cb1"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-libraryloader-l1-1-0.dll": {
+        "md5": "2acf6db396a86e2bef9d6ddf6919581f"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-localization-l1-2-0.dll": {
+        "md5": "54d2f426bc91ecf321908d133b069b20"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-memory-l1-1-0.dll": {
+        "md5": "e7b662ffa023b7f07a85ac3fb8910c11"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-namedpipe-l1-1-0.dll": {
+        "md5": "da29d8d5a978e12d07f930f402e14180"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-processenvironment-l1-1-0.dll": {
+        "md5": "d67863ab55ef2a9d195870c360ceaeb4"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-processthreads-l1-1-0.dll": {
+        "md5": "d5fc4afae80dc3abf97b716416bc2952"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-processthreads-l1-1-1.dll": {
+        "md5": "d1b3cc23127884d9eff1940f5b98e7aa"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-profile-l1-1-0.dll": {
+        "md5": "2e19bdbf51d8caf97b2bcb886fdc5b2d"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-rtlsupport-l1-1-0.dll": {
+        "md5": "e8789ec050c879b856f1f13b9cee6f3a"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-string-l1-1-0.dll": {
+        "md5": "a92e0c30499a3be2b4166adafd86d0f4"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-synch-l1-1-0.dll": {
+        "md5": "393ced54d952c843ac9e16354bff642b"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-synch-l1-2-0.dll": {
+        "md5": "dac3e271ef4a287821becda51aa12946"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-sysinfo-l1-1-0.dll": {
+        "md5": "eb3aeb684858b00bc6a90f68e8df5484"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-timezone-l1-1-0.dll": {
+        "md5": "36165a5050672b7b0e04cb1f3d7b1b8f"
+    },
+    "/EM/Binaries/Win64/api-ms-win-core-util-l1-1-0.dll": {
+        "md5": "4fc1d0fdb7b881793ded358f1880bc16"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-conio-l1-1-0.dll": {
+        "md5": "75e626c3ebf160ebe75c59d3d6ac3739"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-convert-l1-1-0.dll": {
+        "md5": "0485c463cd8d2ae1cbd42df6f0591246"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-environment-l1-1-0.dll": {
+        "md5": "e48a1860000fd2bd61566e76093984f5"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-filesystem-l1-1-0.dll": {
+        "md5": "1193f810519fbc07beb3ffbad3247fc4"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-heap-l1-1-0.dll": {
+        "md5": "a22f9a4cbd701209842b204895fedf37"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-locale-l1-1-0.dll": {
+        "md5": "ba17b278fff2c18e34e47562ddde8166"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-math-l1-1-0.dll": {
+        "md5": "c4cac2d609bb5e0da9017ebb535634ce"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-multibyte-l1-1-0.dll": {
+        "md5": "0d19e7c415f72971239ca241fd960810"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-private-l1-1-0.dll": {
+        "md5": "c3878d148f6a494270738022e8bcd025"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-process-l1-1-0.dll": {
+        "md5": "d8a5c1960281ec59fd4164c983516d7c"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-runtime-l1-1-0.dll": {
+        "md5": "dbd23405e7baa8e1ac763fa506021122"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-stdio-l1-1-0.dll": {
+        "md5": "5df2410c0afd30c9a11de50de4798089"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-string-l1-1-0.dll": {
+        "md5": "aacade02d7aaf6b5eff26a0e3a11c42d"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-time-l1-1-0.dll": {
+        "md5": "0d9afb006f46478008c180b9da5465ac"
+    },
+    "/EM/Binaries/Win64/api-ms-win-crt-utility-l1-1-0.dll": {
+        "md5": "9b622ca5388b6400705c8f21550bae8e"
+    },
+    "/EM/Binaries/Win64/concrt140.dll": {
+        "md5": "eb42b164d603672e07997019bb00e4ad"
+    },
+    "/EM/Binaries/Win64/EM-Win64-Shipping.exe": {
+        "md5": "9bf4e808395817c59ea862e18b1c15b3"
+    },
+    "/EM/Binaries/Win64/EM-Win64-ShippingBase.dll": {
+        "md5": "fb6986b784f9ef692ecef6566c937cc7"
+    },
+    "/EM/Binaries/Win64/msvcp140.dll": {
+        "md5": "a1d30ef2114e18e26e2bb96555be81bf"
+    },
+    "/EM/Binaries/Win64/msvcp140_1.dll": {
+        "md5": "a0b595f95be9cce12bff7ef199f874c4"
+    },
+    "/EM/Binaries/Win64/msvcp140_2.dll": {
+        "md5": "bbcf50b71928edb1c32c969d0533753c"
+    },
+    "/EM/Binaries/Win64/msvcp140_codecvt_ids.dll": {
+        "md5": "e42f86965ceb093d95b9c93bd87b179d"
+    },
+    "/EM/Binaries/Win64/OpenImageDenoise.dll": {
+        "md5": "43b8ae36fb551bb0226bb59cf21431ce"
+    },
+    "/EM/Binaries/Win64/PcUsdk.dll": {
+        "md5": "1c06e87db59e54996c620dc0b91bebe2"
+    },
+    "/EM/Binaries/Win64/sentry.dll": {
+        "md5": "e7c9eafa8ea2e027cfe9995bf5adc5b1"
+    },
+    "/EM/Binaries/Win64/tbb12.dll": {
+        "md5": "123404fa3ab377e006e8bb777dc58b36"
+    },
+    "/EM/Binaries/Win64/ucrtbase.dll": {
+        "md5": "298e85be72551d0cdd9ed650587cfdc6"
+    },
+    "/EM/Binaries/Win64/vccorlib140.dll": {
+        "md5": "ddd9457ef184cc3897b8198d262f4339"
+    },
+    "/EM/Binaries/Win64/vcruntime140.dll": {
+        "md5": "23105a395b807d9335219958b4d0cec1"
+    },
+    "/EM/Binaries/Win64/vcruntime140_1.dll": {
+        "md5": "9040ed0fdf4ce7558cbffb73d4c17761"
+    },
+    "/EM/Binaries/Win64/X3DAudio1_7.dll": {
+        "md5": "b4ff2a39685c1a6d43f0e56eb350af3a"
+    },
+    "/EM/Binaries/Win64/XAPOFX1_5.dll": {
+        "md5": "e9739ae8b2fa28dcd6f2ef5525da8827"
+    },
+    "/EM/Binaries/Win64/XAudio2_7.dll": {
+        "md5": "4f7513ff4de6303088db28dcbcef372c"
+    },
+    "/EM/Binaries/Win64/xinput1_3.dll": {
+        "md5": "bfb3091b167550ec6e6454813d3db244"
+    },
+    "/EM/Binaries/Win64/AFKSupport/AFKSupport.exe": {
+        "md5": "5d0074f4f555beeb2fc6b1520888c3e4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/D3DCompiler_47_cor3.dll": {
+        "md5": "a7349236212b0e5cec2978f2cfa49a1a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/PenImc_cor3.dll": {
+        "md5": "f283715c334d5eda36c143c5de0502a7"
+    },
+    "/EM/Binaries/Win64/AFKSupport/PresentationNative_cor3.dll": {
+        "md5": "06b8c10ba9cdd5ed9d63e2b62aa8be1b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/vcruntime140_cor3.dll": {
+        "md5": "b5dc0b0d1a5c343147969af4fbfa28c4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/wpfgfx_cor3.dll": {
+        "md5": "78349878a262be6fe358473629ce655a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/lang.json": {
+        "md5": "103b20066d07583d1a7f4576577e4396"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/config/app.json": {
+        "md5": "36c3d7d3e59f693caf5109e4dd986933"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/config/rewards.json": {
+        "md5": "4fa2812541841db4eec051be6952344c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/display.json": {
+        "md5": "8ec2e272be90dac11c65f5790a4dd3ef"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/manifest.json": {
+        "md5": "38d2925a8f866b61cc146a8ccdb956d3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG01/BG01_Ground.png": {
+        "md5": "9d0fe05f34a46dca51faebcce9b1e102"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG01/BG01_Mid.png": {
+        "md5": "c860a97cf4fe9a6f01fd3ce093b12ab3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG02/BG02_Ground.png": {
+        "md5": "6bb9765a45604eb3fdc2924116465ee4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG02/BG02_Mid.png": {
+        "md5": "7de82adf53082ba4f674797626d9eda4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG03/BG03_Ground.png": {
+        "md5": "29ccc83363ebd7d8d576f493a22a0d34"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Combat/BG03/BG03_Mid.png": {
+        "md5": "0efc6744996e72d688a8d6cd2e7bb67c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG04/BG04_Ground.png": {
+        "md5": "dd32456d40d41bea17b2a39148be97a8"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG04/BG04_Mid.png": {
+        "md5": "081a20963e170eb1809303c5d41721cf"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG05/BG05_Ground.png": {
+        "md5": "04a44efbb953d6371921724bbe7f6ca4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG05/BG05_Mid.png": {
+        "md5": "7a21305ff59f8e4cd339210432046bc4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG06/BG06_Ground.png": {
+        "md5": "4cf31ea1ce0377aa936d3b601e118c0a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG06/BG06_Mid.png": {
+        "md5": "1729b44275beb018c2babc1e3832ea45"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG07/BG07_Ground.png": {
+        "md5": "44cff4416514fcf0da46e85dbc7a7b5f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG07/BG07_Mid.png": {
+        "md5": "80cb1ac9f3d3b8599405ec0e168bf79b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG08/BG08_Ground.png": {
+        "md5": "8a261db8a4e2c75d1c12b698390b5f8d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Background/Region/BG08/BG08_Mid.png": {
+        "md5": "5af7a86e6a591decf65a3d57790a7102"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1101/1101/1101_Attack.png": {
+        "md5": "299e229112bbbe36982fa256e84d7f51"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1101/1101/1101_Death.png": {
+        "md5": "8be83a6ca1ebba21a2511b8abeebdce3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1101/1101/1101_Run.png": {
+        "md5": "0c1fba3bc82ccf330e465f655815d43f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1102/1102/1102_Attack.png": {
+        "md5": "38169fbaf4cc1f600d014ed5aa9e2688"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1102/1102/1102_Death.png": {
+        "md5": "591687cd963aa5833e2213abb4daf0b5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1102/1102/1102_Run.png": {
+        "md5": "3103847e9ddf8f6fc632960d94a319c5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1103/1103/1103_Attack.png": {
+        "md5": "a1f5bcd446f619f1a1d121cb49a260d1"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1103/1103/1103_Death.png": {
+        "md5": "7e286d5965fa3c0572846d1776ac5210"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1103/1103/1103_Run.png": {
+        "md5": "93e4e27ecd7fc5da5fa790c617954d39"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1201/1201/1201_Attack.png": {
+        "md5": "171c5a7808d1e17016f112fb4aa8db11"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1201/1201/1201_Death.png": {
+        "md5": "6af9c6efcd2488691e2c5ed646f1afde"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1201/1201/1201_Run.png": {
+        "md5": "b31e33eea74f2a10f3ad8054d290c250"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/120101/120101/120101_Attack.png": {
+        "md5": "8da9c20cb52b9454be3690bc6568ebca"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/120101/120101/120101_Death.png": {
+        "md5": "fabceb874c31fecfbffbc13b7ad6ea21"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/120101/120101/120101_Run.png": {
+        "md5": "271f81fe95fcdd136eb1cec67c22c592"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1501/1501/1501_Attack.png": {
+        "md5": "988d328bed1327e3e862350b479203ab"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1501/1501/1501_Death.png": {
+        "md5": "264231e55e6131e5ce564d180167d476"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1501/1501/1501_Run.png": {
+        "md5": "dcc02bed08a905d01968345d5c25f11a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1502/1502/1502_Attack.png": {
+        "md5": "352eeee7ad35cca51d6ec5dd4b5598c3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1502/1502/1502_Death.png": {
+        "md5": "fba574af91c5658a061c038c4a068f6a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1502/1502/1502_Run.png": {
+        "md5": "61c1a42078ee5bb70f1d8f3b8e0a1fd2"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1503/1503/1503_Attack.png": {
+        "md5": "5390634761e7dabca936e2f916cd2f3f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1503/1503/1503_Death.png": {
+        "md5": "394332849c9a6aaace565af865f151a4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1503/1503/1503_Run.png": {
+        "md5": "cb834f8f4563e21ad540cea147d66612"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1504/1504/1504_Attack.png": {
+        "md5": "7970a170d927e200c682e969a0cdc354"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1504/1504/1504_Death.png": {
+        "md5": "f1025f496a8d6be30298990602458e17"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1504/1504/1504_Run.png": {
+        "md5": "6cbf0ebcd3c468dc093521d45727f3c9"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1601/1601/1601_Attack.png": {
+        "md5": "369f9f675c8579554d49a18c5e7096ed"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1601/1601/1601_Death.png": {
+        "md5": "f5377542f1274a8399898eb6f32c6d78"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1601/1601/1601_Run.png": {
+        "md5": "3bab8d48da52c0d6c6b5a59c5f4f9770"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/160101/160101/160101_Attack.png": {
+        "md5": "032c1eed1c8d0f69c8437ef606870306"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/160101/160101/160101_Death.png": {
+        "md5": "4fbf0017a11a315d589210eba4140788"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/160101/160101/160101_Run.png": {
+        "md5": "ce9d037fa43e7fba7b50ee2da6a5c951"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1801/1801/1801_Attack.png": {
+        "md5": "0d57122511ea70f7190d176b99edb7f6"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1801/1801/1801_Death.png": {
+        "md5": "d6146b585be3926d53c87ed38482aabd"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/1801/1801/1801_Run.png": {
+        "md5": "a95a44b4e90b22f172592103d05d362a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2101/2101/2101_Attack.png": {
+        "md5": "8936090f74381d9d0f6e20e3c2a2209e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2101/2101/2101_Death.png": {
+        "md5": "e93a660eb1828320a17a3e773a72bdeb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2101/2101/2101_Run.png": {
+        "md5": "83979365a6b5e5e8c146562f9012c932"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2102/2102/2102_Attack.png": {
+        "md5": "bb438bf34ef09f016261d3349b5b0006"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2102/2102/2102_Death.png": {
+        "md5": "4bf8fc2040ec0bd0f841a0d009737294"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2102/2102/2102_Run.png": {
+        "md5": "2f6671c058ed2f781c572a2989a3a591"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2201/2201/2201_Attack.png": {
+        "md5": "33664717a9bf8d6e2aa41f01281a2b87"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2201/2201/2201_Death.png": {
+        "md5": "f6e1b8338f4816863c380ede6251b202"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2201/2201/2201_Run.png": {
+        "md5": "8db85007c9b0c081007b9ef2b5c8dee5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/220101/220101/220101_Attack.png": {
+        "md5": "cf8337488389ced88b64968e7a54e897"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/220101/220101/220101_Death.png": {
+        "md5": "457842ed42cab543eb6243b29f85202b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/220101/220101/220101_Run.png": {
+        "md5": "919ee997f028dba051212625f78fe65f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2301/2301/2301_Attack.png": {
+        "md5": "daf0023b13df85587e5f4d65b9ea1efb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2301/2301/2301_Death.png": {
+        "md5": "b0d8f0e184e03cb87d201aebe2aae915"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2301/2301/2301_Run.png": {
+        "md5": "f8520766ae5c7206643914f372d84d19"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2401/2401/2401_Attack.png": {
+        "md5": "be2a9ffe2e51e8560e197e56688a775d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2401/2401/2401_Death.png": {
+        "md5": "463216a97e0b9e6d0fce7906034b73e5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/2401/2401/2401_Run.png": {
+        "md5": "7b332496124454fb7cfe052f5f4c2842"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3101/3101/3101_Attack.png": {
+        "md5": "bca5e7e008d5f2cc6b0f4b23dbe9928c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3101/3101/3101_Death.png": {
+        "md5": "a1dc2862353cc2879053c3fc2b321073"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3101/3101/3101_Run.png": {
+        "md5": "0323647806cb2e3cbd75f4e4cb63c6f4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3102/3102/3102_Attack.png": {
+        "md5": "71ea4e70583f9bded720ec771f6742ae"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3102/3102/3102_Death.png": {
+        "md5": "9824ea4dd70275fdd4db85299e568493"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3102/3102/3102_Run.png": {
+        "md5": "864d323532900f929baed4a058da52f4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3103/3103/3103_Attack.png": {
+        "md5": "dde294ee47d88081b4654200d1ecce56"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3103/3103/3103_Death.png": {
+        "md5": "36eb1a331712bc384dc576f7775c8d8e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3103/3103/3103_Run.png": {
+        "md5": "2f20fb40def6318c7335e0060e22aa70"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3104/3104/3104_Attack.png": {
+        "md5": "7771603e7e510b02ddd1f8f56dcb714b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3104/3104/3104_Death.png": {
+        "md5": "738d3717238114a25197a000df948f8f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3104/3104/3104_Run.png": {
+        "md5": "a4f4e1810e4eec1994c5ec4ed067927f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3201/3201/3201_Attack.png": {
+        "md5": "568b331f96d221f05191e5b9c00b7476"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3201/3201/3201_Death.png": {
+        "md5": "d50c287ae26b9eb8cec0b518c1219202"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3201/3201/3201_Run.png": {
+        "md5": "852d1945059d4ec2c457583942aea508"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3201/3201/3201_Skill.png": {
+        "md5": "a6edcba7b3211a85b5182bff7e9342c4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3202/3202/3202_Attack.png": {
+        "md5": "a9874fd39d0d8d19c54a2a265997039f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3202/3202/3202_Death.png": {
+        "md5": "22b5dce4f5ed5a490a4b0e907f27a6ae"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3202/3202/3202_Run.png": {
+        "md5": "1fce79232e049e7bf2938de445ac7b1b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3203/3203/3203_Attack.png": {
+        "md5": "c7056f0f50bacf47302547165554cc65"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3203/3203/3203_Death.png": {
+        "md5": "e8e7a35fa8d0061c2395ee1fbea7b131"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3203/3203/3203_Run.png": {
+        "md5": "36e404e13330fbb8a618e75492554e88"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3301/3301/3301_Attack.png": {
+        "md5": "5fac9f89dd562c21f7f1e9f7d2030628"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3301/3301/3301_Death.png": {
+        "md5": "b4e1f09d6a9932b90e711977932bc864"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/3301/3301/3301_Run.png": {
+        "md5": "0d06f13f5ad23907bef9e132d62e21c7"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4101/4101/4101_Attack.png": {
+        "md5": "3f47260fd00621b22261ab28bdba1422"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4101/4101/4101_Death.png": {
+        "md5": "d17c716c14c19ff5ad51ee633b87888f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4101/4101/4101_Run.png": {
+        "md5": "3d58be904ab191130cbc3abeb2ca2ccd"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4102/4102/4102_Attack.png": {
+        "md5": "6afe82390de9f9ca60548f16ff771beb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4102/4102/4102_Death.png": {
+        "md5": "a9648a0730c9a07c6aa7bd8c5031ba27"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4102/4102/4102_Run.png": {
+        "md5": "be6a050cf7b565552e1474c266b51697"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4103/4103/4103_Attack.png": {
+        "md5": "c9ae6d3e6ae242cc8dfa080c4da948b5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4103/4103/4103_Death.png": {
+        "md5": "d8de610fa0f9bcdb63c497c200a839e5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4103/4103/4103_Run.png": {
+        "md5": "b16672a1922921c0f877c1c6e82f9942"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4201/4201/4201_Attack.png": {
+        "md5": "3254ffcffe6397c596ad82346c21a7a9"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4201/4201/4201_Death.png": {
+        "md5": "e75aa455ce4b51be3fa7383ec8716f43"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4201/4201/4201_Run.png": {
+        "md5": "a8bce585ee06849bd0627989d4000f50"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4202/4202/4202_Attack.png": {
+        "md5": "3eb3e369ff85f0dd9cf6107708437c6d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4202/4202/4202_Death.png": {
+        "md5": "b72a5677014b41f6c52b100b80ac5ba6"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4202/4202/4202_Run.png": {
+        "md5": "42f3591c729c359cb5d35f117c8f6186"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4301/4301/4301_Attack.png": {
+        "md5": "b9156c41af3fc85af2e6a836c0177c63"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4301/4301/4301_Death.png": {
+        "md5": "42704ae990cc31ab7ba221275188a6b4"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/4301/4301/4301_Run.png": {
+        "md5": "9c469cbe3cb3c787e9c98de33b958b8e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5101/5101/5101_Attack.png": {
+        "md5": "ba1346e6a48671ac445c94d399486a40"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5101/5101/5101_Death.png": {
+        "md5": "a52806c538b26c3a0a92c741e6b1c780"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5101/5101/5101_Run.png": {
+        "md5": "0a37d44cb85debabbfe89b1b5b344577"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5102/5102/5102_Attack.png": {
+        "md5": "0823230b5769a9dbcd6889f21abea317"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5102/5102/5102_Death.png": {
+        "md5": "2a9ce8ad9ba3ce7e89bad8758aaa585f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5102/5102/5102_Run.png": {
+        "md5": "2c05e8c256f3dd08419d2efa84480aab"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5301/5301/5301_Attack.png": {
+        "md5": "3a1f8623c3a1f0da2227b65ececa3bde"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5301/5301/5301_Death.png": {
+        "md5": "3258d54d7616a15d5153b45cc6735583"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5301/5301/5301_Run.png": {
+        "md5": "cea941ba7b37fb00cb6819cf88dd5f7d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5401/5401/5401_Attack.png": {
+        "md5": "47de728b4639b1183087442a94c5a589"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5401/5401/5401_Death.png": {
+        "md5": "d7ea78e25422d6f75b370c26e269fab8"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Character/5401/5401/5401_Run.png": {
+        "md5": "29c7de123f7e4ac92160edc8c2616c4a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1101.png": {
+        "md5": "73a0addf910199260da370d40bb11dab"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1102.png": {
+        "md5": "a615d1f1bf532c284da49cf64e1983d8"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1103.png": {
+        "md5": "ac7361a7d1f9b96a5a01fc058a396a59"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1201.png": {
+        "md5": "b09c7879f255d1dbb03ea362ddea868d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/120101.png": {
+        "md5": "ccca09472b521e9d7813fbe05f1bd0f3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1501.png": {
+        "md5": "e3482bab5cd539e4f839a438947f8d80"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1502.png": {
+        "md5": "fdf8b2a8b57e0609058e28f87c80e34d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1503.png": {
+        "md5": "b7a1519cdd5b02bed94af7a01265c2c1"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1504.png": {
+        "md5": "52f100b0b048ca27a912be0f1bab63be"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1601.png": {
+        "md5": "6b4006b64abdf7968304ca1532a9f1cb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/160101.png": {
+        "md5": "1c8e24363dba41ebbd67b9048116af5d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/1801.png": {
+        "md5": "19236e7e12e80f7bd912050b4518413a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/2101.png": {
+        "md5": "ba80d8228acf7880d674df51cced811e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/2102.png": {
+        "md5": "9b66fc5f4544dc2f2a959a688af5db29"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/2201.png": {
+        "md5": "5d3dccbf8daf31d25f953eccbfc1ebf8"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/220101.png": {
+        "md5": "e0ebbed4022a4137de49dcbf9e2b5fe9"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/2301.png": {
+        "md5": "a6721815b16ff2818510a4136993dd43"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/2401.png": {
+        "md5": "488867f348e6c1d979523a1ebd660e72"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3101.png": {
+        "md5": "4c3b110572a633e326738e77f44b80fc"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3102.png": {
+        "md5": "3594540d8c38c70b4d8ce2bb41b213d7"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3103.png": {
+        "md5": "45aa5cb5855c0f1a147ac21d71f7adfb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3104.png": {
+        "md5": "eed31b8e1b4babf8014e7edf1520fb9c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3201.png": {
+        "md5": "ea2f00536a2ff80b4fa245bbc76b0b69"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3202.png": {
+        "md5": "5e34df023d6e9610902c76ee4972e510"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3203.png": {
+        "md5": "ec0572deebd1effba1a58bbbcdf2ceff"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/3301.png": {
+        "md5": "91db86748ae41d3fcc9328712b5b6b70"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4101.png": {
+        "md5": "813b2fc52083e0fb5033b8ef379f3afb"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4102.png": {
+        "md5": "a25f32118a9aa4ef50f844d0a5f10c65"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4103.png": {
+        "md5": "ad8622cfd1a35a77267037093a74ebce"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4201.png": {
+        "md5": "586be5cd84f585ca00f9a8a25da2943b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4202.png": {
+        "md5": "697e097281a21338cc42c31c86a946cc"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/4301.png": {
+        "md5": "be5d603a8a1e44aa8483dea12ac2fd9c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/5101.png": {
+        "md5": "eb9338ba659b990cf453c9a15ca97dc5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/5102.png": {
+        "md5": "21d39cb146c1a5f570b1e882fb9c05d1"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/5301.png": {
+        "md5": "e0a3978031b0718ab68e05c0ebbb0573"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Icon/5401.png": {
+        "md5": "8c88ae50cc5c58349c47036f134f28e3"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10001/10001_Attack.png": {
+        "md5": "f7ba0b1343424d7fcb8353197e7e9e18"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10001/10001_Death.png": {
+        "md5": "487f4643b5bdbb158ffcfa6040df0e7f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10001/10001_Hit.png": {
+        "md5": "678b23e53d0413ffc5d8c4c85e948fa1"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10001/10001_Run.png": {
+        "md5": "a0b66c0cc139c78092dde4a006212441"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10002/10002_Attack.png": {
+        "md5": "12e8dae477efbcd4d87290f9676a3a0d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10002/10002_Death.png": {
+        "md5": "684ab681d5d40b9215138733137787ac"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10002/10002_Hit.png": {
+        "md5": "7ebd6eb48f68e88371d9b28f8d29ba7b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10002/10002_Run.png": {
+        "md5": "905a3586dc5ede734fcf2f099a2fd5fa"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10003/10003_Attack.png": {
+        "md5": "b8fbe2aca88734730f3b88683ae91f89"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10003/10003_Death.png": {
+        "md5": "4815290c56f09b13ca32e7355b6f9c52"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10003/10003_Hit.png": {
+        "md5": "3b41652407e0d2198fcdacff733fabf5"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10003/10003_Run.png": {
+        "md5": "8146d40960ad19fb00e55051c46f7bc0"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10004/10004_Attack.png": {
+        "md5": "7fb58ab460151281417580e2236d43b2"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10004/10004_Death.png": {
+        "md5": "b9abb2391327bdfc88749216937bbe1f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10004/10004_Hit.png": {
+        "md5": "d78b0c67f321e337f8cd7926e1a56b7f"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10004/10004_Run.png": {
+        "md5": "c9c4a3c86ddcfbcff51cfad9d97d904a"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10005/10005_Attack.png": {
+        "md5": "19defa191d46fa2d541a5eb01dfcb68e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10005/10005_Death.png": {
+        "md5": "322dbc42be233453baaa88a9c2f33461"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10005/10005_Hit.png": {
+        "md5": "8bf7df993d81cae1f3bdf735ea62368d"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10005/10005_Run.png": {
+        "md5": "1f25be5b0b09df5c24e6011e68455eff"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10006/10006_Attack.png": {
+        "md5": "293d2162d7f43832af469400513543fa"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10006/10006_Death.png": {
+        "md5": "9f0690c6628fbb0925c69da33f5946ae"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10006/10006_Hit.png": {
+        "md5": "0f6e898a76d3aee95fed6d399460363c"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10006/10006_Run.png": {
+        "md5": "867746e5520d1dba0ca4e877dce98d89"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10007/10007_Attack.png": {
+        "md5": "45be232a675ef029760c8550df0afbee"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10007/10007_Death.png": {
+        "md5": "cf2311947bf05f7390a599701bf9c281"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10007/10007_Hit.png": {
+        "md5": "dbc0ff453cdf3c3aaefe3f7a65375b9b"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10007/10007_Run.png": {
+        "md5": "f68bd69a88a0e56a1a35db0deb06ae1e"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10008/10008_Attack.png": {
+        "md5": "1009e9a7373f6e1bc26aba14a7deba76"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10008/10008_Death.png": {
+        "md5": "527f7d3d199a6742a18d0d7d02754324"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10008/10008_Hit.png": {
+        "md5": "c25858a3556a28a56bec5b1554eeee88"
+    },
+    "/EM/Binaries/Win64/AFKSupport/Res/Runtime/Monster/10008/10008_Run.png": {
+        "md5": "43cbc7b92fee065edd88821e80601c9a"
+    },
+    "/EM/Binaries/Win64/aliyun/aliyun-log-c-wrapper.dll": {
+        "md5": "8d68c7f8f1b4fb0941a546199581afee"
+    },
+    "/EM/Binaries/Win64/aliyun/libcrypto-3-x64.dll": {
+        "md5": "595ba412285403bd2c9f715d39acbec5"
+    },
+    "/EM/Binaries/Win64/aliyun/libcurl.dll": {
+        "md5": "7d50bad2f681f40da89d4f26ec7e11a3"
+    },
+    "/EM/Binaries/Win64/aliyun/libssl-3-x64.dll": {
+        "md5": "fe6dd3f239d4f3e3a50bd1819bfc0768"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-Base.dat": {
+        "md5": "929ba241e3ee2c571307ae1cbcbbeeb1"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-BASE.sys": {
+        "md5": "4b6e447545425439400cdd80eb54eb6c"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-Base64.dll": {
+        "md5": "b79494d239df1c9ff2620f1ecd2f4348"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-CORE.sys": {
+        "md5": "115c54da146d62430899e04042ceb803"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-CORE.sys2": {
+        "md5": "abcde568ac5ea1280cece07f2e2dd6a7"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-CORE.sysa": {
+        "md5": "155fa1c0c4770325b502ccc9a0c5a3a8"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-CORE.sysa2": {
+        "md5": "41cbf0c1a99a60d4cd0bf07629464d3e"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-Service64.exe": {
+        "md5": "3fb85792751396e75602f8e652050dcf"
+    },
+    "/EM/Binaries/Win64/AntiCheatExpert/ACE-Setup64.exe": {
+        "md5": "7cba82cb24487229e3745221b5f94a43"
+    },
+    "/EM/Binaries/Win64/thirdparty64/cef_sandbox.lib": {
+        "md5": "447d9ed10614654dd47f1ed87c99b9ff"
+    },
+    "/EM/Binaries/Win64/thirdparty64/chrome_100_percent.pak": {
+        "md5": "6111725613006fce12fa37af204984ed"
+    },
+    "/EM/Binaries/Win64/thirdparty64/chrome_200_percent.pak": {
+        "md5": "23db6c0f8258d6fcdcc41586df669cb4"
+    },
+    "/EM/Binaries/Win64/thirdparty64/chrome_elf.dll": {
+        "md5": "f6b972f171a7c7e0c23084840ac3bc1b"
+    },
+    "/EM/Binaries/Win64/thirdparty64/d3dcompiler_47.dll": {
+        "md5": "abe034c17e745bb9067ba38c18568880"
+    },
+    "/EM/Binaries/Win64/thirdparty64/icudtl.dat": {
+        "md5": "76bef9b8bb32e1e54fe1054c97b84a10"
+    },
+    "/EM/Binaries/Win64/thirdparty64/libcef.dll": {
+        "md5": "d72b773a9d00ea010ba523b2f9604e81"
+    },
+    "/EM/Binaries/Win64/thirdparty64/libcef.lib": {
+        "md5": "63782489c6615f689a74ece27e8dfcd3"
+    },
+    "/EM/Binaries/Win64/thirdparty64/libEGL.dll": {
+        "md5": "fe799460d1f8253da190dca6521e18b0"
+    },
+    "/EM/Binaries/Win64/thirdparty64/libGLESv2.dll": {
+        "md5": "e5c574e6ef5cb133853df965ab7f0637"
+    },
+    "/EM/Binaries/Win64/thirdparty64/PcUsdkexe.exe": {
+        "md5": "2877012358d227eee7accf20b9718b8c"
+    },
+    "/EM/Binaries/Win64/thirdparty64/resources.pak": {
+        "md5": "9978872f9159da84e422e324144ae31a"
+    },
+    "/EM/Binaries/Win64/thirdparty64/snapshot_blob.bin": {
+        "md5": "04d8e967d61e02a74aade39e8c1d9a2e"
+    },
+    "/EM/Binaries/Win64/thirdparty64/v8_context_snapshot.bin": {
+        "md5": "16cf86848a0bc06cfd7263709c532c93"
+    },
+    "/EM/Binaries/Win64/thirdparty64/vk_swiftshader.dll": {
+        "md5": "5c7460c7ae5da980a705defac69b8b44"
+    },
+    "/EM/Binaries/Win64/thirdparty64/vk_swiftshader_icd.json": {
+        "md5": "8642dd3a87e2de6e991fae08458e302b"
+    },
+    "/EM/Binaries/Win64/thirdparty64/vulkan-1.dll": {
+        "md5": "ef54eb95ac667aabdb20bb9179849db4"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/am.pak": {
+        "md5": "b629dc187040297d8def60fc1f58938c"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ar.pak": {
+        "md5": "8bd72f6a54a8e01c595f3e1b5ac0c5d8"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/bg.pak": {
+        "md5": "05dc7b492043bd0d109561be888d49c5"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/bn.pak": {
+        "md5": "5a711afc07495d2a428e589c0f44cf47"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ca.pak": {
+        "md5": "1bb70a84239e39f6aba9f23fa16b6dfc"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/cs.pak": {
+        "md5": "dc29c17f75f0674c4fa592c23d18ef77"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/da.pak": {
+        "md5": "95f3ca684ed2eb97a6d30a2e2880b2fa"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/de.pak": {
+        "md5": "16d37e9b6e5d79a3e794f4eece9e3a04"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/el.pak": {
+        "md5": "568bc527a81f059eb7ad9a12d73c937b"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/en-GB.pak": {
+        "md5": "2a5502f58fe4b35c8bcea1f3b4130238"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/en-US.pak": {
+        "md5": "86496c78e240e7af23c3650556ef5428"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/es-419.pak": {
+        "md5": "c8f74171d26afbcb7bd59ef14044fc05"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/es.pak": {
+        "md5": "8f796cb3504e7fd9be54444155d0e16a"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/et.pak": {
+        "md5": "551380961d4c7f03b34d432209188489"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/fa.pak": {
+        "md5": "58d37031a9db26bbe4049c14e0ba40a1"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/fi.pak": {
+        "md5": "761178543197c12bc79e5712f7cd7185"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/fil.pak": {
+        "md5": "3dd325be4f3fb7a94a994a33f7d9c8f7"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/fr.pak": {
+        "md5": "c356fbe00f76fa2188ee5615f75979a6"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/gu.pak": {
+        "md5": "8a46db411783439a2f1d066c4dee8dc7"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/he.pak": {
+        "md5": "a88fb28bad039b2179d72e5e5b428934"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/hi.pak": {
+        "md5": "3bd66656ffa047b8f8da4f5b90656f60"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/hr.pak": {
+        "md5": "57463f753435b3a1d5abe67915770a9e"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/hu.pak": {
+        "md5": "fa59f59951b947e3ff1751df3bc27ef3"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/id.pak": {
+        "md5": "79e7e67253ae92a86c1964f0a9917965"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/it.pak": {
+        "md5": "8929007bb318ff9045eddb129b2590ba"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ja.pak": {
+        "md5": "8a5a12266a77f74da8f339723e708719"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/kn.pak": {
+        "md5": "deb6ef9ebb770edd2cd5052b7f0cdf69"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ko.pak": {
+        "md5": "7cdd16aa177fd5cfda6dd18a6727af8d"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/lt.pak": {
+        "md5": "25c058deb3108c2cebd8f75df8b55a5a"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/lv.pak": {
+        "md5": "532252f4bf485fa1dbc7c2ba06abcd87"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ml.pak": {
+        "md5": "476bacd88309c4f24079275a588e118d"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/mr.pak": {
+        "md5": "d19d1b16e6345b8eb31c9ecc160f9816"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ms.pak": {
+        "md5": "3a3add3e1e93995354bc09173c8149c1"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/nb.pak": {
+        "md5": "a61bfd0afc04faa3b053dafc878f0db5"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/nl.pak": {
+        "md5": "4c1426b97f141d04a3c2bdf999b6ee09"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/pl.pak": {
+        "md5": "34bbe48e1e1a918667a04670cd93f4f4"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/pt-BR.pak": {
+        "md5": "20df4ec3b9d61820d67a409612f1620f"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/pt-PT.pak": {
+        "md5": "c65b5795b3947bcf55508f18c2edb86a"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ro.pak": {
+        "md5": "ac2ed5a8819da5dfa2306692d7ec431d"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ru.pak": {
+        "md5": "6076594f6e41b6821327728bd81555cb"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/sk.pak": {
+        "md5": "2c38f6736c32901a061d6bb38a858a23"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/sl.pak": {
+        "md5": "636c00cf237afcbb37d6389f3a4a5dcc"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/sr.pak": {
+        "md5": "74417ac5f5905c8293ea42228f70ab1c"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/sv.pak": {
+        "md5": "1ef1e59707682e86961d16f7a60d529a"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/sw.pak": {
+        "md5": "b3cb11a6786ea4a90b39b50ca05e18c3"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/ta.pak": {
+        "md5": "e65ddf19ca5acffe0d100bdcc0741548"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/te.pak": {
+        "md5": "66074afecb5a02b19a9176b987ff7346"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/th.pak": {
+        "md5": "adc13da900fc8679e38bd20bedfa8a1d"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/tr.pak": {
+        "md5": "e5e3a9a8a31668c28a2d60dc839391d9"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/uk.pak": {
+        "md5": "4ca72e11b6961cea02f4c8d04c114cb3"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/vi.pak": {
+        "md5": "093a51f05312bbfdd8dcb1fc2054d0a2"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/zh-CN.pak": {
+        "md5": "3a0a3dd681899e384993ea3ea67facb4"
+    },
+    "/EM/Binaries/Win64/thirdparty64/locales/zh-TW.pak": {
+        "md5": "7b3a13e6c6a7977a820f4c4c3e263c4e"
+    },
+    "/EM/Binaries/Win64/thirdparty64/swiftshader/libEGL.dll": {
+        "md5": "c307135e17db5de7b807df91b7565459"
+    },
+    "/EM/Binaries/Win64/thirdparty64/swiftshader/libGLESv2.dll": {
+        "md5": "6d7d91be5c3543c9caa2340f31f06dcb"
+    },
+    "/EM/Binaries/Win64/thirdparty64/web/verificationcodesecurity/captcha.html": {
+        "md5": "c319537824bad45d647dc743cb5e9a27"
+    },
+    "/EM/Binaries/Win64/thirdparty64/web/verificationcodesecurity/TCaptcha.js": {
+        "md5": "cf7b274886b1bd3589c2eac6f75b29f4"
+    },
+    "/EM/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+        "md5": "0b9a4cbfc618c1854ef93834f24c203c"
+    },
+    "/EM/Content/Paks/pakchunk0-WindowsNoEditor.sig": {
+        "md5": "0e06752495ab0167720e0a7dd52cd767"
+    },
+    "/EM/Content/Paks/pakchunk0optional-WindowsNoEditor.pak": {
+        "md5": "747c4d26c0ee79c181055f3485aed7ff"
+    },
+    "/EM/Content/Paks/pakchunk0optional-WindowsNoEditor.sig": {
+        "md5": "b4da8161f40083c0a5f5f4a76dcaf4cb"
+    },
+    "/EM/Plugins/FMODStudio/Binaries/Win64/fmod.dll": {
+        "md5": "f864bdafd26e202a92ef05729f081748"
+    },
+    "/EM/Plugins/FMODStudio/Binaries/Win64/fmodstudio.dll": {
+        "md5": "c3b0584d6c69180ce9952a4801a79e30"
+    },
+    "/EM/Plugins/HeroUSDKPlugin/Resources/Web/Config/channelInitConfig": {
+        "md5": "1481e527b92faccccc6c01e23d259251"
+    },
+    "/EM/Plugins/HeroUSDKPlugin/Resources/Web/Config/usdkInitConfig": {
+        "md5": "3f5fd41d3ef04e4d0c2a41260b517562"
+    },
+    "/EM/Plugins/TapCommon/Source/ThirdParty/Windows/taptap_api.dll": {
+        "md5": "676dbfa677f7fbb2c42d54124d90880d"
+    },
+    "/EM/Plugins/WeLingPipeSDK/ThirdParty/Win64/libs/NamedPipeClient.dll": {
+        "md5": "3844de70eae5a2154c40046775f069a6"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/chrome_elf.dll": {
+        "md5": "fc626beca1d1051a02b36a4405ef66fb"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/d3dcompiler_43.dll": {
+        "md5": "1c9b45e87528b8bb8cfa884ea0099a85"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/d3dcompiler_47.dll": {
+        "md5": "a7675ddea31dbacd14cc6e9199f7641f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/icudtl.dat": {
+        "md5": "bc7f54e4df91c9137dced27976228b66"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/libcef.dll": {
+        "md5": "cdabeb796e713cbd64f640f6ff2cbd6b"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/libEGL.dll": {
+        "md5": "50c717ab7624384b2b2d8a953263beb2"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/libGLESv2.dll": {
+        "md5": "dd3f55559ca3eb1a89e7d696c8c5de53"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/natives_blob.bin": {
+        "md5": "94855c31f6c24656a6d67ceae0b04cca"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/snapshot_blob.bin": {
+        "md5": "dfb3f71057e263620565783f9f676fb4"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef.pak": {
+        "md5": "1a909a4e490c1121c0e01c94be4d8c77"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_100_percent.pak": {
+        "md5": "353041a41d9da52ffefcc37c89dbb83b"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_200_percent.pak": {
+        "md5": "78cf51888cf52a0f6131e948b2385c62"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/cef_extensions.pak": {
+        "md5": "03e4b627d65ccca6b810b99ef86dc88f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/devtools_resources.pak": {
+        "md5": "75885f20b96687eb1a91905da87397dd"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/am.pak": {
+        "md5": "df0db5ceaee6af95c163b3bd22efabc4"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ar.pak": {
+        "md5": "22299027a8a31c24a2f667f218163621"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bg.pak": {
+        "md5": "f6d256329b24a73d131a442fe1bdcd05"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bn.pak": {
+        "md5": "37b37cdc6136fc8a0f5232bcaae9443e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ca.pak": {
+        "md5": "98c2430f86321e05ffa21fb5de8e0823"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/cs.pak": {
+        "md5": "ba68d98c5741feea3a2a8b3062e6b33c"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/da.pak": {
+        "md5": "62593b1c724fa2f7909683676e517ee5"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/de.pak": {
+        "md5": "87f8df5088cf2e324e0b50a788e41b1e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/el.pak": {
+        "md5": "37f2d16ff1e6423fe6c93bb5f3704f78"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-GB.pak": {
+        "md5": "af1aee16186d1f5b808fea62788ba65b"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-US.pak": {
+        "md5": "32a7083e4afed6cbdd87489bf00fb72e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es-419.pak": {
+        "md5": "3a5e07e83ab696325194fda667f40adb"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es.pak": {
+        "md5": "9a6a00edf4f4aebe264335d32dfbdd5a"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/et.pak": {
+        "md5": "b706ebcee9553e038b82479edccf4165"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fa.pak": {
+        "md5": "d208ba29eb26f7325f7f055b4e6f3ba0"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fi.pak": {
+        "md5": "cd2443564cb7216f3a52578c76e83c80"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fil.pak": {
+        "md5": "ecdd6b5ebe2bd4c7e40a637ebc00f363"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fr.pak": {
+        "md5": "a0fb5f9fa4237ffcd73fb9a0b75df93f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/gu.pak": {
+        "md5": "af47fe7576ef7f957a3dad4c2dbee25e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/he.pak": {
+        "md5": "9b57b3e79446429691b04c848443ec1f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hi.pak": {
+        "md5": "48dcfd6dbb6054b00f2eaaa98eb2854d"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hr.pak": {
+        "md5": "7803ed6631f55e56209a5a82e2c63e9e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hu.pak": {
+        "md5": "fe1a0fdb4f2102b21306ab175ad07d74"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/id.pak": {
+        "md5": "4b8cbfcd0cc3cbd95b46ff927e17d3cc"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/it.pak": {
+        "md5": "814924c80224d39186d32d876c38a930"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ja.pak": {
+        "md5": "49158449aedda1f3b020b5557ac0cf9a"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/kn.pak": {
+        "md5": "8bff968d6f06d429759675eb278fee83"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ko.pak": {
+        "md5": "0a73db278ddb5abcbe43ad4066bf239b"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lt.pak": {
+        "md5": "4a8f1111461833ba54bbf9a2c06d4896"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lv.pak": {
+        "md5": "7c763171bdde1a6a8358180ed585034e"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ml.pak": {
+        "md5": "02809db4176d1a0819562a0c9707b893"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/mr.pak": {
+        "md5": "ce0b8d9a5d379aeef89f4755e283a273"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ms.pak": {
+        "md5": "96477cd1228bb45f0597c079492fdace"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nb.pak": {
+        "md5": "06b059219b57a339f6f324b2ca16ed78"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nl.pak": {
+        "md5": "b199dfcb09fbbc226c07b4091d654669"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pl.pak": {
+        "md5": "9d831f342acb5ec998ba9a7368239759"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-BR.pak": {
+        "md5": "6d7bca559226543213e0bb122efd95d6"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-PT.pak": {
+        "md5": "fa370bc586055c3f9c518af9d0070e5c"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ro.pak": {
+        "md5": "00199374b56500de5d89bcb1eaf9bca0"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ru.pak": {
+        "md5": "531b7ab45701c376fbb35d09b641c386"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sk.pak": {
+        "md5": "36fd894c0d958c754b5544754cb74af8"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sl.pak": {
+        "md5": "aa47507900c5c6a12074e6b928f8f5eb"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sr.pak": {
+        "md5": "f87c694d5d45e2fce3640d7f10d58f1f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sv.pak": {
+        "md5": "536462c950527c7a68b4bdca15feaed9"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sw.pak": {
+        "md5": "c55b06f4e9b461803bb768a6ffa9100a"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ta.pak": {
+        "md5": "5885c004fc8bb9a138f5ebdaf2601b2f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/te.pak": {
+        "md5": "95479ec9ff43dae880acae39f8c9b710"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/th.pak": {
+        "md5": "841f0db1bd81e44ee9825d1d56d34d8a"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/tr.pak": {
+        "md5": "050b25ecc7718e55e3fcec5a7b239d7d"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/uk.pak": {
+        "md5": "3fc1f166ec7c2efa83ef153ad584b78f"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/vi.pak": {
+        "md5": "fd23fb189a14b3f9e5dc25d84d6af873"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-CN.pak": {
+        "md5": "889d29f0d68c8bab9ebf2c7426f3613a"
+    },
+    "/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-TW.pak": {
+        "md5": "59cb5352e750cb44a07eae223f30c3c9"
+    },
+    "/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll": {
+        "md5": "a970b7fcc13c18a1998cf65a5b8cb699"
+    },
+    "/Engine/Binaries/ThirdParty/HLMediaLibrary/Windows/Release/x64/HLMediaLibrary.dll": {
+        "md5": "af45609abb71abbaf18eeebc6ea05f0b"
+    },
+    "/Engine/Binaries/ThirdParty/NVIDIA/GeForceNOW/Win64/GfnRuntimeSdk.dll": {
+        "md5": "c5be9b2846ad20b7abf3b1e3afe3f3ff"
+    },
+    "/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll": {
+        "md5": "75a2969970775c2999e5c0e9bd11dacf"
+    },
+    "/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll": {
+        "md5": "cd1f16736ccc5dd8c8ce8525957f4cfb"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/ApexFramework_x64.dll": {
+        "md5": "8028d083cfe344ae2472a2ca2675b745"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/ApexFramework_x64.pdb": {
+        "md5": "474ca3694d04831d62e32b9c8d8e2508"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/APEX_Clothing_x64.dll": {
+        "md5": "a7d945b21b084a97d2797c1097f94d92"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/APEX_Clothing_x64.pdb": {
+        "md5": "aef8dc6691664b32d7355f153df0a7f0"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/APEX_Legacy_x64.dll": {
+        "md5": "732297cf82a8e30ee03aa7a75700f69e"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/APEX_Legacy_x64.pdb": {
+        "md5": "a23894542e6a9fed4c3d011da0811be4"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/NvCloth_x64.dll": {
+        "md5": "c103356937050719aaaa49e273184b3d"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/NvCloth_x64.pdb": {
+        "md5": "5b0e55f59a560dbd15aaa5b448eefdd1"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3Common_x64.dll": {
+        "md5": "596971791e6f201a1ba18bde0bbf0031"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3Common_x64.pdb": {
+        "md5": "fc89e9ef042a0f642d1ae925f444d14a"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3Cooking_x64.dll": {
+        "md5": "065ee9156145200fca2e210bd46cf6d3"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3Cooking_x64.pdb": {
+        "md5": "f19e774f5705410cb2f9631a51175a01"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3_x64.dll": {
+        "md5": "d58c6276bcd6be96a10b7ed007537ec7"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PhysX3_x64.pdb": {
+        "md5": "f9b8fc13cd2b0de776c4b31073f7ab2a"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PxFoundation_x64.dll": {
+        "md5": "a0ee22c2e39923ea6940d01a47fa9106"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PxFoundation_x64.pdb": {
+        "md5": "7a34c053f8474d5dec67871fd5031810"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PxPvdSDK_x64.dll": {
+        "md5": "8b376c4de841f3ebda13c21d63174ab1"
+    },
+    "/Engine/Binaries/ThirdParty/PhysX3/Win64/VS2015/PxPvdSDK_x64.pdb": {
+        "md5": "0a80ca6512a48c78569fbdfa09f53c60"
+    },
+    "/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll": {
+        "md5": "f453241dec90dbfa5b7322cc4a67a143"
+    },
+    "/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll": {
+        "md5": "ce94029c20227191bf97f6d719b651c5"
+    },
+    "/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll": {
+        "md5": "835591acabfb69a6f9dace12711f2243"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-console-l1-1-0.dll": {
+        "md5": "2c146bc8d73b8944f35506241b9953a9"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-console-l1-2-0.dll": {
+        "md5": "7a55e51d07e1f15221eb11479adbc53f"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-datetime-l1-1-0.dll": {
+        "md5": "f0c9c56f56ffa3adc548173569dbd793"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-debug-l1-1-0.dll": {
+        "md5": "02d669afdabfe420598041b848b71158"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-errorhandling-l1-1-0.dll": {
+        "md5": "944a33d971704ff815a6c90733d0a72e"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-file-l1-1-0.dll": {
+        "md5": "fec01082bccddadad0814f30b43ab078"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-file-l1-2-0.dll": {
+        "md5": "b5060343583e6be3b3de33ccd40398e0"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-file-l2-1-0.dll": {
+        "md5": "2e8995e2320e313545c3ddb5c71dc232"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-handle-l1-1-0.dll": {
+        "md5": "31ffff2c6539b3d2f575500300b93d6b"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-heap-l1-1-0.dll": {
+        "md5": "c7120579bb8f56f8cd4e0d329ece3e9d"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-interlocked-l1-1-0.dll": {
+        "md5": "1144ced0d8198c39f62fc71c1ecf6cb1"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-libraryloader-l1-1-0.dll": {
+        "md5": "2acf6db396a86e2bef9d6ddf6919581f"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-localization-l1-2-0.dll": {
+        "md5": "54d2f426bc91ecf321908d133b069b20"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-memory-l1-1-0.dll": {
+        "md5": "e7b662ffa023b7f07a85ac3fb8910c11"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-namedpipe-l1-1-0.dll": {
+        "md5": "da29d8d5a978e12d07f930f402e14180"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-processenvironment-l1-1-0.dll": {
+        "md5": "d67863ab55ef2a9d195870c360ceaeb4"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-processthreads-l1-1-0.dll": {
+        "md5": "d5fc4afae80dc3abf97b716416bc2952"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-processthreads-l1-1-1.dll": {
+        "md5": "d1b3cc23127884d9eff1940f5b98e7aa"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-profile-l1-1-0.dll": {
+        "md5": "2e19bdbf51d8caf97b2bcb886fdc5b2d"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-rtlsupport-l1-1-0.dll": {
+        "md5": "e8789ec050c879b856f1f13b9cee6f3a"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-string-l1-1-0.dll": {
+        "md5": "a92e0c30499a3be2b4166adafd86d0f4"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-synch-l1-1-0.dll": {
+        "md5": "393ced54d952c843ac9e16354bff642b"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-synch-l1-2-0.dll": {
+        "md5": "dac3e271ef4a287821becda51aa12946"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-sysinfo-l1-1-0.dll": {
+        "md5": "eb3aeb684858b00bc6a90f68e8df5484"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-timezone-l1-1-0.dll": {
+        "md5": "36165a5050672b7b0e04cb1f3d7b1b8f"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-core-util-l1-1-0.dll": {
+        "md5": "4fc1d0fdb7b881793ded358f1880bc16"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-conio-l1-1-0.dll": {
+        "md5": "75e626c3ebf160ebe75c59d3d6ac3739"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-convert-l1-1-0.dll": {
+        "md5": "0485c463cd8d2ae1cbd42df6f0591246"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-environment-l1-1-0.dll": {
+        "md5": "e48a1860000fd2bd61566e76093984f5"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-filesystem-l1-1-0.dll": {
+        "md5": "1193f810519fbc07beb3ffbad3247fc4"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-heap-l1-1-0.dll": {
+        "md5": "a22f9a4cbd701209842b204895fedf37"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-locale-l1-1-0.dll": {
+        "md5": "ba17b278fff2c18e34e47562ddde8166"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-math-l1-1-0.dll": {
+        "md5": "c4cac2d609bb5e0da9017ebb535634ce"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-multibyte-l1-1-0.dll": {
+        "md5": "0d19e7c415f72971239ca241fd960810"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-private-l1-1-0.dll": {
+        "md5": "c3878d148f6a494270738022e8bcd025"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-process-l1-1-0.dll": {
+        "md5": "d8a5c1960281ec59fd4164c983516d7c"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-runtime-l1-1-0.dll": {
+        "md5": "dbd23405e7baa8e1ac763fa506021122"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-stdio-l1-1-0.dll": {
+        "md5": "5df2410c0afd30c9a11de50de4798089"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-string-l1-1-0.dll": {
+        "md5": "aacade02d7aaf6b5eff26a0e3a11c42d"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-time-l1-1-0.dll": {
+        "md5": "0d9afb006f46478008c180b9da5465ac"
+    },
+    "/Engine/Binaries/Win64/api-ms-win-crt-utility-l1-1-0.dll": {
+        "md5": "9b622ca5388b6400705c8f21550bae8e"
+    },
+    "/Engine/Binaries/Win64/concrt140.dll": {
+        "md5": "eb42b164d603672e07997019bb00e4ad"
+    },
+    "/Engine/Binaries/Win64/msvcp140.dll": {
+        "md5": "a1d30ef2114e18e26e2bb96555be81bf"
+    },
+    "/Engine/Binaries/Win64/msvcp140_1.dll": {
+        "md5": "a0b595f95be9cce12bff7ef199f874c4"
+    },
+    "/Engine/Binaries/Win64/msvcp140_2.dll": {
+        "md5": "bbcf50b71928edb1c32c969d0533753c"
+    },
+    "/Engine/Binaries/Win64/msvcp140_codecvt_ids.dll": {
+        "md5": "e42f86965ceb093d95b9c93bd87b179d"
+    },
+    "/Engine/Binaries/Win64/sentry.dll": {
+        "md5": "e7c9eafa8ea2e027cfe9995bf5adc5b1"
+    },
+    "/Engine/Binaries/Win64/ucrtbase.dll": {
+        "md5": "298e85be72551d0cdd9ed650587cfdc6"
+    },
+    "/Engine/Binaries/Win64/UnrealCEFSubProcess.exe": {
+        "md5": "d24d794ff84871c91b3c27e2bfc9f974"
+    },
+    "/Engine/Binaries/Win64/vccorlib140.dll": {
+        "md5": "ddd9457ef184cc3897b8198d262f4339"
+    },
+    "/Engine/Binaries/Win64/vcruntime140.dll": {
+        "md5": "23105a395b807d9335219958b4d0cec1"
+    },
+    "/Engine/Binaries/Win64/vcruntime140_1.dll": {
+        "md5": "9040ed0fdf4ce7558cbffb73d4c17761"
+    },
+    "/Engine/Binaries/Win64/X3DAudio1_7.dll": {
+        "md5": "b4ff2a39685c1a6d43f0e56eb350af3a"
+    },
+    "/Engine/Binaries/Win64/XAPOFX1_5.dll": {
+        "md5": "e9739ae8b2fa28dcd6f2ef5525da8827"
+    },
+    "/Engine/Binaries/Win64/XAudio2_7.dll": {
+        "md5": "4f7513ff4de6303088db28dcbcef372c"
+    },
+    "/Engine/Binaries/Win64/xinput1_3.dll": {
+        "md5": "bfb3091b167550ec6e6454813d3db244"
+    },
+    "/Engine/Content/SlateDebug/Fonts/LastResort.tps": {
+        "md5": "e15c3c2ad82c41935c7ab27b76e58964"
+    },
+    "/Engine/Content/SlateDebug/Fonts/LastResort.ttf": {
+        "md5": "89454f173319872a5fa975b26d028f9d"
+    },
+    "/Engine/Extras/Redist/en-us/UE4PrereqSetup_x64.exe": {
+        "md5": "a688d249c498d4d3b89ed876c8239520"
+    },
+    "/Engine/Plugins/FSR4/Source/fidelityfx-sdk/Kits/FidelityFX/signedbin/amd_fidelityfx_framegeneration_dx12.dll": {
+        "md5": "c77cb335406cfe1b2c6eb697e4b048f6"
+    },
+    "/Engine/Plugins/FSR4/Source/fidelityfx-sdk/Kits/FidelityFX/signedbin/amd_fidelityfx_upscaler_dx12.dll": {
+        "md5": "3c05c3d8cd29db65e035d6b17dddfe29"
+    },
+    "/Engine/Plugins/Nvidia/DLSS/Binaries/ThirdParty/Win64/nvngx_dlss.dll": {
+        "md5": "d639d79f67ee230a98ac9d90c62d9311"
+    },
+    "/Engine/Plugins/Nvidia/DLSS/Binaries/ThirdParty/Win64/nvngx_dlssd.dll": {
+        "md5": "130bebfcda419c3715b8a15157d0ec9f"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/nvngx_deepdvc.dll": {
+        "md5": "85bc283c942186cdc4787b20d964adcf"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/nvngx_dlssg.dll": {
+        "md5": "136c7f14b3579ee9d78999696df8aa3e"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.common.dll": {
+        "md5": "a8e49b650a44a6cf2b7a300d1095e167"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.deepdvc.dll": {
+        "md5": "6f595701089410ec625b3f0ede3ce7bb"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.dlss_g.dll": {
+        "md5": "6df300de06c1a8a435366932e669cfcd"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.interposer.dll": {
+        "md5": "dcd2e5308a9bb81bedbddeed46309e7b"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.pcl.dll": {
+        "md5": "cd2067738d065ec023d00ee1d25e69f3"
+    },
+    "/Engine/Plugins/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.reflex.dll": {
+        "md5": "277dca93734952a44bea9043f4729891"
+    },
+    "/Engine/Plugins/Runtime/Intel/XeSS/Binaries/ThirdParty/Win64/libxell.dll": {
+        "md5": "2747b644c19058fc594650a7f3705218"
+    },
+    "/Engine/Plugins/Runtime/Intel/XeSS/Binaries/ThirdParty/Win64/libxess.dll": {
+        "md5": "d9e2aca10667501dced0e5b69b7d3ea5"
+    },
+    "/Engine/Plugins/Runtime/Intel/XeSS/Binaries/ThirdParty/Win64/libxess_dx11.dll": {
+        "md5": "e04c7f44bc073d164cbf603215e96eaa"
+    },
+    "/Engine/Plugins/Runtime/Intel/XeSS/Binaries/ThirdParty/Win64/libxess_fg.dll": {
+        "md5": "e5da7e91e3af8a8340b3fef922912e6e"
+    },
+    "/Engine/Plugins/Sentry-Unreal/Binaries/Win64/crashpad_handler.exe": {
+        "md5": "d52c1d14ee75c4302c14a1e295930017"
+    },
+    "/Engine/Plugins/Sentry-Unreal/Binaries/Win64/crashpad_wer.dll": {
+        "md5": "798ffa5a10ffbcaf1bfd6fdf710a195a"
+    }
+}
+[2026.12.02-19.40.26:180][424]LogAudioMixer: Warning: Changing default audio render device to new device: {0.0.0.00000000}.{ab35fc2e-2d74-4985-ba4b-670a04be991b}.
+[2026.12.02-19.40.26:232][424]LogAudioMixer: Resetting audio stream to device id 
+[2026.12.02-19.40.26:232][424]LogAudioMixer: Display: 0: FrontLeft
+[2026.12.02-19.40.26:232][424]LogAudioMixer: Display: 1: FrontRight
+[2026.12.02-19.40.26:232][424]LogAudio: Display: Waited 35.239799 ms for audio thread.
+[2026.12.02-19.40.26:267][424]LogAudio: Display: Waited 71.185204 ms for audio thread.
+[2026.12.02-19.40.26:303][424]LogAudio: Display: Waited 106.843498 ms for audio thread.
+[2026.12.02-19.40.26:338][424]LogAudio: Display: Waited 141.933701 ms for audio thread.
+[2026.12.02-19.40.26:374][424]LogAudio: Display: Waited 177.359695 ms for audio thread.
+[2026.12.02-19.40.26:409][424]LogAudio: Display: Waited 212.612305 ms for audio thread.
+[2026.12.02-19.40.26:445][424]LogAudio: Display: Waited 248.266205 ms for audio thread.
+[2026.12.02-19.40.26:480][424]LogAudio: Display: Waited 284.203125 ms for audio thread.
+[2026.12.02-19.40.26:516][424]LogAudio: Display: Waited 319.927612 ms for audio thread.
+[2026.12.02-19.40.26:552][424]LogAudio: Display: Waited 355.315887 ms for audio thread.
+[2026.12.02-19.40.26:559][424]LogAudio: Display: Waited 362.489990 ms for audio thread.
+[2026.12.02-19.41.24:294][881]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.41.24:294][881]LogTemp: bTestCompletion: false
+[2026.12.02-19.41.26:182][994]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:182][994]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.41.26:182][994]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:182][994]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.41.26:332][  3]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.41.26:332][  3]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:332][  3]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.41.26:332][  3]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:332][  3]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.41.26:332][  3]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.41.26:465][ 11]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.41.26:465][ 11]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.41.26:465][ 11]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.41.26:465][ 11]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.41.26:465][ 11]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.41.26:465][ 11]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.41.26:465][ 11]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.41.26:465][ 11]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.41.26:465][ 11]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.41.26:465][ 11]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.41.26:465][ 11]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.41.26:465][ 11]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.41.26:465][ 11]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.41.26:479][ 11]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.41.26:479][ 11]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.41.26:479][ 11]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.41.26:479][ 11]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.41.26:479][ 11]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.41.26:486][ 11]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:486][ 11]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.41.26:486][ 11]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.41.26:486][ 11]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.41.26:587][ 18]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.41.26:788][ 20]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.41.26:788][ 20]LogTemp: bTestCompletion: false
+[2026.12.02-19.41.26:788][ 20]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.41.26:788][ 20]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.41.26:788][ 20]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.41.26:788][ 20]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.41.26:888][ 21]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.42.36:222][725]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.42.36:222][725]LogTemp: bTestCompletion: false
+[2026.12.02-19.46.58:303][416]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.46.58:303][416]LogTemp: bTestCompletion: false
+[2026.12.02-19.47.00:253][533]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:253][533]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.47.00:253][533]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:253][533]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.47.00:420][543]LogTemp: DownloadGameVersionList Success 0
+[2026.12.02-19.47.00:420][543]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:420][543]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.02-19.47.00:420][543]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:420][543]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.02-19.47.00:420][543]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.02-19.47.00:587][553]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.02-19.47.00:587][553]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.02-19.47.00:587][553]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.02-19.47.00:587][553]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.02-19.47.00:587][553]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.02-19.47.00:587][553]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.02-19.47.00:587][553]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.47.00:587][553]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.47.00:587][553]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.02-19.47.00:587][553]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.02-19.47.00:587][553]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.02-19.47.00:587][553]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.02-19.47.00:587][553]LogTemp: 已是最新版本，无需更新
+[2026.12.02-19.47.00:604][553]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.02-19.47.00:604][553]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.02-19.47.00:604][553]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.02-19.47.00:604][553]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.02-19.47.00:604][553]LogTemp: 运行时命令行: -dx11       
+[2026.12.02-19.47.00:619][553]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:619][553]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.02-19.47.00:619][553]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.47.00:619][553]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.02-19.47.00:721][560]LogTemp: TryCloseEpicLauncher 
+[2026.12.02-19.47.01:020][563]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.02-19.47.01:020][563]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.02-19.47.01:021][563]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.02-19.47.01:021][563]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.02-19.47.01:120][564]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.47.01:121][564]LogTemp: bTestCompletion: false
+[2026.12.02-19.47.01:221][565]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.02-19.47.52:835][ 96]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.47.52:835][ 96]LogTemp: bTestCompletion: false
+[2026.12.02-19.50.16:249][688]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.16:249][688]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.50.16:249][688]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.16:249][688]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: invalid HTTP response code received. URL: http://pan01-cdn-dna-ali.shyxhy.com/OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 0 (Connection 94 seems to be dead!)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 1 (Closing connection 94)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 2 (TLSv1.3 (OUT), TLS Unknown, Unknown (21):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 3 (TLSv1.3 (OUT), TLS alert, Client hello (1):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 4 (Connection 101 seems to be dead!)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 5 (Closing connection 101)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 6 (TLSv1.3 (OUT), TLS Unknown, Unknown (21):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 7 (TLSv1.3 (OUT), TLS alert, Client hello (1):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 8 (Connection 102 seems to be dead!)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 9 (Closing connection 102)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 10 (TLSv1.3 (OUT), TLS Unknown, Unknown (21):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 11 (TLSv1.3 (OUT), TLS alert, Client hello (1):)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 12 (Connection 103 seems to be dead!)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 13 (Closing connection 103)
+[2026.12.02-19.50.16:616][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 14 (TLSv1.3 (OUT), TLS Unknown, Unknown (21):)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 15 (TLSv1.3 (OUT), TLS alert, Client hello (1):)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 16 (Connection 104 seems to be dead!)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 17 (Closing connection 104)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 18 (TLSv1.3 (OUT), TLS Unknown, Unknown (21):)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 19 (TLSv1.3 (OUT), TLS alert, Client hello (1):)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 20 (Connection 105 seems to be dead!)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 21 (Closing connection 105)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 22 (  Trying 127.0.0.1...)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 23 (TCP_NODELAY set)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 24 (connect to 127.0.0.1 port 47831 failed: Connection refused)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 25 (Failed to connect to 127.0.0.1 port 47831: Connection refused)
+[2026.12.02-19.50.16:617][711]LogHttp: Warning: 000002754F6A8040: libcurl info message cache 26 (Closing connection 106)
+[2026.12.02-19.50.16:632][711]LogTemp: 加载拦截弹窗配置失败:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: invalid HTTP response code received. URL: http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 0 (Found bundle for host pan01-1-eo.shyxhy.com: 0x2754fbbee90 [serially])
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 1 (Hostname 127.0.0.1 was found in DNS cache)
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 2 (  Trying 127.0.0.1...)
+[2026.12.02-19.50.18:316][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 3 (TCP_NODELAY set)
+[2026.12.02-19.50.18:317][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 4 (connect to 127.0.0.1 port 47831 failed: Connection refused)
+[2026.12.02-19.50.18:317][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 5 (Failed to connect to 127.0.0.1 port 47831: Connection refused)
+[2026.12.02-19.50.18:317][813]LogHttp: Warning: 0000027551388040: libcurl info message cache 6 (Closing connection 107)
+[2026.12.02-19.50.18:332][813]LogTemp: Error: DownloadGameVersionList Failed Error Code: 5
+[2026.12.02-19.50.31:420][598]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.31:420][598]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.50.31:420][598]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.31:420][598]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: invalid HTTP response code received. URL: http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 0 (Hostname 127.0.0.1 was found in DNS cache)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 1 (  Trying 127.0.0.1...)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 2 (TCP_NODELAY set)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 3 (connect to 127.0.0.1 port 47831 failed: Connection refused)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 4 (Failed to connect to 127.0.0.1 port 47831: Connection refused)
+[2026.12.02-19.50.33:489][722]LogHttp: Warning: 00000275445E9710: libcurl info message cache 5 (Closing connection 108)
+[2026.12.02-19.50.33:505][722]LogTemp: Error: DownloadGameVersionList Failed Error Code: 5
+[2026.12.02-19.50.37:973][990]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.37:973][990]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.02-19.50.37:973][990]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.02-19.50.37:973][990]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: invalid HTTP response code received. URL: http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: request failed, libcurl error: 7 (Couldn't connect to server)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 0 (Hostname 127.0.0.1 was found in DNS cache)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 1 (  Trying 127.0.0.1...)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 2 (TCP_NODELAY set)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 3 (connect to 127.0.0.1 port 47831 failed: Connection refused)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 4 (Failed to connect to 127.0.0.1 port 47831: Connection refused)
+[2026.12.02-19.50.40:040][115]LogHttp: Warning: 000002754F6A7BB0: libcurl info message cache 5 (Closing connection 109)
+[2026.12.02-19.50.40:057][115]LogTemp: Error: DownloadGameVersionList Failed Error Code: 5
+[2026.12.02-19.50.43:507][322]Closing by request
+[2026.12.02-19.50.43:507][322]LogWindows: FPlatformMisc::RequestExit(0)
+[2026.12.02-19.50.43:507][322]LogWindows: FPlatformMisc::RequestExitWithStatus(0, 0)
+[2026.12.02-19.50.43:507][322]LogCore: Engine exit requested (reason: Win RequestExit)
+[2026.12.02-19.50.43:509][323]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.02-19.50.43:509][323]LogInit: Display: PreExit Game.
+[2026.12.02-19.50.43:510][323]LogWorld: BeginTearingDown for /Game/Maps/MainMap
+[2026.12.02-19.50.43:519][323]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-19.50.43:520][323]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-19.50.44:375][323]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.02-19.50.44:375][323]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.02-19.50.44:375][323]LogAudio: Display: Audio Device unregistered from world 'MainMap'.
+[2026.12.02-19.50.44:376][323]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.12.02-19.50.44:377][323]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.12.02-19.50.44:398][323]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.02-19.50.44:399][323]LogSlate: Request Window '二重螺旋  ' being destroyed
+[2026.12.02-19.50.44:406][323]LogSlate: Window '二重螺旋  ' being destroyed
+[2026.12.02-19.50.44:440][323]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.02-19.50.44:440][323]LogExit: Preparing to exit.
+[2026.12.02-19.50.44:440][323]LogMoviePlayer: Shutting down movie player
+[2026.12.02-19.50.44:456][323]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-19.50.44:481][323]LogExit: Game engine shut down
+[2026.12.02-19.50.44:482][323]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2026.12.02-19.50.44:506][323]LogExit: Object subsystem successfully closed.
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module Voice (338)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module AIModule (336)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module NavigationSystem (335)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (332)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module WebMMedia (330)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module OpenXRInput (328)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module OculusMR (326)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (324)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module OpenExrWrapper (322)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (320)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (318)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module CharacterAI (316)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module PlanarCut (314)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module SessionServices (312)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module LevelSequence (310)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (308)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module MovieScene (306)
+[2026.12.02-19.50.44:517][323]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (304)
+[2026.12.02-19.50.44:518][323]LogModuleManager: Shutting down and abandoning module AudioMixerXAudio2 (302)
+[2026.12.02-19.50.44:518][323]LogModuleManager: Shutting down and abandoning module AudioMixerCore (301)
+[2026.12.02-19.50.44:518][323]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (298)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module Synthesis (296)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module TakeMovieScene (294)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module LiveLinkMovieScene (292)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module LiveLinkComponents (290)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module LiveLink (288)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module OculusInput (286)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (284)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GooglePAD (282)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (280)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module CableComponent (278)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AudioCapture (276)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AudioCaptureRtAudio (275)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AssetTags (272)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (270)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AppleImageUtils (268)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AndroidPermission (266)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (264)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MediaCompositing (262)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module ImgMedia (260)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MagicLeapLightEstimation (258)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MagicLeapHelperVulkan (256)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MagicLeapHelperOpenGL (254)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MagicLeapAudio (252)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MagicLeapSharedWorld (250)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module OpenImageDenoise (248)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MotoSynth (246)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module ChaosNiagara (244)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GeometryCollectionTracks (242)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module EditableMesh (240)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module MeshConversion (238)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module DynamicMesh (236)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GeometryAlgorithms (234)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GeometricObjects (232)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module BackChannel (230)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AutomationUtils (228)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (226)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module GeometryCache (224)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module UObjectPlugin (222)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module OodleNetworkHandlerComponent (220)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module TemplateSequence (218)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (216)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module HeroNewBDCPlugin (214)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module DesktopPlatformEX (212)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module EMLauncher (210)
+[2026.12.02-19.50.44:519][323]LogModuleManager: Shutting down and abandoning module AudioSynesthesia (208)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaCore (206)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module SoundFields (204)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (202)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (198)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module ActorSequence (196)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module UdpMessaging (194)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module TcpMessaging (192)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module ImgMediaEngine (190)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapHandMeshing (188)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapSecureStorage (186)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapPrivileges (184)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapPlanes (182)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapImageTracker (180)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapIdentity (178)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapHandTracking (176)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapEyeTracker (174)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapController (172)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapARPinImpl (170)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapAR (168)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module MagicLeapARPin (166)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module NiagaraAnimNotifies (164)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module Niagara (162)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module SignalProcessing (161)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module NiagaraCore (158)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module FacialAnimation (156)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module SignificanceManager (154)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module AnimationSharing (152)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module GameplayCameras (150)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (148)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module Paper2D (146)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module UnLua (144)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module SpinePlugin (142)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module BinariesPatchFeature (140)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module HotPatcherRuntime (138)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (136)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (134)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (132)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module PacketHandler (130)
+[2026.12.02-19.50.44:520][323]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (128)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module MediaAssets (126)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Overlay (124)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module UMG (122)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Slate (120)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module SlateCore (118)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module MRMesh (116)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Messaging (114)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (112)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module XAudio2 (110)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Networking (108)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Core (106)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (104)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module ImageWrapper (100)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module D3D11RHI (98)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module InputCore (96)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module PhysXCooking (94)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module Chaos (92)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module WindowsPlatformFeatures (90)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module GameplayMediaEncoder (89)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module AVEncoder (88)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OpenXRHandTracking (84)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OpenXRAR (82)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module AugmentedReality (81)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OpenXRHMD (78)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OpenXREyeTracker (76)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OculusHMD (74)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (72)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module ChunkDownloader (70)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (68)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (64)
+[2026.12.02-19.50.44:521][323]LogModuleManager: Shutting down and abandoning module HTTP (59)
+[2026.12.02-19.50.44:521][323]LogHttp: Display: cleaning up 0 outstanding Http requests.
+[2026.12.02-19.50.44:530][323]LogModuleManager: Shutting down and abandoning module SSL (58)
+[2026.12.02-19.50.44:530][323]LogModuleManager: Shutting down and abandoning module WmfMedia (54)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module Media (53)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module MediaInfo (52)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module ExrReaderGpu (48)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module MLSDK (46)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module MagicLeap (44)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module NiagaraVertexFactories (42)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module NiagaraShader (40)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module ChaosCloth (38)
+[2026.12.02-19.50.44:531][323]LogModuleManager: Shutting down and abandoning module VariantManagerContent (36)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module DatasmithContent (34)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module AISupportModule (32)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (30)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (28)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module PythonScriptPluginPreload (26)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module OodleDataCompressionFormat (24)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module RenderCore (22)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module Landscape (20)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (18)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (16)
+[2026.12.02-19.50.44:532][323]LogModuleManager: Shutting down and abandoning module Renderer (14)
+[2026.12.02-19.50.44:533][323]LogModuleManager: Shutting down and abandoning module Engine (12)
+[2026.12.02-19.50.44:533][323]LogModuleManager: Shutting down and abandoning module CoreUObject (10)
+[2026.12.02-19.50.44:533][323]LogModuleManager: Shutting down and abandoning module SandboxFile (8)
+[2026.12.02-19.50.44:533][323]LogModuleManager: Shutting down and abandoning module PlatformCrypto (6)
+[2026.12.02-19.50.44:533][323]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2026.12.02-19.50.44:534][323]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2026.12.02-19.50.44:534][323]LogContentStreaming: Display: There are 1 unreleased StreamingManagers
+[2026.12.02-19.50.44:539][323]LogD3D11RHI: Shutdown
+[2026.12.02-19.50.44:539][323]LogD3D11RHI: CleanupD3DDevice
+[2026.12.02-19.50.44:541][323]LogExit: Exiting.
+[2026.12.02-19.50.44:548][323]Log file closed, 12/03/26 03:50:44

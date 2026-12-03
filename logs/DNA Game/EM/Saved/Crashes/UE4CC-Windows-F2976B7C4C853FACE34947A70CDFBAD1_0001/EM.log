@@ -1,0 +1,390 @@
+﻿Log file open, 03/05/26 13:36:55
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherNumPrimitivesPerPacketShallowWater' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ParallelGatherShallowWaterPrimitives' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogConsoleManager: Warning: Console object named 'r.ShallowWater.EnableDebug' already exists but is being registered again, but we weren't expected it to be! (FConsoleManager::AddConsoleObject)
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMovies.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMovies.pak.
+LogPakFile: PakFile PrimaryIndexSize=224
+LogPakFile: PakFile PathHashIndexSize=256
+LogPakFile: PakFile FullDirectoryIndexSize=192
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMovies.pak' (chunk index -1, root '../../../EM/Content/Movies/Story/PC/Ver01/Ver0101/Ver0101_SC001/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Movies/Story/PC/Ver01/Ver0101/Ver0101_SC001/ File:../../../EM/Content/Paks/pakchunk_GameMovies.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000245
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsQAautomation.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsQAautomation.pak.
+LogPakFile: PakFile PrimaryIndexSize=208
+LogPakFile: PakFile PathHashIndexSize=32
+LogPakFile: PakFile FullDirectoryIndexSize=80
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsQAautomation.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/QAautomation/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/QAautomation/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsQAautomation.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000072
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsPrologue.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsPrologue.pak.
+LogPakFile: PakFile PrimaryIndexSize=41808
+LogPakFile: PakFile PathHashIndexSize=20656
+LogPakFile: PakFile FullDirectoryIndexSize=93072
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsPrologue.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Prologue/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Prologue/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsPrologue.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000021
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHuaxu.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHuaxu.pak.
+LogPakFile: PakFile PrimaryIndexSize=87584
+LogPakFile: PakFile PathHashIndexSize=39680
+LogPakFile: PakFile FullDirectoryIndexSize=169936
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsHuaxu.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Huaxu/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Huaxu/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsHuaxu.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000023
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHome.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHome.pak.
+LogPakFile: PakFile PrimaryIndexSize=496
+LogPakFile: PakFile PathHashIndexSize=128
+LogPakFile: PakFile FullDirectoryIndexSize=528
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsHome.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Home/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Home/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsHome.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000022
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHaiboliya.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsHaiboliya.pak.
+LogPakFile: PakFile PrimaryIndexSize=45744
+LogPakFile: PakFile PathHashIndexSize=25552
+LogPakFile: PakFile FullDirectoryIndexSize=116640
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsHaiboliya.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Haiboliya/Haiboliya_Longsha_Main/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Haiboliya/Haiboliya_Longsha_Main/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsHaiboliya.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000020
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01optional.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01optional.pak.
+LogPakFile: PakFile PrimaryIndexSize=3280
+LogPakFile: PakFile PathHashIndexSize=32
+LogPakFile: PakFile FullDirectoryIndexSize=64
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01optional.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Chapter01/BH_Thea_Main/Art_Data/BH_Thea_Art/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Chapter01/BH_Thea_Main/Art_Data/BH_Thea_Art/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01optional.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000024
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01.pak.
+LogPakFile: PakFile PrimaryIndexSize=83360
+LogPakFile: PakFile PathHashIndexSize=30352
+LogPakFile: PakFile FullDirectoryIndexSize=133616
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01.pak' (chunk index -1, root '../../../EM/Content/Maps/Levels/Chapter01/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Levels/Chapter01/ File:../../../EM/Content/Paks/pakchunk_GameMapsLevelsChapter01.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000031
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_TechLandscape.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_TechLandscape.pak.
+LogPakFile: PakFile PrimaryIndexSize=592
+LogPakFile: PakFile PathHashIndexSize=208
+LogPakFile: PakFile FullDirectoryIndexSize=512
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_TechLandscape.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Tech/Landscape/Assets/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Tech/Landscape/Assets/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_TechLandscape.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000020
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshSpecial.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshSpecial.pak.
+LogPakFile: PakFile PrimaryIndexSize=192
+LogPakFile: PakFile PathHashIndexSize=32
+LogPakFile: PakFile FullDirectoryIndexSize=112
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshSpecial.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_NavMesh/Special/Temple/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_NavMesh/Special/Temple/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshSpecial.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000021
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshChapter01.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshChapter01.pak.
+LogPakFile: PakFile PrimaryIndexSize=704
+LogPakFile: PakFile PathHashIndexSize=80
+LogPakFile: PakFile FullDirectoryIndexSize=320
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshChapter01.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_NavMesh/Chapter01/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_NavMesh/Chapter01/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_NavMeshChapter01.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000020
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_DesignChapter01.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_DesignChapter01.pak.
+LogPakFile: PakFile PrimaryIndexSize=240
+LogPakFile: PakFile PathHashIndexSize=64
+LogPakFile: PakFile FullDirectoryIndexSize=224
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_DesignChapter01.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Design/Chapter01/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Design/Chapter01/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_DesignChapter01.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000036
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtSpecial.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtSpecial.pak.
+LogPakFile: PakFile PrimaryIndexSize=9104
+LogPakFile: PakFile PathHashIndexSize=1120
+LogPakFile: PakFile FullDirectoryIndexSize=4240
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtSpecial.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Art/Special/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Art/Special/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtSpecial.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000042
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtPrologue.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtPrologue.pak.
+LogPakFile: PakFile PrimaryIndexSize=10288
+LogPakFile: PakFile PathHashIndexSize=608
+LogPakFile: PakFile FullDirectoryIndexSize=2368
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtPrologue.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Art/Prologue/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Art/Prologue/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtPrologue.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000032
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtChapter01.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtChapter01.pak.
+LogPakFile: PakFile PrimaryIndexSize=34352
+LogPakFile: PakFile PathHashIndexSize=1568
+LogPakFile: PakFile FullDirectoryIndexSize=7104
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtChapter01.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Art/Chapter01/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Art/Chapter01/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtChapter01.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000030
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtAilixian.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtAilixian.pak.
+LogPakFile: PakFile PrimaryIndexSize=4032
+LogPakFile: PakFile PathHashIndexSize=352
+LogPakFile: PakFile FullDirectoryIndexSize=1424
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtAilixian.pak' (chunk index -1, root '../../../EM/Content/Maps/Datas/Data_Art/Ailixian/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Maps/Datas/Data_Art/Ailixian/ File:../../../EM/Content/Paks/pakchunk_GameMapsDatasData_ArtAilixian.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000017
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameBluePrints.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameBluePrints.pak.
+LogPakFile: PakFile PrimaryIndexSize=89520
+LogPakFile: PakFile PathHashIndexSize=50432
+LogPakFile: PakFile FullDirectoryIndexSize=163392
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameBluePrints.pak' (chunk index -1, root '../../../EM/Content/BluePrints/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/BluePrints/ File:../../../EM/Content/Paks/pakchunk_GameBluePrints.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000027
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneMisc.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneMisc.pak.
+LogPakFile: PakFile PrimaryIndexSize=32352
+LogPakFile: PakFile PathHashIndexSize=14144
+LogPakFile: PakFile FullDirectoryIndexSize=35008
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetSceneMisc.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/Misc/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/Misc/ File:../../../EM/Content/Paks/pakchunk_GameAssetSceneMisc.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000050
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN003_Huaxu.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN003_Huaxu.pak.
+LogPakFile: PakFile PrimaryIndexSize=262256
+LogPakFile: PakFile PathHashIndexSize=126896
+LogPakFile: PakFile FullDirectoryIndexSize=322080
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetSceneEN003_Huaxu.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/EN003_Huaxu/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/EN003_Huaxu/ File:../../../EM/Content/Paks/pakchunk_GameAssetSceneEN003_Huaxu.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000035
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN002_Haiboliya.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN002_Haiboliya.pak.
+LogPakFile: PakFile PrimaryIndexSize=332592
+LogPakFile: PakFile PathHashIndexSize=170800
+LogPakFile: PakFile FullDirectoryIndexSize=449232
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetSceneEN002_Haiboliya.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/EN002_Haiboliya/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/EN002_Haiboliya/ File:../../../EM/Content/Paks/pakchunk_GameAssetSceneEN002_Haiboliya.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000051
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN001_Ailixian.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN001_Ailixian.pak.
+LogPakFile: PakFile PrimaryIndexSize=147024
+LogPakFile: PakFile PathHashIndexSize=72032
+LogPakFile: PakFile FullDirectoryIndexSize=181632
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetSceneEN001_Ailixian.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/EN001_Ailixian/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/EN001_Ailixian/ File:../../../EM/Content/Paks/pakchunk_GameAssetSceneEN001_Ailixian.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000020
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN000_Special.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetSceneEN000_Special.pak.
+LogPakFile: PakFile PrimaryIndexSize=41696
+LogPakFile: PakFile PathHashIndexSize=18656
+LogPakFile: PakFile FullDirectoryIndexSize=49136
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetSceneEN000_Special.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/EN000_Special/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/EN000_Special/ File:../../../EM/Content/Paks/pakchunk_GameAssetSceneEN000_Special.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000015
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetScenecommonoptional.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetScenecommonoptional.pak.
+LogPakFile: PakFile PrimaryIndexSize=208
+LogPakFile: PakFile PathHashIndexSize=32
+LogPakFile: PakFile FullDirectoryIndexSize=48
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetScenecommonoptional.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/common/Volume/Noise/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/common/Volume/Noise/ File:../../../EM/Content/Paks/pakchunk_GameAssetScenecommonoptional.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000019
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetScenecommon.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetScenecommon.pak.
+LogPakFile: PakFile PrimaryIndexSize=320288
+LogPakFile: PakFile PathHashIndexSize=176928
+LogPakFile: PakFile FullDirectoryIndexSize=479216
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetScenecommon.pak' (chunk index -1, root '../../../EM/Content/Asset/Scene/common/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Scene/common/ File:../../../EM/Content/Paks/pakchunk_GameAssetScenecommon.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000028
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetEffect.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetEffect.pak.
+LogPakFile: PakFile PrimaryIndexSize=846208
+LogPakFile: PakFile PathHashIndexSize=459968
+LogPakFile: PakFile FullDirectoryIndexSize=1287568
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetEffect.pak' (chunk index -1, root '../../../EM/Content/Asset/Effect/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Effect/ File:../../../EM/Content/Paks/pakchunk_GameAssetEffect.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000025
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetDesign.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetDesign.pak.
+LogPakFile: PakFile PrimaryIndexSize=25648
+LogPakFile: PakFile PathHashIndexSize=14336
+LogPakFile: PakFile FullDirectoryIndexSize=47760
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetDesign.pak' (chunk index -1, root '../../../EM/Content/AssetDesign/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/AssetDesign/ File:../../../EM/Content/Paks/pakchunk_GameAssetDesign.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000014
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCinematics.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCinematics.pak.
+LogPakFile: PakFile PrimaryIndexSize=438704
+LogPakFile: PakFile PathHashIndexSize=221664
+LogPakFile: PakFile FullDirectoryIndexSize=1006368
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCinematics.pak' (chunk index -1, root '../../../EM/Content/Asset/Cinematics/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Cinematics/ File:../../../EM/Content/Paks/pakchunk_GameAssetCinematics.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000021
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharPlayer.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharPlayer.pak.
+LogPakFile: PakFile PrimaryIndexSize=1884896
+LogPakFile: PakFile PathHashIndexSize=992912
+LogPakFile: PakFile FullDirectoryIndexSize=3460624
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCharPlayer.pak' (chunk index -1, root '../../../EM/Content/Asset/Char/Player/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Char/Player/ File:../../../EM/Content/Paks/pakchunk_GameAssetCharPlayer.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000021
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharNpc.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharNpc.pak.
+LogPakFile: PakFile PrimaryIndexSize=249824
+LogPakFile: PakFile PathHashIndexSize=130928
+LogPakFile: PakFile FullDirectoryIndexSize=433280
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCharNpc.pak' (chunk index -1, root '../../../EM/Content/Asset/Char/Npc/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Char/Npc/ File:../../../EM/Content/Paks/pakchunk_GameAssetCharNpc.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000034
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharMount.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharMount.pak.
+LogPakFile: PakFile PrimaryIndexSize=10064
+LogPakFile: PakFile PathHashIndexSize=4800
+LogPakFile: PakFile FullDirectoryIndexSize=15728
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCharMount.pak' (chunk index -1, root '../../../EM/Content/Asset/Char/Mount/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Char/Mount/ File:../../../EM/Content/Paks/pakchunk_GameAssetCharMount.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000020
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharMonster.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharMonster.pak.
+LogPakFile: PakFile PrimaryIndexSize=262608
+LogPakFile: PakFile PathHashIndexSize=138384
+LogPakFile: PakFile FullDirectoryIndexSize=489216
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCharMonster.pak' (chunk index -1, root '../../../EM/Content/Asset/Char/Monster/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Char/Monster/ File:../../../EM/Content/Paks/pakchunk_GameAssetCharMonster.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000026
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharCommon.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetCharCommon.pak.
+LogPakFile: PakFile PrimaryIndexSize=1837952
+LogPakFile: PakFile PathHashIndexSize=1003408
+LogPakFile: PakFile FullDirectoryIndexSize=2122912
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetCharCommon.pak' (chunk index -1, root '../../../EM/Content/Asset/Char/Common/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Char/Common/ File:../../../EM/Content/Paks/pakchunk_GameAssetCharCommon.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000025
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_GameAssetAudio.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_GameAssetAudio.pak.
+LogPakFile: PakFile PrimaryIndexSize=388400
+LogPakFile: PakFile PathHashIndexSize=388160
+LogPakFile: PakFile FullDirectoryIndexSize=1011952
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_GameAssetAudio.pak' (chunk index -1, root '../../../EM/Content/Asset/Audio/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../EM/Content/Asset/Audio/ File:../../../EM/Content/Paks/pakchunk_GameAssetAudio.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000024
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_Defaultoptional.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_Defaultoptional.pak.
+LogPakFile: PakFile PrimaryIndexSize=208
+LogPakFile: PakFile PathHashIndexSize=32
+LogPakFile: PakFile FullDirectoryIndexSize=48
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_Defaultoptional.pak' (chunk index -1, root '../../../Engine/Content/EngineSky/VolumetricClouds/') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../Engine/Content/EngineSky/VolumetricClouds/ File:../../../EM/Content/Paks/pakchunk_Defaultoptional.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000024
+LogPakFile: Display: Found Pak file ../../../EM/Content/Paks/pakchunk_Default.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EM/Content/Paks/pakchunk_Default.pak.
+LogPakFile: PakFile PrimaryIndexSize=1204272
+LogPakFile: PakFile PathHashIndexSize=823056
+LogPakFile: PakFile FullDirectoryIndexSize=2315008
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EM/Content/Paks/pakchunk_Default.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../EM/Content/Paks/pakchunk_Default.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000023
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 4 named threads and 34 total threads with 3 sets of task threads.
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+Log file closed, 03/05/26 13:36:55

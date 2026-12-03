@@ -1,0 +1,1092 @@
+﻿Log file open, 12/03/26 14:31:03
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogPakFile: Display: Found Pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak.
+LogPakFile: PakFile PrimaryIndexSize=40576
+LogPakFile: PakFile PathHashIndexSize=64016
+LogPakFile: PakFile FullDirectoryIndexSize=74384
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000043
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 4 named threads and 34 total threads with 3 sets of task threads.
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin DesktopPlatformEX
+LogPluginManager: Mounting plugin HeroNewBDCPlugin
+LogPluginManager: Mounting plugin HotPatcher
+LogPluginManager: Mounting plugin SpinePlugin
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin UnLua
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogLuminAPIImpl: Warning: MLSDK not found.  This likely means the MLSDK environment variable is not set.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = true  - Libcurl will use HTTP proxy
+LogInit:  - HttpProxyAddress = '127.0.0.1:10090'
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 524288
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-0
+LogInit: Engine Version: 4.27.2-0+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-0+++UE4+Release-4.27
+LogInit: Net CL: 0
+LogInit: OS: Windows 10 (Release 2009) (), CPU: AMD Ryzen 5 5600H with Radeon Graphics         , GPU: AMD Radeon(TM) Graphics
+LogInit: Compiled (64-bit): Nov 16 2026 11:00:29
+LogInit: Compiled with Visual C++: 19.44.35216.00
+LogInit: Build Configuration: Shipping
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line:  -Windowed -Res=1344x642
+LogInit: Base Directory: E:/Game/Duet Night Abyss/EMLauncher/Binaries/Win64/
+LogInit: Allocator: binned2
+LogInit: Installed Engine Build: 0
+LogInit: Presizing for max 2097152 objects, including 1 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogStreaming: Display: Async Loading initialized: Event Driven Loader: true, Async Loading Thread: false, Async Post Load: true
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[r.setres:1280x720]]
+LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:507][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.12.03-06.31.05:507][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.12.03-06.31.05:508][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:523][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:523][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.03-06.31.05:523][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.03-06.31.05:523][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:523][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.03-06.31.05:523][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:523][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.03-06.31.05:523][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.03-06.31.05:524][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.03-06.31.05:525][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2026.12.03-06.31.05:525][  0]LogInit: Applying CVar settings loaded from the selected device profile: [WindowsNoEditor]
+[2026.12.03-06.31.05:525][  0]LogHAL: Display: Platform has ~ 60 GB [64269381632 / 68719476736 / 60], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.03-06.31.05:525][  0]LogInit: Going up to parent DeviceProfile [Windows]
+[2026.12.03-06.31.05:525][  0]LogInit: Going up to parent DeviceProfile []
+[2026.12.03-06.31.05:525][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.03-06.31.05:525][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.03-06.31.05:526][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.03-06.31.05:527][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [../../../EMLauncher/Saved/Config/WindowsNoEditor/Engine.ini]
+[2026.12.03-06.31.05:527][  0]LogInit: Computer: LAPTOP-PDL
+[2026.12.03-06.31.05:527][  0]LogInit: User: user
+[2026.12.03-06.31.05:527][  0]LogInit: CPU Page size=4096, Cores=6
+[2026.12.03-06.31.05:527][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.12.03-06.31.05:527][  0]LogMemory: Memory total: Physical=59.9GB (60GB approx)
+[2026.12.03-06.31.05:527][  0]LogMemory: Platform Memory Stats for WindowsNoEditor
+[2026.12.03-06.31.05:527][  0]LogMemory: Process Physical Memory: 64.46 MB used, 64.46 MB peak
+[2026.12.03-06.31.05:527][  0]LogMemory: Process Virtual Memory: 69.73 MB used, 69.73 MB peak
+[2026.12.03-06.31.05:527][  0]LogMemory: Physical Memory: 27483.55 MB used,  33808.51 MB free, 61292.06 MB total
+[2026.12.03-06.31.05:527][  0]LogMemory: Virtual Memory: 134173880.00 MB used,  43846.72 MB free, 134217728.00 MB total
+[2026.12.03-06.31.05:549][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.12.03-06.31.05:881][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2026.12.03-06.31.06:117][  0]LogInit: Overriding language with game user settings language configuration option (zh).
+[2026.12.03-06.31.06:117][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.03-06.31.06:118][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/zh/Engine.locres' could not be opened for reading!
+[2026.12.03-06.31.06:118][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/zh/OnlineSubsystem.locres' could not be opened for reading!
+[2026.12.03-06.31.06:118][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/zh/OnlineSubsystemUtils.locres' could not be opened for reading!
+[2026.12.03-06.31.06:125][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2026.12.03-06.31.06:147][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.12.03-06.31.06:147][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.12.03-06.31.06:252][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2026.12.03-06.31.06:415][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.03-06.31.06:415][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.12.03-06.31.06:415][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.12.03-06.31.06:415][  0]LogD3D11RHI: D3D11 adapters:
+[2026.12.03-06.31.06:571][  0]LogD3D11RHI:    0. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.03-06.31.06:571][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:2, VendorId:0x1002
+[2026.12.03-06.31.07:077][  0]LogD3D11RHI:    1. 'NVIDIA GeForce RTX 3050 Laptop GPU' (Feature Level 11_0)
+[2026.12.03-06.31.07:077][  0]LogD3D11RHI:       3964/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x10de
+[2026.12.03-06.31.07:087][  0]LogD3D11RHI:    2. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.12.03-06.31.07:087][  0]LogD3D11RHI:       0/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.12.03-06.31.07:255][  0]LogD3D11RHI:    3. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.03-06.31.07:255][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1002
+[2026.12.03-06.31.07:331][  0]LogD3D11RHI:    4. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:       4079/0/44908 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1002
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     Description : AMD Radeon(TM) Graphics
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     VendorId    : 1002
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     DeviceId    : 1638
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     SubSysId    : 3aaf17aa
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     Revision    : 00c6
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     DedicatedVideoMemory : 4277944320 bytes
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     SharedSystemMemory : 47089512448 bytes
+[2026.12.03-06.31.07:332][  0]LogD3D11RHI:     AdapterLuid : 0 91600
+[2026.12.03-06.31.07:352][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.12.03-06.31.07:352][  0]LogD3D11RHI:     GPU DeviceId: 0x1638 (for the marketing name, search the web for "GPU Device Id")
+[2026.12.03-06.31.07:352][  0]LogWindows: EnumDisplayDevices:
+[2026.12.03-06.31.07:352][  0]LogWindows:    0. 'AMD Radeon(TM) Graphics' (P:0 D:1)
+[2026.12.03-06.31.07:353][  0]LogWindows:    1. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.12.03-06.31.07:354][  0]LogWindows:    2. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:1 D:1)
+[2026.12.03-06.31.07:355][  0]LogWindows:    3. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.03-06.31.07:356][  0]LogWindows:    4. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.03-06.31.07:357][  0]LogWindows:    5. 'NVIDIA GeForce RTX 3050 Laptop GPU' (P:0 D:0)
+[2026.12.03-06.31.07:357][  0]LogWindows:    6. 'Sharing Monitor' (P:0 D:0)
+[2026.12.03-06.31.07:358][  0]LogWindows:    7. 'Virtual MonitorX' (P:0 D:0)
+[2026.12.03-06.31.07:358][  0]LogWindows: DebugString: PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter FoundDriverCount:2 
+[2026.12.03-06.31.07:358][  0]LogD3D11RHI:     Adapter Name: AMD Radeon(TM) Graphics
+[2026.12.03-06.31.07:358][  0]LogD3D11RHI:   Driver Version: AMD Software: Adrenalin Edition 26.11.2 (internal:31.0.21927.4000, unified:31.0.21927.4000)
+[2026.12.03-06.31.07:358][  0]LogD3D11RHI:      Driver Date: 11-24-2026
+[2026.12.03-06.31.07:358][  0]LogRHI: Texture pool is 33753 MB (70% of 48219 MB)
+[2026.12.03-06.31.12:276][  0]LogD3D11RHI: Creating D3DDevice with AMD AGS, using adapter:
+[2026.12.03-06.31.12:276][  0]LogD3D11RHI:     Description : AMD Radeon(TM) Graphics
+[2026.12.03-06.31.12:276][  0]LogD3D11RHI:     VendorId    : 1002
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     DeviceId    : 1638
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     SubSysId    : 3aaf17aa
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     Revision    : 00c6
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     DedicatedVideoMemory : 4277944320 bytes
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     SharedSystemMemory : 47089512448 bytes
+[2026.12.03-06.31.12:277][  0]LogD3D11RHI:     AdapterLuid : 0 91600
+[2026.12.03-06.31.12:529][  0]LogD3D11RHI: Created device via AGS, feature level 11_0, supported extensions 1fffffbf.
+[2026.12.03-06.31.12:529][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.12.03-06.31.12:529][  0]LogD3D11RHI: Async texture creation enabled
+[2026.12.03-06.31.12:529][  0]LogD3D11RHI: Array index from any shader is supported
+[2026.12.03-06.31.12:542][  0]LogD3D11RHI: GPU Timing Frequency: 100.000000 (Debug: 2 1)
+[2026.12.03-06.31.12:544][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.12.03-06.31.12:546][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-Global-PCD3D_SM5.ushaderbytecode for material shader code. Total 1951 unique shaders.
+[2026.12.03-06.31.12:546][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Global
+[2026.12.03-06.31.12:546][  0]LogShaderLibrary: Display: Logical shader library 'Global' has been created, components 1
+[2026.12.03-06.31.12:547][  0]LogTemp: Warning: Clearing the OS Cache
+[2026.12.03-06.31.12:549][  0]LogPakFile: New pak file ../../../EMLauncher/Content/Paks/EMLauncher-WindowsNoEditor.pak added to pak precacher.
+[2026.12.03-06.31.12:858][  0]LogSlate: Using FreeType 2.10.0
+[2026.12.03-06.31.12:859][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.12.03-06.31.12:859][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.03-06.31.21:224][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-EMLauncher-PCD3D_SM5.ushaderbytecode for material shader code. Total 1496 unique shaders.
+[2026.12.03-06.31.21:224][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library EMLauncher
+[2026.12.03-06.31.21:224][  0]LogShaderLibrary: Display: Logical shader library 'EMLauncher' has been created, components 1
+[2026.12.03-06.31.21:224][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.03-06.31.21:244][  0]LogShaderLibrary: Display: Using ../../../EMLauncher/Content/ShaderArchive-EMLauncher-PCD3D_SM5.ushaderbytecode for material shader code. Total 1496 unique shaders.
+[2026.12.03-06.31.21:244][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library EMLauncher
+[2026.12.03-06.31.21:244][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.03-06.31.21:244][  0]LogRHI: Display: Failed to open default shader pipeline cache for EMLauncher using shader platform 0.
+[2026.12.03-06.31.21:244][  0]LogRHI: Display: Failed to open default shader pipeline cache for EMLauncher using shader platform 0.
+[2026.12.03-06.31.21:244][  0]LogInit: Overriding language with game user settings language configuration option (zh).
+[2026.12.03-06.31.21:244][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.03-06.31.21:246][  0]LogAssetRegistry: FAssetRegistry took 0.0008 seconds to start up
+[2026.12.03-06.31.21:402][  0]LogTextLocalizationManager: Compacting localization data took   0.05ms
+[2026.12.03-06.31.21:402][  0]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-06.31.21:404][  0]LogPackageLocalizationCache: Processed 30 localized package path(s) for 1 prioritized culture(s) in 0.000776 seconds
+[2026.12.03-06.31.21:495][  0]LogSerialization: Display: AllowBulkDataInIoStore: 'true'
+[2026.12.03-06.31.21:496][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2026.12.03-06.31.21:497][  0]LogInit: Active device profile: [0000024D27D72800][0000024D18B89250 49] WindowsNoEditor
+[2026.12.03-06.31.21:497][  0]LogInit: Profiles: [0000024D27D72500][0000024D18B84930 49] Windows, [0000024D27D72800][0000024D18B89250 49] WindowsNoEditor, 
+[2026.12.03-06.31.21:603][  0]LogNetVersion: EMLauncher 1.0.0, NetCL: 0, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3394978946)
+[2026.12.03-06.31.22:211][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.03-06.31.22:211][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.03-06.31.22:232][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2026.12.03-06.31.23:646][  0]LogMoviePlayer: Initializing movie player
+[2026.12.03-06.31.23:700][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.12.03-06.31.23:701][  0]LogOcInput: OculusInput pre-init called
+[2026.12.03-06.31.23:707][  0]LogUObjectArray: 18131 objects as part of root set at end of initial load.
+[2026.12.03-06.31.23:707][  0]LogUObjectArray: 2 objects are not in the root set, but can never be destroyed because they are in the DisregardForGC set.
+[2026.12.03-06.31.23:707][  0]LogUObjectAllocator: 3940408 out of 0 bytes used by permanent object pool.
+[2026.12.03-06.31.23:707][  0]LogUObjectArray: CloseDisregardForGC: 18131/18131 objects in disregard for GC pool
+[2026.12.03-06.31.23:741][  0]LogEngine: Initializing Engine...
+[2026.12.03-06.31.23:742][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.03-06.31.23:744][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.001 s
+[2026.12.03-06.31.23:971][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.12.03-06.31.23:971][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.12.03-06.31.23:971][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.12.03-06.31.23:972][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.12.03-06.31.23:972][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.12.03-06.31.23:972][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.12.03-06.31.23:972][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-06.31.23:972][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-06.31.23:973][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-06.31.23:973][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-06.31.23:973][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-06.31.23:973][  0]LogAudioMixer: Display: 	Max Channels (voices):				  0
+[2026.12.03-06.31.23:973][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-06.31.23:973][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-06.31.23:973][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-06.31.23:973][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-06.31.23:974][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-06.31.23:974][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.12.03-06.31.24:128][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.12.03-06.31.24:164][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.12.03-06.31.24:164][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.12.03-06.31.24:694][  0]LogAudioMixer: Display: Using Audio Device 耳机 (Realtek(R) Audio)
+[2026.12.03-06.31.24:695][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-06.31.24:732][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-06.31.24:732][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-06.31.24:734][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.12.03-06.31.24:735][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.12.03-06.31.24:735][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.12.03-06.31.24:832][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.12.03-06.31.24:832][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.12.03-06.31.24:832][  0]LogInit: FAudioDevice initialized.
+[2026.12.03-06.31.25:848][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.12.03-06.31.25:848][  0]LogInit: Texture streaming: Enabled
+[2026.12.03-06.31.25:943][  0]LogTemp: [RestoreDownloadProgress] 扫描目录: E:/Game/Duet Night Abyss/DNA Game/TempPath/TempGameFiles
+[2026.12.03-06.31.25:943][  0]LogTemp: [RestoreDownloadProgress] 目录不存在，跳过
+[2026.12.03-06.31.25:943][  0]LogTemp: [RestorePreDownloadProgress] 扫描目录: E:/Game/Duet Night Abyss/DNA Game/PreDownload
+[2026.12.03-06.31.25:943][  0]LogTemp: [RestorePreDownloadProgress] 目录不存在，跳过
+[2026.12.03-06.31.25:943][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.25:943][  0]LogTemp: CheckIsExamineMode http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/LauncherExamineFile.json
+[2026.12.03-06.31.25:943][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.25:943][  0]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/LauncherExamineFile.json SavePath: 
+[2026.12.03-06.31.25:943][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.25:943][  0]LogTemp: RealCheckLauncherVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Launcher/PC_OBT_CN_Pub/VersionList.json
+[2026.12.03-06.31.25:943][  0]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.25:943][  0]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Launcher/PC_OBT_CN_Pub/ Url: VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.03-06.31.25:943][  0]LogTemp: Start RequestAllUpdateContent Get UpdateLogs http://pan01-cdn-dna-ali.shyxhy.com/OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json
+[2026.12.03-06.31.25:943][  0]LogTemp: RequestUrl: Cdn: http://pan01-cdn-dna-ali.shyxhy.com Url: OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/OperationLauncherUpdateLog/OperationLauncherUpdateLogProductionChinaonline.json
+[2026.12.03-06.31.26:003][  0]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 设置当前ClientVersion版本为：---------：1.8.240.1
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-channel_id：237
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-app_channel_id：P39164A
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 当前通过setChannelInfo接口传入渠道信息-img_channel_id：259
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数endpoint---------：cn-beijing.log.aliyuncs.com
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数project---------：self-home-v2
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数logstore---------：100033_qnwr
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数access_id---------：LTAI5tMbzNYyS96D1BzZhZVL
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 初始化时传入参数access_key---------：rK1TXOnWSRnKgsTr0MZRCHoiV41AFV
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 实际使用logstore为：100033_qnwr
+[2026.12.03-06.31.26:003][  0]LogTemp: HeroBDC LogCallback 实际使用endpoint为：https://cn-beijing.log.aliyuncs.com
+[2026.12.03-06.31.26:250][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集事件公共属性。
+[2026.12.03-06.31.26:250][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集事件公共属性。
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback 设备信息事件---已触发过设备信息事件，本次不再触发:cc6b1ea25c24
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback App安装事件---已触发过App安装事件，本次不再触发:1761457294000
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC LogCallback App安装事件---最后活跃时间至今未超过30天
+[2026.12.03-06.31.26:251][  0]LogTemp: HeroBDC InitCallback success 22.0.0 
+[2026.12.03-06.31.26:252][  0]LogTemp: InitCallback时安装包名称不合法，读取click_id失败:
+[2026.12.03-06.31.26:252][  0]LogTemp: HeroBDC LogCallback 设置公共属性成功---设置公共属性名称：#device_key
+[2026.12.03-06.31.26:252][  0]LogTemp: HeroBDC InitCallback success
+[2026.12.03-06.31.26:252][  0]LogTemp: HeroBDC LogCallback 设置动态公共属性---当前没有需要设置的动态公共属性。
+[2026.12.03-06.31.26:252][  0]LogTemp: HeroBDC LogCallback 设置公共属性---当前没有需要设置的自采集及所有Track事件公共属性。
+[2026.12.03-06.31.26:252][  0]LogTemp: HeroBDC LogCallback 日志添加：成功
+[2026.12.03-06.31.26:273][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.12.03-06.31.26:274][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-06.31.26:275][  0]LogInit: Display: Game Engine Initialized.
+[2026.12.03-06.31.26:276][  0]LogInit: Display: Starting Game.
+[2026.12.03-06.31.26:276][  0]LogNet: Browse: /Game/Maps/MainMap?Name=Player
+[2026.12.03-06.31.26:276][  0]LogLoad: LoadMap: /Game/Maps/MainMap?Name=Player
+[2026.12.03-06.31.26:276][  0]LogWorld: BeginTearingDown for /Temp/Untitled_0
+[2026.12.03-06.31.26:278][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-06.31.26:279][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-06.31.26:292][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.03-06.31.26:297][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.12.03-06.31.26:313][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMap'.
+[2026.12.03-06.31.26:314][  0]LogAIModule: Creating AISystem for world MainMap
+[2026.12.03-06.31.26:314][  0]LogLoad: Game class is 'EMLauncherGameModeBase'
+[2026.12.03-06.31.26:315][  0]LogWorld: Bringing World /Game/Maps/MainMap.MainMap up for play (max tick rate 0) at 2026.12.03-14.31.26
+[2026.12.03-06.31.26:315][  0]LogWorld: Bringing up level for play took: 0.000304
+[2026.12.03-06.31.26:317][  0]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.03-06.31.26:360][  0]LogTemp: HotUpdate: GameStart Event-测CDN网速并生成CDN网速缓存文件，需要测速的CDN数量: 3
+[2026.12.03-06.31.26:360][  0]LogTemp: RequestUrl: Cdn: http://pan01-cdn-dna-ali.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt SavePath: ../../../EMLauncher/EMLauncher/Saved/PersistentDownloadDir/NetSpeedTestFile.txt
+[2026.12.03-06.31.26:360][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.03-06.31.26:360][  0]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.03-06.31.26:360][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.03-06.31.26:368][  0]LogLoad: Took 0.091295 seconds to LoadMap(/Game/Maps/MainMap)
+[2026.12.03-06.31.26:564][  0]LogSlate: Took 0.192994 seconds to synchronously load lazily loaded font '../../../EMLauncher/Content/Blueprints/Common/Font/SourceHanSansCN-Medium.ufont' (7952K)
+[2026.12.03-06.31.26:782][  0]LogSlate: Took 0.216049 seconds to synchronously load lazily loaded font '../../../EMLauncher/Content/Blueprints/Common/Font/SourceHanSansCN-Regular.ufont' (7990K)
+[2026.12.03-06.31.26:872][  0]LogRHI: Display: ShaderPipelineCache: Paused Batching. 1
+[2026.12.03-06.31.26:872][  0]LogRHI: Display: ShaderPipelineCache: Resumed Batching. 0
+[2026.12.03-06.31.26:872][  0]LogRHI: Display: ShaderPipelineCache: Batching Resumed.
+[2026.12.03-06.31.26:872][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.03-06.31.26:872][  0]LogLoad: (Engine Initialization) Total time: 25.02 seconds
+[2026.12.03-06.31.26:891][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.12.03-06.31.27:109][  6]LogTemp: CheckIsExamineMode Success 0
+[2026.12.03-06.31.27:109][  6]LogTemp: CheckIsExamineMode ExaminVersion: -1 CurrentVersion: 22
+[2026.12.03-06.31.27:109][  6]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.27:109][  6]LogTemp: RealCheckRemoteGameVersion http://pan01-1-eo.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.03-06.31.27:109][  6]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.27:109][  6]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.03-06.31.27:159][  7]LogTemp: CheckLauncherVersion Success {
+    "versionList": {
+        "2200000": {
+            "major": 22,
+            "minor": 0,
+            "revamp": 0,
+            "patchVersion": 2200000,
+            "bBaseVersion": true,
+            "launcherShowVersion": "21.0.0",
+            "LauncherMD5": "b00c12bdfca651a995a81dae220a6512",
+            "LauncherListenerMD5": "eeae53526de2a044fac28870705a0817"
+        }
+    }
+} 2200000
+[2026.12.03-06.31.27:159][  7]LogTemp: CheckLauncherVersion Success 2200000 2200000
+[2026.12.03-06.31.27:608][ 16]LogTemp: 加载公告图片成功:OperationLauncherHeadImage/OperationLauncherHeadImageProductionChinaonline.json
+[2026.12.03-06.31.27:609][ 16]LogTemp: 加载公告内容成功:OperationLauncherNotice/OperationLauncherNoticeProductionChinaonline.json
+[2026.12.03-06.31.27:609][ 16]LogTemp: 加载公告标题成功:启动器下载与安装常见问题说明
+[2026.12.03-06.31.27:609][ 16]LogTemp: 加载公告标题成功:「汽笛为谁而鸣」版本更新说明
+[2026.12.03-06.31.27:656][ 16]LogTemp: RequestAllUpdateContent Get UpdateLogs Success
+[2026.12.03-06.31.27:661][ 17]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.03-06.31.27:859][ 21]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.03-06.31.27:859][ 21]LogTemp: bTestCompletion: false
+[2026.12.03-06.31.27:859][ 21]LogTemp: DownloadGameVersionList Success 0
+[2026.12.03-06.31.27:860][ 21]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.27:860][ 21]LogTemp: GetRemoteGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.03-06.31.27:860][ 21]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.27:860][ 21]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.03-06.31.27:860][ 21]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.03-06.31.27:962][ 23]LogTemp: RemoteCDNSpeedFilePath: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt
+[2026.12.03-06.31.27:962][ 23]LogTemp: Current download speed: 1309083.62 bytes/second
+[2026.12.03-06.31.27:962][ 23]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt SavePath: ../../../EMLauncher/EMLauncher/Saved/PersistentDownloadDir/NetSpeedTestFile.txt
+[2026.12.03-06.31.28:008][ 24]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.03-06.31.28:008][ 24]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.03-06.31.28:008][ 24]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.03-06.31.28:009][ 24]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.03-06.31.28:009][ 24]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.03-06.31.28:009][ 24]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.03-06.31.28:009][ 24]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.03-06.31.28:010][ 24]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.03-06.31.28:010][ 24]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.03-06.31.28:010][ 24]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.03-06.31.28:010][ 24]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.03-06.31.28:010][ 24]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.03-06.31.28:010][ 24]LogTemp: 已是最新版本，无需更新
+[2026.12.03-06.31.28:029][ 24]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 0, bIsPreDownloading: 0
+[2026.12.03-06.31.28:029][ 24]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.28:030][ 24]LogTemp: GetRemotePreGameVersion http://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.03-06.31.28:030][ 24]LogTemp: Use RealVersion CDN URL: http://pan01-1-eo.shyxhy.com/
+[2026.12.03-06.31.28:030][ 24]LogTemp: RequestUrl: Cdn: http://pan01-1-eo.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.03-06.31.28:061][ 25]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/01-weixin.png
+[2026.12.03-06.31.28:112][ 26]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/8ce10f8a07cc906da4d69ef91fa49e1c
+[2026.12.03-06.31.28:116][ 26]LogTemp: 下载公告图片成功:http://pan01-cdn-dna-ali.shyxhy.com/upload/8b64b3956cc13b4efd842c15e0a8f99d
+[2026.12.03-06.31.28:117][ 26]LogTemp: 开始加载公告图片信息
+[2026.12.03-06.31.28:209][ 28]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.03-06.31.28:209][ 28]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.03-06.31.28:209][ 28]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.03-06.31.28:209][ 28]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.03-06.31.28:260][ 29]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.03-06.31.28:261][ 29]LogTemp: RemoteCDNSpeedFilePath: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt
+[2026.12.03-06.31.28:261][ 29]LogTemp: Current download speed: 7013886.50 bytes/second
+[2026.12.03-06.31.28:261][ 29]LogTemp: RequestUrl: Cdn: http://pan01-1-hs.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt SavePath: ../../../EMLauncher/EMLauncher/Saved/PersistentDownloadDir/NetSpeedTestFile.txt
+[2026.12.03-06.31.28:316][ 30]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.03-06.31.28:316][ 30]LogTemp: bTestCompletion: false
+[2026.12.03-06.31.29:010][ 44]LogTemp: RemoteCDNSpeedFilePath: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/NetSpeedTestFile.txt
+[2026.12.03-06.31.29:010][ 44]LogTemp: Current download speed: 2799935.75 bytes/second
+[2026.12.03-06.31.29:011][ 44]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-hs.shyxhy.com/ B: http://pan01-1-eo.shyxhy.com/ ValueA: 2799935.750000 valueB: 7013886.500000 
+[2026.12.03-06.31.29:011][ 44]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-hs.shyxhy.com/ B: http://pan01-cdn-dna-ali.shyxhy.com/ ValueA: 2799935.750000 valueB: 1309083.625000 
+[2026.12.03-06.31.29:011][ 44]LogTemp: ChangeCDN: GameStart Event-keysort: A: http://pan01-1-hs.shyxhy.com/ B: http://pan01-1-eo.shyxhy.com/ ValueA: 2799935.750000 valueB: 7013886.500000 
+[2026.12.03-06.31.29:011][ 44]LogTemp: HotUpdate: GameStart Event-切换CDN为: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.32.03:045][724]LogAudio: Display: Waited 35.021301 ms for audio thread.
+[2026.12.03-06.32.03:045][724]LogAudio: Display: Waited 35.245003 ms for audio thread.
+[2026.12.03-06.32.27:046][204]LogAudio: Display: Waited 35.170399 ms for audio thread.
+[2026.12.03-06.32.27:063][204]LogAudio: Display: Waited 53.569000 ms for audio thread.
+[2026.12.03-06.32.27:998][223]LogAudio: Display: Waited 35.664303 ms for audio thread.
+[2026.12.03-06.32.28:014][223]LogAudio: Display: Waited 52.623600 ms for audio thread.
+[2026.12.03-06.32.32:421][303]LogAudio: Display: Waited 50.136600 ms for audio thread.
+[2026.12.03-06.32.32:458][304]LogAudio: Display: Waited 35.575100 ms for audio thread.
+[2026.12.03-06.32.32:462][304]LogAudio: Display: Waited 39.698799 ms for audio thread.
+[2026.12.03-06.32.32:506][305]LogAudio: Display: Waited 36.063801 ms for audio thread.
+[2026.12.03-06.32.32:514][305]LogAudio: Display: Waited 44.345100 ms for audio thread.
+[2026.12.03-06.32.33:058][316]LogAudio: Display: Waited 37.598301 ms for audio thread.
+[2026.12.03-06.32.33:065][316]LogAudio: Display: Waited 44.746101 ms for audio thread.
+[2026.12.03-06.32.33:258][320]LogAudio: Display: Waited 35.170601 ms for audio thread.
+[2026.12.03-06.32.33:275][320]LogAudio: Display: Waited 52.424099 ms for audio thread.
+[2026.12.03-06.32.34:576][346]LogAudio: Display: Waited 52.439899 ms for audio thread.
+[2026.12.03-06.32.34:615][347]LogAudio: Display: Waited 37.803097 ms for audio thread.
+[2026.12.03-06.32.34:628][347]LogAudio: Display: Waited 50.548100 ms for audio thread.
+[2026.12.03-06.32.34:665][348]LogAudio: Display: Waited 35.041897 ms for audio thread.
+[2026.12.03-06.32.34:679][348]LogAudio: Display: Waited 49.652199 ms for audio thread.
+[2026.12.03-06.32.34:752][349]LogAudio: Display: Waited 71.069702 ms for audio thread.
+[2026.12.03-06.32.34:761][349]LogAudio: Display: Waited 79.284698 ms for audio thread.
+[2026.12.03-06.32.34:797][350]LogAudio: Display: Waited 35.083397 ms for audio thread.
+[2026.12.03-06.32.34:804][350]LogAudio: Display: Waited 41.742599 ms for audio thread.
+[2026.12.03-06.32.35:106][357]LogAudio: Display: Waited 35.170200 ms for audio thread.
+[2026.12.03-06.32.35:122][357]LogAudio: Display: Waited 52.015499 ms for audio thread.
+[2026.12.03-06.32.35:163][358]LogAudio: Display: Waited 36.115799 ms for audio thread.
+[2026.12.03-06.32.35:199][358]LogAudio: Display: Waited 75.710106 ms for audio thread.
+[2026.12.03-06.32.35:236][358]LogAudio: Display: Waited 111.488998 ms for audio thread.
+[2026.12.03-06.32.35:237][358]LogAudio: Display: Waited 113.106499 ms for audio thread.
+[2026.12.03-06.32.37:025][395]LogAudio: Display: Waited 35.165001 ms for audio thread.
+[2026.12.03-06.32.37:025][395]LogAudio: Display: Waited 36.207199 ms for audio thread.
+[2026.12.03-06.32.41:129][477]LogAudio: Display: Waited 36.804199 ms for audio thread.
+[2026.12.03-06.32.41:154][477]LogAudio: Display: Waited 61.329201 ms for audio thread.
+[2026.12.03-06.32.41:191][478]LogAudio: Display: Waited 35.830898 ms for audio thread.
+[2026.12.03-06.32.41:198][478]LogAudio: Display: Waited 42.619900 ms for audio thread.
+[2026.12.03-06.32.47:527][605]LogAudio: Display: Waited 38.507500 ms for audio thread.
+[2026.12.03-06.32.47:674][608]LogAudio: Display: Waited 35.246399 ms for audio thread.
+[2026.12.03-06.32.47:710][608]LogAudio: Display: Waited 70.827003 ms for audio thread.
+[2026.12.03-06.32.47:718][608]LogAudio: Display: Waited 79.444496 ms for audio thread.
+[2026.12.03-06.32.47:875][612]LogAudio: Display: Waited 35.750698 ms for audio thread.
+[2026.12.03-06.32.47:888][612]LogAudio: Display: Waited 49.478500 ms for audio thread.
+[2026.12.03-06.32.48:128][617]LogAudio: Display: Waited 36.323303 ms for audio thread.
+[2026.12.03-06.32.48:132][617]LogAudio: Display: Waited 40.197903 ms for audio thread.
+[2026.12.03-06.32.49:579][646]LogAudio: Display: Waited 38.691700 ms for audio thread.
+[2026.12.03-06.32.53:276][720]LogAudio: Display: Waited 35.472797 ms for audio thread.
+[2026.12.03-06.32.53:276][720]LogAudio: Display: Waited 35.726398 ms for audio thread.
+[2026.12.03-06.32.53:342][721]LogAudio: Display: Waited 39.537899 ms for audio thread.
+[2026.12.03-06.32.53:377][721]LogAudio: Display: Waited 74.280899 ms for audio thread.
+[2026.12.03-06.32.53:385][721]LogAudio: Display: Waited 82.110703 ms for audio thread.
+[2026.12.03-06.32.53:456][722]LogAudio: Display: Waited 69.615997 ms for audio thread.
+[2026.12.03-06.32.53:460][722]LogAudio: Display: Waited 73.495705 ms for audio thread.
+[2026.12.03-06.32.53:849][731]LogAudio: Display: Waited 36.833900 ms for audio thread.
+[2026.12.03-06.32.53:856][731]LogAudio: Display: Waited 44.343399 ms for audio thread.
+[2026.12.03-06.32.53:899][732]LogAudio: Display: Waited 36.517399 ms for audio thread.
+[2026.12.03-06.32.53:928][732]LogAudio: Display: Waited 65.942802 ms for audio thread.
+[2026.12.03-06.32.57:099][796]LogAudio: Display: Waited 35.513401 ms for audio thread.
+[2026.12.03-06.32.57:133][796]LogAudio: Display: Waited 69.628403 ms for audio thread.
+[2026.12.03-06.32.57:170][797]LogAudio: Display: Waited 35.609200 ms for audio thread.
+[2026.12.03-06.32.57:178][797]LogAudio: Display: Waited 43.951599 ms for audio thread.
+[2026.12.03-06.32.57:215][798]LogAudio: Display: Waited 35.160198 ms for audio thread.
+[2026.12.03-06.32.57:250][798]LogAudio: Display: Waited 70.589104 ms for audio thread.
+[2026.12.03-06.32.57:285][798]LogAudio: Display: Waited 105.549904 ms for audio thread.
+[2026.12.03-06.32.57:622][806]LogAudio: Display: Waited 35.629200 ms for audio thread.
+[2026.12.03-06.32.57:626][806]LogAudio: Display: Waited 39.741299 ms for audio thread.
+[2026.12.03-06.32.58:232][818]LogAudio: Display: Waited 35.483299 ms for audio thread.
+[2026.12.03-06.32.58:246][818]LogAudio: Display: Waited 51.078701 ms for audio thread.
+[2026.12.03-06.33.02:522][904]LogAudio: Display: Waited 35.055702 ms for audio thread.
+[2026.12.03-06.33.02:548][904]LogAudio: Display: Waited 61.409298 ms for audio thread.
+[2026.12.03-06.33.04:418][941]LogAudio: Display: Waited 35.338200 ms for audio thread.
+[2026.12.03-06.33.04:444][941]LogAudio: Display: Waited 62.372799 ms for audio thread.
+[2026.12.03-06.33.04:513][943]LogAudio: Display: Waited 35.021301 ms for audio thread.
+[2026.12.03-06.33.04:519][943]LogAudio: Display: Waited 41.771301 ms for audio thread.
+[2026.12.03-06.33.04:783][949]LogAudio: Display: Waited 35.213001 ms for audio thread.
+[2026.12.03-06.33.04:808][949]LogAudio: Display: Waited 61.200897 ms for audio thread.
+[2026.12.03-06.33.08:983][ 33]LogAudio: Display: Waited 35.245499 ms for audio thread.
+[2026.12.03-06.33.09:009][ 33]LogAudio: Display: Waited 61.104202 ms for audio thread.
+[2026.12.03-06.33.11:733][ 88]LogAudio: Display: Waited 36.659302 ms for audio thread.
+[2026.12.03-06.33.11:748][ 88]LogAudio: Display: Waited 52.139301 ms for audio thread.
+[2026.12.03-06.33.11:787][ 89]LogAudio: Display: Waited 36.514900 ms for audio thread.
+[2026.12.03-06.33.11:823][ 89]LogAudio: Display: Waited 72.353203 ms for audio thread.
+[2026.12.03-06.33.11:838][ 89]LogAudio: Display: Waited 87.554497 ms for audio thread.
+[2026.12.03-06.33.12:183][ 97]LogAudio: Display: Waited 35.512001 ms for audio thread.
+[2026.12.03-06.33.12:191][ 97]LogAudio: Display: Waited 43.599899 ms for audio thread.
+[2026.12.03-06.33.12:384][101]LogAudio: Display: Waited 35.324398 ms for audio thread.
+[2026.12.03-06.33.12:387][101]LogAudio: Display: Waited 39.137299 ms for audio thread.
+[2026.12.03-06.33.12:433][102]LogAudio: Display: Waited 36.139297 ms for audio thread.
+[2026.12.03-06.33.12:469][102]LogAudio: Display: Waited 71.965302 ms for audio thread.
+[2026.12.03-06.33.12:481][102]LogAudio: Display: Waited 83.803001 ms for audio thread.
+[2026.12.03-06.33.12:636][106]LogAudio: Display: Waited 35.199299 ms for audio thread.
+[2026.12.03-06.33.12:658][106]LogAudio: Display: Waited 58.235298 ms for audio thread.
+[2026.12.03-06.33.12:743][108]LogAudio: Display: Waited 46.399799 ms for audio thread.
+[2026.12.03-06.33.12:783][109]LogAudio: Display: Waited 35.377403 ms for audio thread.
+[2026.12.03-06.33.12:802][109]LogAudio: Display: Waited 55.079697 ms for audio thread.
+[2026.12.03-06.33.13:032][114]LogAudio: Display: Waited 35.188499 ms for audio thread.
+[2026.12.03-06.33.13:067][114]LogAudio: Display: Waited 70.387901 ms for audio thread.
+[2026.12.03-06.33.13:071][114]LogAudio: Display: Waited 73.958900 ms for audio thread.
+[2026.12.03-06.33.13:109][115]LogAudio: Display: Waited 36.097298 ms for audio thread.
+[2026.12.03-06.33.13:125][115]LogAudio: Display: Waited 52.498699 ms for audio thread.
+[2026.12.03-06.33.13:168][116]LogAudio: Display: Waited 41.242901 ms for audio thread.
+[2026.12.03-06.33.13:236][118]LogAudio: Display: Waited 35.117802 ms for audio thread.
+[2026.12.03-06.33.13:256][118]LogAudio: Display: Waited 56.031498 ms for audio thread.
+[2026.12.03-06.33.18:306][219]LogAudio: Display: Waited 54.334499 ms for audio thread.
+[2026.12.03-06.33.18:344][220]LogAudio: Display: Waited 36.143501 ms for audio thread.
+[2026.12.03-06.33.18:348][220]LogAudio: Display: Waited 41.010101 ms for audio thread.
+[2026.12.03-06.33.19:232][238]LogAudio: Display: Waited 35.081200 ms for audio thread.
+[2026.12.03-06.33.21:852][290]LogAudio: Display: Waited 35.142899 ms for audio thread.
+[2026.12.03-06.33.21:864][290]LogAudio: Display: Waited 47.563797 ms for audio thread.
+[2026.12.03-06.33.41:985][693]LogAudio: Display: Waited 35.697300 ms for audio thread.
+[2026.12.03-06.33.41:999][693]LogAudio: Display: Waited 49.568100 ms for audio thread.
+[2026.12.03-06.33.50:442][862]LogAudio: Display: Waited 43.856201 ms for audio thread.
+[2026.12.03-06.33.50:486][863]LogAudio: Display: Waited 36.805901 ms for audio thread.
+[2026.12.03-06.33.50:522][863]LogAudio: Display: Waited 72.264999 ms for audio thread.
+[2026.12.03-06.33.50:525][863]LogAudio: Display: Waited 76.009399 ms for audio thread.
+[2026.12.03-06.33.58:635][ 26]LogAudio: Display: Waited 35.674801 ms for audio thread.
+[2026.12.03-06.33.58:670][ 26]LogAudio: Display: Waited 70.683205 ms for audio thread.
+[2026.12.03-06.33.58:696][ 26]LogAudio: Display: Waited 96.794098 ms for audio thread.
+[2026.12.03-06.34.40:936][872]LogAudio: Display: Waited 36.494602 ms for audio thread.
+[2026.12.03-06.34.40:949][872]LogAudio: Display: Waited 50.068100 ms for audio thread.
+[2026.12.03-06.34.49:587][ 45]LogAudio: Display: Waited 35.314499 ms for audio thread.
+[2026.12.03-06.34.49:603][ 45]LogAudio: Display: Waited 51.824200 ms for audio thread.
+[2026.12.03-06.34.49:640][ 46]LogAudio: Display: Waited 35.616497 ms for audio thread.
+[2026.12.03-06.34.49:653][ 46]LogAudio: Display: Waited 48.211399 ms for audio thread.
+[2026.12.03-06.34.49:692][ 47]LogAudio: Display: Waited 37.149998 ms for audio thread.
+[2026.12.03-06.34.49:711][ 47]LogAudio: Display: Waited 57.606102 ms for audio thread.
+[2026.12.03-06.34.51:435][ 82]LogAudio: Display: Waited 35.579300 ms for audio thread.
+[2026.12.03-06.34.51:466][ 82]LogAudio: Display: Waited 66.774704 ms for audio thread.
+[2026.12.03-06.34.51:571][ 84]LogAudio: Display: Waited 70.971603 ms for audio thread.
+[2026.12.03-06.34.51:592][ 84]LogAudio: Display: Waited 92.573799 ms for audio thread.
+[2026.12.03-06.34.51:681][ 86]LogAudio: Display: Waited 70.062599 ms for audio thread.
+[2026.12.03-06.34.51:684][ 86]LogAudio: Display: Waited 74.074905 ms for audio thread.
+[2026.12.03-06.35.11:565][573]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.11:565][573]LogTemp: RealCheckRemoteGameVersion http://pan01-1-hs.shyxhy.com/Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json
+[2026.12.03-06.35.11:565][573]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.11:565][573]LogTemp: RequestUrl: Cdn: http://pan01-1-hs.shyxhy.com/ Url: Patches/FinalPatch/CN/Default/WindowsNoEditor/PC_OBT_CN_Pub/VersionList.json SavePath: ../../../EMLauncher/Saved/PersistentDownloadDir/Launcher/TempPatch/VersionList.json
+[2026.12.03-06.35.13:030][660]LogTemp: DownloadGameVersionList Success 0
+[2026.12.03-06.35.13:030][660]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.13:030][660]LogTemp: GetRemoteGameVersion http://pan01-1-hs.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json
+[2026.12.03-06.35.13:031][660]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.13:031][660]LogTemp: RequestUrl: Cdn: http://pan01-1-hs.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json SavePath: 
+[2026.12.03-06.35.13:031][660]LogTemp: CheckRemoveGameVersion 1810240 2200000 0
+[2026.12.03-06.35.13:131][666]LogTemp: GetRemoteGameVersion Success 0
+[2026.12.03-06.35.13:131][666]LogTemp: Remote Game Version String: {
+    "latest_version": "18001",
+    "latest_version_number": "1.8",
+    "min_supported_version": "16001"
+}
+[2026.12.03-06.35.13:131][666]LogTemp: [GetRemoteGameVersion] 最新版本: 18001
+[2026.12.03-06.35.13:131][666]LogTemp: [GetRemoteGameVersion] 最小支持版本: 16001
+[2026.12.03-06.35.13:131][666]LogTemp: [GetRemoteGameVersion] 最新大版本号: 1.8
+[2026.12.03-06.35.13:131][666]LogTemp: [DeterminePatchVersion] ==============================
+[2026.12.03-06.35.13:131][666]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.03-06.35.13:131][666]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.03-06.35.13:131][666]LogTemp: [DeterminePatchVersion] 本地版本: 18001
+[2026.12.03-06.35.13:131][666]LogTemp: [DeterminePatchVersion] 服务器最新版本: 18001
+[2026.12.03-06.35.13:131][666]LogTemp: [DeterminePatchVersion] 服务器最新大版本号: 1.8
+[2026.12.03-06.35.13:131][666]LogTemp: [DeterminePatchVersion] 已是最新版本，无需更新
+[2026.12.03-06.35.13:131][666]LogTemp: 已是最新版本，无需更新
+[2026.12.03-06.35.13:148][666]LogTemp: click_id执行OnGetRemoteGameVersion: bIsCheckingGameVersion: 1, bIsPreDownloading: 0
+[2026.12.03-06.35.13:148][666]LogTemp: click_id执行bOutofVersion: 0
+[2026.12.03-06.35.13:148][666]LogTemp: click_id安装时bFirstOpenGame:0
+[2026.12.03-06.35.13:148][666]LogTemp: 安装时安装包名称不合法，读取click_id失败:
+[2026.12.03-06.35.13:148][666]LogTemp: 运行时命令行: -dx11       
+[2026.12.03-06.35.13:765][666]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.13:765][666]LogTemp: GetRemotePreGameVersion http://pan01-1-hs.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json
+[2026.12.03-06.35.13:765][666]LogTemp: Use RealVersion CDN URL: http://pan01-1-hs.shyxhy.com/
+[2026.12.03-06.35.13:765][666]LogTemp: RequestUrl: Cdn: http://pan01-1-hs.shyxhy.com/ Url: Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json SavePath: 
+[2026.12.03-06.35.13:867][673]LogTemp: TryCloseEpicLauncher 
+[2026.12.03-06.35.14:067][675]LogTemp: GetRemotePreGameVersion Success 0
+[2026.12.03-06.35.14:067][675]LogTemp: Remote Pre Game Version String: {
+    "pre_download_version": "18001",
+    "pre_download_version_number": "1.8",
+    "bOpen": true
+}
+[2026.12.03-06.35.14:067][675]LogTemp: [ReadLocalGameVersion] 读取本地版本...
+[2026.12.03-06.35.14:067][675]LogTemp: [ReadLocalGameVersion] 本地版本: 18001
+[2026.12.03-06.35.14:367][678]LogTemp: 加载拦截弹窗配置成功:OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json
+[2026.12.03-06.35.14:367][678]LogTemp: bTestCompletion: false
+[2026.12.03-06.35.14:367][678]LogTemp: SNS加载国内信息成功:http://pan01-cdn-dna-ali.shyxhy.com, OperationLauncherSocialMedia/OperationLauncherSocialMediaProductionChinaonline.json
+[2026.12.03-06.35.57:595][100]LogWindows: FPlatformMisc::RequestExit(0)
+[2026.12.03-06.35.57:595][100]LogWindows: FPlatformMisc::RequestExitWithStatus(0, 0)
+[2026.12.03-06.35.57:595][100]LogCore: Engine exit requested (reason: Win RequestExit)
+[2026.12.03-06.35.57:596][101]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.03-06.35.57:596][101]LogInit: Display: PreExit Game.
+[2026.12.03-06.35.57:597][101]LogWorld: BeginTearingDown for /Game/Maps/MainMap
+[2026.12.03-06.35.57:597][101]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-06.35.57:597][101]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-06.35.57:882][101]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.03-06.35.57:882][101]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.03-06.35.57:882][101]LogAudio: Display: Audio Device unregistered from world 'MainMap'.
+[2026.12.03-06.35.57:882][101]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.12.03-06.35.57:883][101]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.12.03-06.35.57:886][101]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.03-06.35.57:886][101]LogSlate: Request Window '二重螺旋  ' being destroyed
+[2026.12.03-06.35.57:897][101]LogSlate: Window '二重螺旋  ' being destroyed
+[2026.12.03-06.35.57:915][101]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.03-06.35.57:915][101]LogExit: Preparing to exit.
+[2026.12.03-06.35.57:915][101]LogMoviePlayer: Shutting down movie player
+[2026.12.03-06.35.57:918][101]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-06.35.57:938][101]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2026.12.03-06.35.57:939][101]LogExit: Game engine shut down
+[2026.12.03-06.35.57:963][101]LogExit: Object subsystem successfully closed.
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module Voice (338)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module AIModule (336)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module NavigationSystem (335)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (332)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module WebMMedia (330)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module OpenXRInput (328)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module OculusMR (326)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (324)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module OpenExrWrapper (322)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (320)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (318)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module CharacterAI (316)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module PlanarCut (314)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module SessionServices (312)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module LevelSequence (310)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (308)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module MovieScene (306)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (304)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module AudioMixerXAudio2 (302)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module AudioMixerCore (301)
+[2026.12.03-06.35.57:973][101]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (298)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module Synthesis (296)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module TakeMovieScene (294)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module LiveLinkMovieScene (292)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module LiveLinkComponents (290)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module LiveLink (288)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module OculusInput (286)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (284)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module GooglePAD (282)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (280)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module CableComponent (278)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module AudioCapture (276)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module AudioCaptureRtAudio (275)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module AssetTags (272)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (270)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module AppleImageUtils (268)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module AndroidPermission (266)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (264)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MediaCompositing (262)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module ImgMedia (260)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MagicLeapLightEstimation (258)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MagicLeapHelperVulkan (256)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MagicLeapHelperOpenGL (254)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MagicLeapAudio (252)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MagicLeapSharedWorld (250)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module OpenImageDenoise (248)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module MotoSynth (246)
+[2026.12.03-06.35.57:974][101]LogModuleManager: Shutting down and abandoning module ChaosNiagara (244)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GeometryCollectionTracks (242)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module EditableMesh (240)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MeshConversion (238)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module DynamicMesh (236)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GeometryAlgorithms (234)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GeometricObjects (232)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module BackChannel (230)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module AutomationUtils (228)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (226)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GeometryCache (224)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module UObjectPlugin (222)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module OodleNetworkHandlerComponent (220)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module TemplateSequence (218)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (216)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module HeroNewBDCPlugin (214)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module DesktopPlatformEX (212)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module EMLauncher (210)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module AudioSynesthesia (208)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaCore (206)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module SoundFields (204)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (202)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (198)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module ActorSequence (196)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module UdpMessaging (194)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module TcpMessaging (192)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module ImgMediaEngine (190)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapHandMeshing (188)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapSecureStorage (186)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapPrivileges (184)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapPlanes (182)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapImageTracker (180)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapIdentity (178)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapHandTracking (176)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapEyeTracker (174)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapController (172)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapARPinImpl (170)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapAR (168)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MagicLeapARPin (166)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module NiagaraAnimNotifies (164)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module Niagara (162)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module SignalProcessing (161)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module NiagaraCore (158)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module FacialAnimation (156)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module SignificanceManager (154)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module AnimationSharing (152)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module GameplayCameras (150)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (148)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module Paper2D (146)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module UnLua (144)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module SpinePlugin (142)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module BinariesPatchFeature (140)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module HotPatcherRuntime (138)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (136)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (134)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (132)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module PacketHandler (130)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (128)
+[2026.12.03-06.35.57:975][101]LogModuleManager: Shutting down and abandoning module MediaAssets (126)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Overlay (124)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module UMG (122)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Slate (120)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module SlateCore (118)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module MRMesh (116)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Messaging (114)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (112)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module XAudio2 (110)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Networking (108)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Core (106)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (104)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module ImageWrapper (100)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module D3D11RHI (98)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module InputCore (96)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module PhysXCooking (94)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module Chaos (92)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module WindowsPlatformFeatures (90)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module GameplayMediaEncoder (89)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module AVEncoder (88)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OpenXRHandTracking (84)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OpenXRAR (82)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module AugmentedReality (81)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OpenXRHMD (78)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OpenXREyeTracker (76)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OculusHMD (74)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (72)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module ChunkDownloader (70)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (68)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (64)
+[2026.12.03-06.35.57:976][101]LogModuleManager: Shutting down and abandoning module HTTP (59)
+[2026.12.03-06.35.57:976][101]LogHttp: Display: Http module shutting down, but needs to wait on 1 outstanding Http requests:
+[2026.12.03-06.35.57:976][101]LogHttp: Display: 	verb=[GET] url=[http://pan01-cdn-dna-ali.shyxhy.com/OperationLauncherSwitchStatus/OperationLauncherSwitchStatusProductionChina.json] refs=[1] status=Processing
+[2026.12.03-06.35.57:976][101]LogHttp: Display: cleaning up 1 outstanding Http requests.
+[2026.12.03-06.35.57:990][101]LogModuleManager: Shutting down and abandoning module SSL (58)
+[2026.12.03-06.35.57:991][101]LogModuleManager: Shutting down and abandoning module WmfMedia (54)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module Media (53)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module MediaInfo (52)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module ExrReaderGpu (48)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module MLSDK (46)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module MagicLeap (44)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module NiagaraVertexFactories (42)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module NiagaraShader (40)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module ChaosCloth (38)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module VariantManagerContent (36)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module DatasmithContent (34)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module AISupportModule (32)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (30)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (28)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module PythonScriptPluginPreload (26)
+[2026.12.03-06.35.57:992][101]LogModuleManager: Shutting down and abandoning module OodleDataCompressionFormat (24)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module RenderCore (22)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module Landscape (20)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (18)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (16)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module Renderer (14)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module Engine (12)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module CoreUObject (10)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module SandboxFile (8)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module PlatformCrypto (6)
+[2026.12.03-06.35.57:993][101]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2026.12.03-06.35.57:995][101]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2026.12.03-06.35.57:995][101]LogContentStreaming: Display: There are 1 unreleased StreamingManagers
+[2026.12.03-06.35.58:000][101]LogD3D11RHI: Shutdown
+[2026.12.03-06.35.58:000][101]LogD3D11RHI: CleanupD3DDevice
+[2026.12.03-06.35.58:003][101]LogExit: Exiting.
+[2026.12.03-06.35.58:013][101]Log file closed, 12/03/26 14:35:58

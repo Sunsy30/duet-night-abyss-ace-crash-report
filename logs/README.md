@@ -1,48 +1,42 @@
 # Logs
 
-Repo paths mirror the original in-game log directory structure, so a
-developer can see where each log came from.
+Repo paths mirror the original in-game/system directories.
 
-## Launcher log excerpt
+## Included raw originals
 
-**Original logical path:**
+| Repo path | Original logical location |
+|---|---|
+| `logs/EMLauncher/Saved/Logs/` | `<GameRoot>\EMLauncher\Saved\Logs\` |
+| `logs/DNA Game/EM/Saved/Logs/` | `<GameRoot>\DNA Game\EM\Saved\Logs\` |
+| `logs/DNA Game/EM/Saved/Crashes/` | `<GameRoot>\DNA Game\EM\Saved\Crashes\` |
+| `logs/Windows/System32/winevt/Logs/System.evtx` | `%SystemRoot%\System32\winevt\Logs\System.evtx` |
+| `logs/Windows/System32/winevt/Logs/Application.evtx` | `%SystemRoot%\System32\winevt\Logs\Application.evtx` |
+| `dump/LiveKernelReports/` | `%SystemRoot%\LiveKernelReports\` (dumps under 100MB) |
+| `raw/ProgramData/AntiCheatExpert/ace-drc.dat` | `%ProgramData%\AntiCheatExpert\ace-drc.dat` |
 
-```text
-<GameRoot>\EMLauncher\Saved\Logs\EMLauncher-backup-2026.12.03-04.30.07.log
-```
+`logs/EMLauncher/Saved/Logs/EMLauncher-exit-20261203.txt` is a 100-line
+shutdown excerpt in addition to the full launcher logs.
 
-**Original logical directory:**
+## Excluded
 
-```text
-<GameRoot>\EMLauncher\Saved\Logs\
-```
+- `%SystemRoot%\LiveKernelReports\UcmUcsiCx.sys-20261202-1952.dmp`
+  (1001.7MB, exceeds GitHub's 100MB per-file limit).
+- Any other file >= 100MB.
+- Local scripts or automation tools (not game logs).
 
-**Repo path (mirrors the original directory):**
+## Launcher exit excerpt
 
-```text
-logs/EMLauncher/Saved/Logs/EMLauncher-exit-20261203.txt
-```
-
-This is the last 100 lines before the launcher exited at
+The 12:30 session was rotated to
+`<GameRoot>\EMLauncher\Saved\Logs\EMLauncher-backup-2026.12.03-04.30.07.log`;
+the current `EMLauncher.log` belongs to a later 14:31 session. The excerpt
+keeps the last 100 lines before the launcher exited at
 `2026-12-03 12:30:07` local time (UTC+8). Internal log timestamps are UTC.
-The 12:30 session was rotated to the `EMLauncher-backup-2026.12.03-04.30.07.log`
-file; the current `EMLauncher.log` belongs to a later 14:31 session.
 
-## Game log directory (not included)
+## Privacy
 
-```text
-<GameRoot>\DNA Game\EM\Saved\Logs\
-  EM.log
-  EM-backup-*.log
-  cef3.log
-```
-
-## Why full logs are not included
-
-Full launcher/game logs and raw `.evtx` event logs may contain account,
-session, network, or environment details. They are not included here and can
-be provided to the vendor through a private channel if needed.
+The raw logs and event logs may contain account names, session data,
+network details, or local file-system paths. This repository is private;
+do not publish it or share the raw files outside the vendor/support channel.
 
 The curated event summary is in
-[`../../analysis/system-events.txt`](../../analysis/system-events.txt).
-
+[`../analysis/system-events.txt`](../analysis/system-events.txt).

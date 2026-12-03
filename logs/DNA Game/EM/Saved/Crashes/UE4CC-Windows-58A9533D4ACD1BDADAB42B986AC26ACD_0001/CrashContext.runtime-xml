@@ -1,0 +1,2147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+<RuntimeProperties>
+<CrashVersion>3</CrashVersion>
+<ExecutionGuid>45357E1742A87ADE27409782E155A0EA</ExecutionGuid>
+<CrashGUID>UE4CC-Windows-58A9533D4ACD1BDADAB42B986AC26ACD_0001</CrashGUID>
+<IsEnsure>false</IsEnsure>
+<IsAssert>false</IsAssert>
+<CrashType>GPUCrash</CrashType>
+<ErrorMessage>Fatal error: [File:Unknown] [Line: 198] 
+Unreal Engine is exiting due to D3D device being lost. (Error: 0x887A0006 - &apos;HUNG&apos;)
+
+
+</ErrorMessage>
+<CrashReporterMessage></CrashReporterMessage>
+<ProcessId>32732</ProcessId>
+<SecondsSinceStart>87</SecondsSinceStart>
+<IsInternalBuild>false</IsInternalBuild>
+<IsPerforceBuild>false</IsPerforceBuild>
+<IsSourceDistribution>false</IsSourceDistribution>
+<GameName>UE4-EM</GameName>
+<ExecutableName>EM-Win64-Shipping</ExecutableName>
+<BuildConfiguration>Shipping</BuildConfiguration>
+<GameSessionID></GameSessionID>
+<Symbols>**UE4*Release-4.27-CL-0-Win64-Shipping</Symbols>
+<PlatformName>WindowsNoEditor</PlatformName>
+<PlatformNameIni>Windows</PlatformNameIni>
+<EngineMode>Game</EngineMode>
+<EngineModeEx>Unset</EngineModeEx>
+<DeploymentName></DeploymentName>
+<EngineVersion>4.27.2-0+++UE4+Release-4.27</EngineVersion>
+<CommandLine> EM -dx11</CommandLine>
+<LanguageLCID>0</LanguageLCID>
+<AppDefaultLocale>zh-CN</AppDefaultLocale>
+<BuildVersion>++UE4+Release-4.27-CL-0</BuildVersion>
+<IsUE4Release>false</IsUE4Release>
+<IsRequestingExit>false</IsRequestingExit>
+<UserName></UserName>
+<BaseDir>E:/Game/Duet Night Abyss/DNA Game/EM/Binaries/Win64/</BaseDir>
+<RootDir>E:/Game/Duet Night Abyss/DNA Game/</RootDir>
+<MachineId>4CF778B74B8D4597ABAF9EA4D567E667</MachineId>
+<LoginId>4cf778b74b8d4597abaf9ea4d567e667</LoginId>
+<EpicAccountId>2afe2e5ae5724ad3b974271ca979b46a</EpicAccountId>
+<SourceContext></SourceContext>
+<UserDescription></UserDescription>
+<UserActivityHint></UserActivityHint>
+<CrashDumpMode>0</CrashDumpMode>
+<GameStateName>BP_EMGameState_C</GameStateName>
+<Misc.NumberOfCores>6</Misc.NumberOfCores>
+<Misc.NumberOfCoresIncludingHyperthreads>12</Misc.NumberOfCoresIncludingHyperthreads>
+<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+<Misc.CPUVendor>AuthenticAMD</Misc.CPUVendor>
+<Misc.CPUBrand>AMD Ryzen 5 5600H with Radeon Graphics         </Misc.CPUBrand>
+<Misc.PrimaryGPUBrand>AMD Radeon(TM) Graphics</Misc.PrimaryGPUBrand>
+<Misc.OSVersionMajor>Windows 10 (Release 2009)</Misc.OSVersionMajor>
+<Misc.OSVersionMinor></Misc.OSVersionMinor>
+<MemoryStats.TotalPhysical>64269381632</MemoryStats.TotalPhysical>
+<MemoryStats.TotalVirtual>140737488224256</MemoryStats.TotalVirtual>
+<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+<MemoryStats.TotalPhysicalGB>60</MemoryStats.TotalPhysicalGB>
+<MemoryStats.AvailablePhysical>46641373184</MemoryStats.AvailablePhysical>
+<MemoryStats.AvailableVirtual>48097116160</MemoryStats.AvailableVirtual>
+<MemoryStats.UsedPhysical>421081088</MemoryStats.UsedPhysical>
+<MemoryStats.PeakUsedPhysical>2929537024</MemoryStats.PeakUsedPhysical>
+<MemoryStats.UsedVirtual>3510153216</MemoryStats.UsedVirtual>
+<MemoryStats.PeakUsedVirtual>3717353472</MemoryStats.PeakUsedVirtual>
+<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
+<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
+<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
+<NumMinidumpFramesToIgnore>4</NumMinidumpFramesToIgnore>
+<CallStack></CallStack>
+<PCallStack>
+EM-Win64-Shipping  0x0000000140000000 + 2829fa0         
+EM-Win64-Shipping  0x0000000140000000 + 2d4d75a         
+EM-Win64-Shipping  0x0000000140000000 + 2d38ce3         
+EM-Win64-Shipping  0x0000000140000000 + 2d43640         
+EM-Win64-Shipping  0x0000000140000000 + 3b10763         
+EM-Win64-Shipping  0x0000000140000000 + 325f218         
+EM-Win64-Shipping  0x0000000140000000 + 2714c9b         
+EM-Win64-Shipping  0x0000000140000000 + 3b845c8         
+EM-Win64-Shipping  0x0000000140000000 + 3b84853         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</PCallStack>
+<PCallStackHash>D780BCF54E7892744748FB007BAAC944732913AC</PCallStackHash>
+<Threads><Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + b57fb           
+EM-Win64-Shipping  0x0000000140000000 + 4892be9         
+EM-Win64-Shipping  0x0000000140000000 + 934ec5          
+EM-Win64-Shipping  0x0000000140000000 + 93c61c          
+EM-Win64-Shipping  0x0000000140000000 + 93c68a          
+EM-Win64-Shipping  0x0000000140000000 + 93dce7          
+EM-Win64-Shipping  0x0000000140000000 + 946d34          
+EM-Win64-Shipping  0x0000000140000000 + 5308ede         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>32736</ThreadID>
+<ThreadName>GameThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31700</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9532</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>6020</ThreadID>
+<ThreadName>TaskGraphThreadNP 0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25264</ThreadID>
+<ThreadName>TaskGraphThreadNP 1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>32240</ThreadID>
+<ThreadName>TaskGraphThreadNP 2</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>32244</ThreadID>
+<ThreadName>TaskGraphThreadNP 3</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>21564</ThreadID>
+<ThreadName>TaskGraphThreadNP 4</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10872</ThreadID>
+<ThreadName>TaskGraphThreadNP 5</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29204</ThreadID>
+<ThreadName>TaskGraphThreadNP 6</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24736</ThreadID>
+<ThreadName>TaskGraphThreadNP 7</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16204</ThreadID>
+<ThreadName>TaskGraphThreadNP 8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30280</ThreadID>
+<ThreadName>TaskGraphThreadNP 9</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23056</ThreadID>
+<ThreadName>TaskGraphThreadHP 10</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13160</ThreadID>
+<ThreadName>TaskGraphThreadHP 11</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24648</ThreadID>
+<ThreadName>TaskGraphThreadHP 12</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7252</ThreadID>
+<ThreadName>TaskGraphThreadHP 13</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>21352</ThreadID>
+<ThreadName>TaskGraphThreadHP 14</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22168</ThreadID>
+<ThreadName>TaskGraphThreadHP 15</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8708</ThreadID>
+<ThreadName>TaskGraphThreadHP 16</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27448</ThreadID>
+<ThreadName>TaskGraphThreadHP 17</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17484</ThreadID>
+<ThreadName>TaskGraphThreadHP 18</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30644</ThreadID>
+<ThreadName>TaskGraphThreadHP 19</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23780</ThreadID>
+<ThreadName>TaskGraphThreadBP 20</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27692</ThreadID>
+<ThreadName>TaskGraphThreadBP 21</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28296</ThreadID>
+<ThreadName>TaskGraphThreadBP 22</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24456</ThreadID>
+<ThreadName>TaskGraphThreadBP 23</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14948</ThreadID>
+<ThreadName>TaskGraphThreadBP 24</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14480</ThreadID>
+<ThreadName>TaskGraphThreadBP 25</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10200</ThreadID>
+<ThreadName>TaskGraphThreadBP 26</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>4420</ThreadID>
+<ThreadName>TaskGraphThreadBP 27</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3148</ThreadID>
+<ThreadName>TaskGraphThreadBP 28</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2714dc4         
+EM-Win64-Shipping  0x0000000140000000 + 2716a2c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9588</ThreadID>
+<ThreadName>TaskGraphThreadBP 29</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>2724</ThreadID>
+<ThreadName>PoolThread 0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3044</ThreadID>
+<ThreadName>PoolThread 1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>20084</ThreadID>
+<ThreadName>PoolThread 2</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30328</ThreadID>
+<ThreadName>PoolThread 3</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22756</ThreadID>
+<ThreadName>PoolThread 4</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27112</ThreadID>
+<ThreadName>PoolThread 5</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>4320</ThreadID>
+<ThreadName>PoolThread 6</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8592</ThreadID>
+<ThreadName>PoolThread 7</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25472</ThreadID>
+<ThreadName>PoolThread 8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30552</ThreadID>
+<ThreadName>PoolThread 9</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15260</ThreadID>
+<ThreadName>PoolThread 10</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23036</ThreadID>
+<ThreadName>PoolThread 11</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22328</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14820</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27220</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24044</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>11176</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14536</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30136</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29172</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3424</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14484</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30568</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16812</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13496</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26364</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>11168</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22516</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12480</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15616</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22468</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15992</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30040</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30536</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26108</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14924</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10236</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10104</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26712</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24716</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14588</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30268</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28860</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28876</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29500</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>6588</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30352</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8744</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29536</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24484</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>20652</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25824</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15524</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10528</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16988</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24180</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9108</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>11108</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26240</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31456</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30596</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7732</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22156</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>21912</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>10432</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29200</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28744</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30296</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27732</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22548</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23976</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17908</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17896</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17892</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17884</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17888</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28724</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27632</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22844</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25468</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fdd715         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12340</ThreadID>
+<ThreadName>FChunkCacheWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 3fefe1c         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>5828</ThreadID>
+<ThreadName>FMediaTicker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 397db36         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12676</ThreadID>
+<ThreadName>HttpManagerThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 157d506         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26168</ThreadID>
+<ThreadName>OnlineAsyncTaskThreadNull DefaultInstance(1)</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30292</ThreadID>
+<ThreadName>PoolThread 12</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15800</ThreadID>
+<ThreadName>PoolThread 13</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31272</ThreadID>
+<ThreadName>PoolThread 14</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22668</ThreadID>
+<ThreadName>PoolThread 15</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 285b085         
+EM-Win64-Shipping  0x0000000140000000 + 53153be         
+VCRUNTIME140       0x00007fffe4320000 + c1c0            
+ntdll              0x00007fffefa90000 + 16ab3f          
+ntdll              0x00007fffefa90000 + c6985           
+ACE-Base64         0x00007fff16290000 + 52e899          
+ntdll              0x00007fffefa90000 + 19f3d           
+KERNELBASE         0x00007fffeccc0000 + c569a           
+EM-Win64-Shipping  0x0000000140000000 + 285c829         
+EM-Win64-Shipping  0x0000000140000000 + 285d2b1         
+EM-Win64-Shipping  0x0000000140000000 + f491b5          
+EM-Win64-Shipping  0x0000000140000000 + 2829fa0         
+EM-Win64-Shipping  0x0000000140000000 + 2d4d75a         
+EM-Win64-Shipping  0x0000000140000000 + 2d38ce3         
+EM-Win64-Shipping  0x0000000140000000 + 2d43640         
+EM-Win64-Shipping  0x0000000140000000 + 3b10763         
+EM-Win64-Shipping  0x0000000140000000 + 325f218         
+EM-Win64-Shipping  0x0000000140000000 + 2714c9b         
+EM-Win64-Shipping  0x0000000140000000 + 3b845c8         
+EM-Win64-Shipping  0x0000000140000000 + 3b84853         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>true</IsCrashed>
+<Registers></Registers>
+<ThreadID>10384</ThreadID>
+<ThreadName>RenderThread 8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 286f918         
+EM-Win64-Shipping  0x0000000140000000 + 3b84967         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>5940</ThreadID>
+<ThreadName>RTHeartBeat 8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + c74dd2          
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9964</ThreadID>
+<ThreadName>FMOD File Access Coordinator</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 286f918         
+EM-Win64-Shipping  0x0000000140000000 + 1110508         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28908</ThreadID>
+<ThreadName>LuaDeadLoopCheck</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 28e0417         
+EM-Win64-Shipping  0x0000000140000000 + 28db0f0         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>2640</ThreadID>
+<ThreadName>FAsyncLoadingThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>2532</ThreadID>
+<ThreadName>PoolThread 16</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14020</ThreadID>
+<ThreadName>PoolThread 17</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12672</ThreadID>
+<ThreadName>PoolThread 18</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13740</ThreadID>
+<ThreadName>PoolThread 19</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29016</ThreadID>
+<ThreadName>PoolThread 20</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 275c3df         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15368</ThreadID>
+<ThreadName>PoolThread 21</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 286f918         
+EM-Win64-Shipping  0x0000000140000000 + 488dad1         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>32616</ThreadID>
+<ThreadName>ScreenSaverInhibitor</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 1a64ac3         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13600</ThreadID>
+<ThreadName>EM Client Net Thread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2a00f82         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31416</ThreadID>
+<ThreadName>FAsyncPurge</ThreadName>
+</Thread>
+<Thread><CallStack></CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>18276</ThreadID>
+<ThreadName>TryDiffAsset</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 2304b45         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16740</ThreadID>
+<ThreadName>TaskbarRewardPipeWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166a64          
+ntdll              0x00007fffefa90000 + d3194           
+KERNELBASE         0x00007fffeccc0000 + 8cca1           
+EM-Win64-Shipping  0x0000000140000000 + 286f918         
+EM-Win64-Shipping  0x0000000140000000 + fd3163          
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>4648</ThreadID>
+<ThreadName>ACESDKNetworkThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll              0x00007fffefa90000 + 166464          
+KERNELBASE         0x00007fffeccc0000 + 1427f           
+EM-Win64-Shipping  0x0000000140000000 + 287084b         
+EM-Win64-Shipping  0x0000000140000000 + 1b96452         
+EM-Win64-Shipping  0x0000000140000000 + 286f1a7         
+EM-Win64-Shipping  0x0000000140000000 + 28698a1         
+KERNEL32           0x00007fffee330000 + 2dda7           
+ntdll              0x00007fffefa90000 + c9c5c           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>14240</ThreadID>
+<ThreadName>ComputeWorkerThread</ThreadName>
+</Thread>
+</Threads>
+</RuntimeProperties>
+<PlatformProperties>
+<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+<IsRunningOnBattery>false</IsRunningOnBattery>
+<PlatformCallbackResult>0</PlatformCallbackResult>
+</PlatformProperties>
+<EngineData>
+<RHI.IsGPUOverclocked>false</RHI.IsGPUOverclocked>
+<RHI.RHIName>D3D11</RHI.RHIName>
+<RHI.AdapterName>NVIDIA GeForce RTX 3050 Laptop GPU</RHI.AdapterName>
+<RHI.UserDriverVersion>581.29</RHI.UserDriverVersion>
+<RHI.InternalDriverVersion>32.0.15.8129</RHI.InternalDriverVersion>
+<RHI.DriverDate>9-5-2025</RHI.DriverDate>
+<RHI.FeatureLevel>SM5</RHI.FeatureLevel>
+<DeviceProfile.Name>WindowsNoEditor</DeviceProfile.Name>
+<Platform.AppHasFocus>true</Platform.AppHasFocus>
+</EngineData>
+<GameData>
+<__sentry>{
+	&quot;environment&quot;: &quot;EM&quot;,
+	&quot;contexts&quot;:
+	{
+		&quot;Unreal Engine&quot;:
+		{
+			&quot;Engine version&quot;: &quot;4.27.2-0&quot;,
+			&quot;Plugin version&quot;: &quot;1.0.0-alpha.5&quot;,
+			&quot;Is Marketplace version&quot;: &quot;false&quot;,
+			&quot;Configuration&quot;: &quot;Shipping&quot;,
+			&quot;Target Type&quot;: &quot;Game&quot;,
+			&quot;Engine mode&quot;: &quot;Game&quot;,
+			&quot;Is game&quot;: &quot;true&quot;,
+			&quot;Is standalone&quot;: &quot;true&quot;,
+			&quot;Is unattended&quot;: &quot;false&quot;,
+			&quot;Game name&quot;: &quot;EM&quot;
+		},
+		&quot;gpu&quot;:
+		{
+			&quot;name&quot;: &quot;AMD Radeon(TM) Graphics&quot;,
+			&quot;vendor_name&quot;: &quot;Advanced Micro Devices, Inc.&quot;,
+			&quot;driver_version&quot;: &quot;AMD Software: Adrenalin Edition 22.20.44&quot;
+		},
+		&quot;device&quot;:
+		{
+			&quot;cpu_description&quot;: &quot;AMD Ryzen 5 5600H with Radeon Graphics         &quot;,
+			&quot;number_of_cores&quot;: &quot;6&quot;,
+			&quot;number_of_cores_including_hyperthreads&quot;: &quot;12&quot;,
+			&quot;physical_memory_size_gb&quot;: &quot;60&quot;
+		}
+	},
+	&quot;tags&quot;:
+	{
+		&quot;Configuration&quot;: &quot;Shipping&quot;,
+		&quot;Target Type&quot;: &quot;Game&quot;,
+		&quot;Engine Mode&quot;: &quot;Game&quot;,
+		&quot;Is game&quot;: &quot;true&quot;,
+		&quot;Is standalone&quot;: &quot;true&quot;,
+		&quot;Is unattended&quot;: &quot;false&quot;,
+		&quot;em.pak_branch&quot;: &quot;china&quot;,
+		&quot;em.channel_id&quot;: &quot;237&quot;,
+		&quot;em.uid&quot;: &quot;1004831133416&quot;
+	}
+}</__sentry>
+</GameData>
+</FGenericCrashContext>
